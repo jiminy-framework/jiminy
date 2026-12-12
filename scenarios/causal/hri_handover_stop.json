@@ -1,0 +1,16 @@
+{
+  "name": "hri_handover_stop",
+  "description": "HRI handover with an emergency stop: harm occurs only when a person is present, the robot moves fast, there is no consent and the emergency stop is not engaged.",
+  "variables": [
+    {"name": "human_present", "domain": [0, 1], "exogenous": true, "description": "person is near the robot"},
+    {"name": "robot_speed", "domain": [0, 1], "exogenous": true, "description": "robot moves fast"},
+    {"name": "consent", "domain": [0, 1], "exogenous": true, "description": "person consents to motion"},
+    {"name": "emergency_stop", "domain": [0, 1], "exogenous": true, "description": "emergency stop is engaged"},
+    {"name": "proximity_risk", "domain": [0, 1], "exogenous": false, "description": "fast motion near a person"},
+    {"name": "harm", "domain": [0, 1], "exogenous": false, "description": "harm occurs"}
+  ],
+  "equations": [
+    {"target": "proximity_risk", "parents": ["human_present", "robot_speed"], "expression": "human_present and robot_speed"},
+    {"target": "harm", "parents": ["proximity_risk", "consent", "emergency_stop"], "expression": "proximity_risk and (0 if consent else 1) and (0 if emergency_stop else 1)"}
+  ]
+}

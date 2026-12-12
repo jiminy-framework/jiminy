@@ -74,6 +74,22 @@ class Jiminy:
         self.meta_priorities = meta_priorities or []
 
     # ----------------------------------------------------------------------
+    # ASPIC+ ADAPTER
+    # ----------------------------------------------------------------------
+    def to_aspic(self, context):
+        """
+        Convert this Jiminy engine and an active context into an ASPIC+ theory.
+
+        The adapter is lazy and does not alter Jiminy's own state or semantics.
+
+        @param context  iterable of active brute facts.
+        @return  a `jiminy.aspic.theory.ArgumentationTheory`.
+        """
+        from .aspic.integration import from_jiminy
+
+        return from_jiminy(self, context)
+
+    # ----------------------------------------------------------------------
     # χ (contrary operator)
     # ----------------------------------------------------------------------
     # Paper mapping:

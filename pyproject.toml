@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jiminy-engine"
+version = "0.1.0"
+description = "Jiminy normative reasoning engine with an opt-in ASPIC+ subsystem"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "JIMINY contributors" }]
+dependencies = ["pyyaml"]
+
+[project.optional-dependencies]
+visualization = ["graphviz", "matplotlib"]
+solvers = ["python-sat"]
+test = ["pytest"]
+all = ["graphviz", "matplotlib", "python-sat", "pytest"]
+
+[project.scripts]
+jiminy-aspic = "cli.aspic_cli:main"
+jiminy-causal = "cli.causal_cli:main"
+
+[tool.setuptools]
+packages = ["jiminy", "jiminy.aspic", "jiminy.causal", "jiminy.visualization", "cli"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -40,3 +40,12 @@ HelpPanel {
     overflow-y: auto;
     border: solid magenta;
 }
+
+/* ASPIC+ framework, causal model and explanation panels */
+#aspic_panel,
+#causal_panel,
+#explanation_panel {
+    height: 1fr;
+    overflow-y: auto;
+    border: solid cyan;
+}

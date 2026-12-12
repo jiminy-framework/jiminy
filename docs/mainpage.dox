@@ -37,6 +37,9 @@ Context Facts
 - `jiminy/norms.py` — the `Norm` rule representation.
 - `jiminy/arguments.py` — the `Argument` representation.
 - `jiminy/yaml_loader.py` — scenario loading.
+- `jiminy/aspic/` — opt-in ASPIC+ structured argumentation subsystem.
+- `jiminy/causal/` — optional causal reasoning subsystem (SCMs, interventions,
+  counterfactuals, actual causation, responsibility and accountability).
 - `jiminy/visualization/` — Graphviz visualizers.
 
 ## API
@@ -50,6 +53,20 @@ The main entry points are:
     - \ref jiminy::engine::Jiminy::generate_arguments
     - \ref jiminy::engine::Jiminy::explain
     - \ref jiminy::engine::Jiminy::explain_causal
+    - \ref jiminy::engine::Jiminy::to_aspic
+- \ref jiminy::aspic::theory::ArgumentationTheory — an ASPIC+ theory with
+  argument construction, attack/defeat resolution and Dung semantics.
+- \ref jiminy::aspic::theory::ArgumentationFramework — the induced abstract
+  argumentation framework.
+- \ref jiminy::aspic::explanations::explain_conclusion — traceable ASPIC+
+  explanations.
+- \ref jiminy::causal::model::CausalModel — a finite deterministic structural
+  causal model with evaluation, interventions and counterfactuals.
+- \ref jiminy::causal::causes::actual_causes — Halpern–Pearl actual causation.
+- \ref jiminy::causal::causes::responsibility_report — Chockler–Halpern
+  responsibility and optional blame.
+- \ref jiminy::causal::verification::verify_causal_explanation — independent
+  causal-explanation verifier.
 - \ref jiminy::norms::Norm — a normative rule `(phi...) =>^tau_s psi`.
 - \ref jiminy::arguments::Argument — a normative argument built by detachment.
 - \ref jiminy::yaml_loader::load_scenario — load a YAML scenario into the engine.

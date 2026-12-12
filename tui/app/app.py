@@ -22,7 +22,15 @@ from .panels import (
     HelpPanel,
     DungGraphPanel
 )
+from .aspic_causal_panels import (
+    AspicGraphPanel,
+    CausalModelPanel,
+    ExplanationPanel,
+)
 from .messages import UpdateFacts, ShowEvaluation
+
+from jiminy.aspic.explanations import explain_conclusion
+from jiminy.causal.causes import causal_explanation
 
 
 class JiminyTUI(App):
@@ -37,15 +45,18 @@ class JiminyTUI(App):
         Binding("s", "dung_storyboard", "Dung - Storyboard Mode"),
         Binding("n", "set_semantics_naive", "Semantics: NAIVE"),     
         Binding("p", "set_semantics_priority", "Semantics: PRIORITY"),  
+        Binding("a", "aspic_graph", "ASPIC+ Framework"),
+        Binding("c", "causal_model", "Causal Model"),
+        Binding("x", "explanations", "Explanations"),
         Binding("r", "reset", "Reset"),
         Binding("q", "quit", "Quit"),
         
     ]
 
-    def __init__(self, scenario_path):
+    def __init__(self, scenario_path, causal_model_path=None):
         super().__init__()
         self.current_semantics = "priority"
-        self.controller = JiminyController(scenario_path)
+        self.controller = JiminyController(scenario_path, causal_model_path)
 
     def compose(self) -> ComposeResult:
 
@@ -55,6 +66,9 @@ class JiminyTUI(App):
         narrative = NarrativePanel(id="narrative_panel")
         graph = GraphPanel(id="graph_panel")
         dung = DungGraphPanel(id="dung_panel")
+        aspic = AspicGraphPanel(id="aspic_panel")
+        causal = CausalModelPanel(id="causal_panel")
+        explanations = ExplanationPanel(id="explanation_panel")
 
         yield Horizontal(
             facts,
@@ -64,6 +78,9 @@ class JiminyTUI(App):
                 narrative,
                 graph,
                 dung,
+                aspic,
+                causal,
+                explanations,
                 id="right-side"
             )
         )
@@ -255,6 +272,86 @@ class JiminyTUI(App):
                 ascii_graph=storyboard,   # 👈 reuse the magenta panel
             )
         )
+
+
+    # ----------------------------------------------------------------------
+    # ACTION: ASPIC+ framework (A)
+    # ----------------------------------------------------------------------
+    async def action_aspic_graph(self):
+        facts_panel = self.query_one("#facts_panel")
+        active = [fid for fid, cb in facts_panel.checkboxes.items() if cb.value]
+        theory = self.controller.build_aspic_theory(active)
+        self.query_one("#aspic_panel").show(theory, "preferred")
+
+
+    # ----------------------------------------------------------------------
+    # ACTION: Causal model (C)
+    # ----------------------------------------------------------------------
+    async def action_causal_model(self):
+        panel = self.query_one("#causal_panel")
+        model = self.controller.causal_model
+        if model is None:
+            self.notify(
+                "No causal model loaded; pass a causal JSON path to run_tui"
+            )
+            panel.clear()
+            return
+        panel.show(model)
+
+
+    # ----------------------------------------------------------------------
+    # ACTION: Explanations (X)
+    # ----------------------------------------------------------------------
+    async def action_explanations(self):
+        facts_panel = self.query_one("#facts_panel")
+        active = [fid for fid, cb in facts_panel.checkboxes.items() if cb.value]
+        theory = self.controller.build_aspic_theory(active)
+        arguments = theory.build_arguments()
+        acceptance = theory.acceptance("preferred", arguments=arguments)
+        if acceptance.skeptical_conclusions:
+            conclusion = sorted(
+                str(c) for c in acceptance.skeptical_conclusions
+            )[0]
+        elif acceptance.credulous_conclusions:
+            conclusion = sorted(
+                str(c) for c in acceptance.credulous_conclusions
+            )[0]
+        elif arguments:
+            conclusion = str(arguments[0].conclusion)
+        else:
+            conclusion = None
+
+        panel = self.query_one("#explanation_panel")
+        if conclusion is None:
+            self.notify("No ASPIC+ conclusion available")
+            panel.clear()
+            return
+
+        argumentative = explain_conclusion(
+            theory, conclusion, semantics="preferred"
+        )
+        model = self.controller.causal_model
+        if model is None:
+            panel.show_argumentative(argumentative)
+            self.notify(
+                "Causal model not loaded; showing argumentative explanation only"
+            )
+            return
+
+        exogenous = {
+            name: model.variables[name].domain[0]
+            for name in sorted(model.exogenous)
+        }
+        endogenous = sorted(model.equations)
+        if not endogenous:
+            panel.show_argumentative(argumentative)
+            return
+        outcome_variable = endogenous[0]
+        world = model.evaluate(exogenous=exogenous)
+        causal = causal_explanation(
+            model, exogenous, outcome_variable, world[outcome_variable]
+        )
+        panel.show(argumentative, causal)
 
 
     # ----------------------------------------------------------------------

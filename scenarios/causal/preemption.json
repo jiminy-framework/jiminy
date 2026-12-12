@@ -1,0 +1,16 @@
+{
+  "name": "preemption",
+  "description": "Suzy-Billy preemption: Suzy's hit preempts Billy's hit.",
+  "variables": [
+    {"name": "S", "domain": [0, 1], "exogenous": true, "description": "Suzy throws"},
+    {"name": "B", "domain": [0, 1], "exogenous": true, "description": "Billy throws"},
+    {"name": "SH", "domain": [0, 1], "exogenous": false, "description": "Suzy hits"},
+    {"name": "BH", "domain": [0, 1], "exogenous": false, "description": "Billy hits"},
+    {"name": "F", "domain": [0, 1], "exogenous": false, "description": "bottle shatters"}
+  ],
+  "equations": [
+    {"target": "SH", "parents": ["S"], "expression": "S"},
+    {"target": "BH", "parents": ["B", "SH"], "expression": "B and not SH"},
+    {"target": "F", "parents": ["SH", "BH"], "expression": "SH or BH"}
+  ]
+}

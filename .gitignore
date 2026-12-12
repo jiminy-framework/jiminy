@@ -26,4 +26,12 @@ Thumbs.db
 
 # Virtual environments
 venv/
+.venv/
 .env/
+
+# Editable-install / packaging artifacts
+*.egg-info/
+
+# Local notebook backups
+*.backup
+*.backp

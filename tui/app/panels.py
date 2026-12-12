@@ -161,6 +161,9 @@ class HelpPanel(Static):
             "[b][SPACE][/b] Evaluate   "
             "[b][G][/b] Graph (PNG→ASCII)   "
             "[b][D][/b] Dung ASCII   "
+            "[b][A][/b] ASPIC+   "
+            "[b][C][/b] Causal model   "
+            "[b][X][/b] Explanations   "
             "[b][R][/b] Reset   "
             "[b][Q][/b] Quit"
         )

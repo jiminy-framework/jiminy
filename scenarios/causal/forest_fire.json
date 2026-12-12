@@ -1,0 +1,12 @@
+{
+  "name": "forest_fire",
+  "description": "Halpern-Pearl forest fire: either lightning or match suffices (overdetermination).",
+  "variables": [
+    {"name": "L", "domain": [0, 1], "exogenous": true, "description": "lightning strikes"},
+    {"name": "M", "domain": [0, 1], "exogenous": true, "description": "match is dropped"},
+    {"name": "F", "domain": [0, 1], "exogenous": false, "description": "fire"}
+  ],
+  "equations": [
+    {"target": "F", "parents": ["L", "M"], "expression": "L or M", "description": "either cause suffices"}
+  ]
+}

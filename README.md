@@ -43,6 +43,180 @@ Jiminy Engine provides:
 - explainable reasoning traces
 - YAML scenario descriptions
 - optional Graphviz visualization
+- an opt-in **ASPIC+ structured argumentation** subsystem (strict/defeasible
+  rules, undermining/rebutting/undercutting, last-link/weakest-link defeat,
+  Dung semantics, skeptical/credulous acceptance, traceable explanations,
+  serialization and DOT export)
+- an opt-in **causal reasoning** subsystem (SCMs, interventions,
+  counterfactuals, actual causation, responsibility/blame, probabilistic,
+  cyclic/temporal, structure learning and a relational layer)
+
+---
+
+# Current Status
+
+This branch consolidates the ASPIC+ and causal-reasoning research phases. The
+authoritative per-item evidence is in the roadmaps and implementation reports.
+
+| Area | Status | Reference |
+|------|--------|-----------|
+| Core Jiminy/JAIR engine | Unchanged | `jiminy/engine.py` |
+| ASPIC+ | A01–A21 and A24–A25 verified; A22–A23 experimental | `ASPIC_PLUS_ROADMAP.md`, `ASPIC_PLUS_IMPLEMENTATION_REPORT.md` |
+| Causal reasoning | C01–C29, C30 and C31 verified; C32 documented only; C33 blocked (needs human-subject data) | `CAUSAL_REASONING_ROADMAP.md`, `CAUSAL_REASONING_IMPLEMENTATION_REPORT.md` |
+| TUI | ASPIC+/causal text panels and headless smoke tests | `tui/app/aspic_causal_*.py` |
+
+Test suite (Python 3.10, `.venv`):
+
+- full suite: **300 passed, 4 skipped**
+- ASPIC+ subset (`tests/test_aspic_*.py`): **139 passed, 1 skipped**
+- causal subset (`tests/test_causal_*.py`): **121 passed, 3 skipped**
+
+Highlights added in this phase:
+
+- updated Halpern–Pearl actual causation (AC2(bu)) and an optional normality
+  ordering (AC2+(a));
+- formal sensitivity analysis and external differential checks;
+- probabilistic, cyclic/temporal and relational causal models, plus a limited
+  structure learner;
+- first-order ASPIC+ layer, optional SAT backend and TUI integration;
+- packaging (`pyproject.toml`), CLI entry points and CI workflow.
+
+The implementation plan used for this phase is
+[`docs/superpowers/plans/2026-12-12-causal-reasoning-phase-iii.md`](docs/superpowers/plans/2026-12-12-causal-reasoning-phase-iii.md).
+
+---
+
+# ASPIC+ Subsystem
+
+JIMINY includes a separate, opt-in ASPIC+ implementation in `jiminy/aspic/`.
+It does not change the existing Jiminy/JAIR semantics. The implementation
+follows the core definitions of Modgil & Prakken (2014) and provides:
+
+- ground literals with classical negation and an explicit contrariness relation;
+- strict and named defeasible rules;
+- a knowledge base split into axioms and ordinary premises;
+- partial rule and premise preferences;
+- recursive arguments with subarguments, top rule, rule sets and LDR;
+- undermining, rebutting and undercutting attacks with witness traceability;
+- last-link and weakest-link defeat resolution;
+- an abstract framework with argument IDs and defeat edges;
+- conflict-free, admissible, complete, grounded, preferred, stable and naive
+  semantics, independently validated against a reference evaluator;
+- skeptical and credulous acceptance with explicit no-extension handling;
+- rationality-postulate checks (single extension or all extensions), with
+  configurable transposition closure;
+- structured explanations with an independent verifier and negative tests;
+- reference, native backtracking and optional SAT semantics backends;
+- sensitivity analysis, JSON/YAML serialization and DOT export;
+- a `Jiminy.to_aspic(context)` adapter with explicit policies and conversion
+  diagnostics (no equivalence claim);
+- an optional first-order/relational layer (`jiminy/aspic/first_order.py`),
+  isolated from the propositional core;
+- textual TUI panels for inspecting ASPIC+ results;
+- a CLI (`python -m cli.aspic_cli`), packaging metadata and CI.
+
+See [`docs/ASPIC_PLUS.md`](docs/ASPIC_PLUS.md) for the formal variant, API,
+complete example, limitations and validation commands, and
+[`docs/JIMINY_ASPIC_RELATIONSHIP.md`](docs/JIMINY_ASPIC_RELATIONSHIP.md) for the
+formal mapping analysis.
+
+Quick example:
+
+```python
+from jiminy.aspic import (
+    ArgumentationTheory, Contrariness, DefeasibleRule, KnowledgeBase,
+    explain_conclusion,
+)
+
+theory = ArgumentationTheory(
+    KnowledgeBase(axioms={"obstacle", "moving"}),
+    [
+        DefeasibleRule("d1", ["obstacle"], "danger"),
+        DefeasibleRule("d2", ["danger", "moving"], "stop"),
+        DefeasibleRule("d3", ["moving"], "move"),
+    ],
+    contrariness=Contrariness([("stop", "move"), ("move", "stop")]),
+    rule_preferences=[("d2", "d3")],
+)
+
+result = theory.acceptance("preferred")
+assert result.is_skeptically_accepted("stop")
+print(explain_conclusion(theory, "stop")["narrative"])
+```
+
+Run the ASPIC+ tests, benchmark and CLI:
+
+```bash
+.venv/bin/python -m pytest tests/test_aspic_*.py -q
+.venv/bin/python scripts/benchmark_aspic.py --output results.json --csv results.csv
+python -m cli.aspic_cli semantics theory.json --semantics preferred --backend native
+python -m cli.aspic_cli explain theory.json --conclusion stop --verify
+```
+
+---
+
+# Causal Reasoning Subsystem
+
+JIMINY includes a separate, opt-in causal reasoning subsystem in
+`jiminy/causal/`. It is independent of the normative engine and of ASPIC+ and
+does not change the existing Jiminy/JAIR semantics. It implements finite
+deterministic acyclic structural causal models (SCMs):
+
+- variables with finite domains and structural equations;
+- causal-graph validation (DAG, parent consistency);
+- evaluation, interventions (Pearl's `do`-operator) and counterfactuals via
+  exact finite abduction;
+- Halpern–Pearl actual causation and minimal causal explanations;
+- Chockler–Halpern responsibility `1/(k+1)` and blame under an explicit prior;
+- intervention sensitivity and verifiable, self-contained explanations;
+- causal claims encoded as ASPIC+ arguments without conflating causal
+  mechanisms and argumentative conclusions;
+- causal consequence evaluation for normative decisions;
+- decision provenance, hash-chained audit trails and accountability reports;
+- independent verification procedures and negative tests;
+- updated Halpern–Pearl causation (`variant="updated"`) and an optional
+  normality ordering (`at_least_as_normal`);
+- probabilistic SCMs with an explicit prior and exact enumeration;
+- cyclic/temporal SCMs with documented fixed-point semantics;
+- limited structure learning from deterministic data with a supplied order;
+- an isolated first-order/relational layer grounded to finite SCMs;
+- JSON/DOT serialization and a CLI (`python -m cli.causal_cli`).
+
+See [`docs/CAUSAL_REASONING.md`](docs/CAUSAL_REASONING.md),
+[`docs/ASPIC_CAUSAL_INTEGRATION.md`](docs/ASPIC_CAUSAL_INTEGRATION.md) and
+[`docs/ACCOUNTABILITY_MODEL.md`](docs/ACCOUNTABILITY_MODEL.md).
+
+Quick example:
+
+```python
+from jiminy.causal import (
+    CausalModel, StructuralEquation, Variable,
+    actual_causes, responsibility_report,
+)
+
+model = CausalModel(
+    [
+        Variable("L", (0, 1), exogenous=True),
+        Variable("M", (0, 1), exogenous=True),
+        Variable("F", (0, 1)),
+    ],
+    [StructuralEquation("F", ("L", "M"), expression="L or M")],
+)
+
+assert model.evaluate(exogenous={"L": 1, "M": 1})["F"] == 1
+assert model.do({"L": 0}, exogenous={"L": 1, "M": 1})["F"] == 1
+
+report = responsibility_report(model, {"L": 1, "M": 1}, "F", 1)
+assert report["responsibility"]["L"] == 0.5  # overdetermination
+```
+
+Run the causal tests and CLI:
+
+```bash
+.venv/bin/python -m pytest tests/test_causal_*.py -q
+python -m cli.causal_cli explain model.json --exogenous L=1 M=1 --outcome F --value 1
+python -m cli.causal_cli sensitivity model.json --exogenous L=1 M=1 --outcome F
+```
 
 ---
 
@@ -55,6 +229,8 @@ Jiminy Engine provides:
 │   ├── arguments.py
 │   ├── norms.py
 │   ├── yaml_loader.py
+│   ├── aspic/            ASPIC+ structured argumentation
+│   ├── causal/           optional causal reasoning subsystem
 │   └── visualization
 │
 ├── cli                   # Command-line interface
@@ -97,6 +273,19 @@ Alternatively, install dependencies manually:
 ```bash
 pip install pyyaml graphviz pytest matplotlib
 ```
+
+For development on this branch (recommended), install the package in editable
+mode. This also registers the `jiminy-aspic` and `jiminy-causal` console
+scripts:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[test]"
+```
+
+Jiminy requires Python 3.9 or newer (the current suite is validated on
+Python 3.10).
 
 ---
 
@@ -490,6 +679,8 @@ jiminy/
 │   ├── engine.py        reasoning engine
 │   ├── norms.py         normative rule representation
 │   ├── yaml_loader.py   scenario parser
+│   ├── aspic/           ASPIC+ structured argumentation
+│   ├── causal/          optional causal reasoning subsystem
 │   └── visualization/   argumentation graph visualizers
 │
 ├── scenarios/           example normative scenarios
@@ -522,6 +713,13 @@ Run the full test suite (ensure your virtual environment is activated):
 ```bash
 source venv/bin/activate  # if not already active
 python3 -m pytest
+```
+
+The two research subsystems can be run independently:
+
+```bash
+.venv/bin/python -m pytest tests/test_aspic_*.py -q
+.venv/bin/python -m pytest tests/test_causal_*.py -q
 ```
 
 For verbose execution including debug logs and printed explanations:
@@ -768,6 +966,26 @@ python3 -m tui.run_tui scenarios/candy_unified.yaml
 ```
 
 You will be able to activate or deactive the w_1 using the keyboard.
+
+---
+
+# Continuing Development
+
+To continue on another machine:
+
+```bash
+git clone https://github.com/jiminy-framework/jiminy.git
+cd jiminy
+git checkout feature/causal-reasoning-phase-iii
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[test]"
+.venv/bin/python -m pytest -q
+```
+
+The plan and per-item evidence are in `docs/superpowers/plans/`,
+`ASPIC_PLUS_ROADMAP.md`, `ASPIC_PLUS_IMPLEMENTATION_REPORT.md`,
+`CAUSAL_REASONING_ROADMAP.md` and `CAUSAL_REASONING_IMPLEMENTATION_REPORT.md`.
 
 ---
 

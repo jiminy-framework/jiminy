@@ -2,13 +2,18 @@
 # CONTROLLER FOR JIMINY TUI — FINAL WORKING VERSION
 # ==============================================================================
 
+import json
+
 from jiminy.yaml_loader import load_scenario
 from jiminy import Jiminy
+from jiminy.aspic.integration import from_jiminy
+from jiminy.causal.model import CausalModel
 from jiminy.visualization.argumentation_visualizer import ArgumentationVisualizer
+
 
 class JiminyController:
 
-    def __init__(self, scenario_path):
+    def __init__(self, scenario_path, causal_model_path=None):
 
         (
             self.possible_context,
@@ -44,6 +49,24 @@ class JiminyController:
         self.last_actions = []
         self.last_args_description = {}
         self.last_graph_path = None
+
+        # Optional causal model for the causal panel.
+        self.causal_model = self.load_causal_model(causal_model_path)
+
+
+    # ------------------------------------------------------------
+    def load_causal_model(self, path):
+        """Load a causal model from a JSON scenario file, if a path is given."""
+        if not path:
+            return None
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+        return CausalModel.from_dict(data)
+
+
+    def build_aspic_theory(self, active_facts):
+        """Build an ASPIC+ theory from the current JIMINY state."""
+        return from_jiminy(self.jim, set(active_facts))
 
 
     # ------------------------------------------------------------

@@ -1,0 +1,17 @@
+{
+  "name": "sensor_failure",
+  "description": "Mobile robot: a failed sensor hides an obstacle, creating danger and collision unless braking.",
+  "variables": [
+    {"name": "obstacle", "domain": [0, 1], "exogenous": true, "description": "obstacle present"},
+    {"name": "sensor_ok", "domain": [0, 1], "exogenous": true, "description": "sensor functioning"},
+    {"name": "brake", "domain": [0, 1], "exogenous": true, "description": "braking action"},
+    {"name": "detected", "domain": [0, 1], "exogenous": false, "description": "obstacle detected"},
+    {"name": "danger", "domain": [0, 1], "exogenous": false, "description": "undetected danger present"},
+    {"name": "collision", "domain": [0, 1], "exogenous": false, "description": "collision occurs"}
+  ],
+  "equations": [
+    {"target": "detected", "parents": ["obstacle", "sensor_ok"], "expression": "obstacle and sensor_ok"},
+    {"target": "danger", "parents": ["obstacle", "detected"], "expression": "obstacle and (0 if detected else 1)"},
+    {"target": "collision", "parents": ["brake", "danger"], "expression": "(0 if brake else 1) and danger"}
+  ]
+}
