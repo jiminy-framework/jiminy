@@ -15,11 +15,11 @@ Policy:
 
 This resolves the Phase VI discrepancy between the release candidate
 ``v0.3.0-phase-vi`` and the package version ``0.1.0``, and aligns the Phase VI-B
-release candidate with the proposed tag ``v0.3.0-rc.1``.
+remediation release candidate with the tag ``v0.3.1-rc.1``.
 """
 
-PACKAGE_VERSION = "0.3.0"
-RELEASE_LABEL = "v0.3.0-rc.1"
+PACKAGE_VERSION = "0.3.1"
+RELEASE_LABEL = "v0.3.1-rc.1"
 RELEASE_STAGE = "release-candidate"
 
 VERSION_POLICY = {

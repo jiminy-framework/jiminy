@@ -46,6 +46,11 @@ htmlcov/
 # Local draft documentation (not versioned for now)
 docs/jair_base_explicacion.md
 
+# Pre-existing user-owned local files (not part of the release)
+/Example.md
+/notebooks/Example.py
+/scenarios/jair_alt.yaml
+
 # Generated Doxygen output
 doxygen/
 

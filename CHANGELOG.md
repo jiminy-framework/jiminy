@@ -4,6 +4,30 @@ All notable changes to JIMINY are recorded here. This project follows a
 release-candidate label for pre-release tags and a PEP 440 package version for
 the Python distribution.
 
+## [0.3.1-rc.1] — 2026-12-14
+
+Remediation release candidate superseding the withdrawn `v0.3.0-rc.1`. There is
+no scientific or behavioural change to the engine; this release corrects
+release-process defects found when the `v0.3.0-rc.1` commit was checked against
+`JIMINY_PRE_RELEASE_AUDIT.md`.
+
+### Fixed
+
+- Pre-existing user-owned files (`Example.md`, `notebooks/Example.py`,
+  `scenarios/jair_alt.yaml`) are no longer version-controlled. They remain on
+  disk and are ignored; they had been included in the withdrawn `v0.3.0-rc.1`
+  commit without explicit authorization.
+- The release manifest now records the release commit and the verified test
+  result before tagging, as required by the pre-release audit (§11).
+- Release-state documents (release notes, checklist, project status, roadmap)
+  now record the actual commit/tag/push state instead of the preparation state.
+- The withdrawn `v0.3.0-rc.1` tag is replaced by `v0.3.1-rc.1`.
+
+### Changed
+
+- Package version `0.3.1` (PEP 440); release label/tag `v0.3.1-rc.1`. Phase
+  suffixes remain confined to the release label.
+
 ## [0.3.0-rc.1] — 2026-12-13
 
 Release candidate for JIMINY 0.3.0. Phase VI-B scientific hardening, decision

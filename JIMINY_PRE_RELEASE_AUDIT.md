@@ -1,8 +1,17 @@
 # JIMINY Pre-Release Audit — v0.3.0-rc.1
 
+> **Superseded (2026-12-14).** This audit records the preparation state for
+> `v0.3.0-rc.1`. The subsequent commit was checked against it and found
+> non-conforming: it included the pre-existing user files excluded in §2.2/§13,
+> and the release manifest was not regenerated per §11 before tagging. The
+> `v0.3.0-rc.1` tag was withdrawn and remediation was released as
+> `v0.3.1-rc.1` (see `JIMINY_RELEASE_CANDIDATE_CHECKLIST.md` §10). The audit
+> text below is preserved as the historical record.
+>
 > Prepared release candidate audit. No commit, tag, push, reset, clean or Git
-> history rewrite was performed. The release candidate is **prepared but not
-> released**. Phase VI and Phase VI-B raw scientific evidence is preserved.
+> history rewrite was performed during preparation. The release candidate was
+> **prepared but not released** at the time of this audit. Phase VI and Phase
+> VI-B raw scientific evidence is preserved.
 
 ## 1. Executive summary
 

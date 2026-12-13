@@ -24,6 +24,6 @@ def test_package_version_is_authoritative_and_consistent():
 
 
 def test_release_label_carries_rc_suffix_not_package_version():
-    assert RELEASE_LABEL == "v0.3.0-rc.1"
+    assert RELEASE_LABEL == "v0.3.1-rc.1"
     assert "-" not in PACKAGE_VERSION
     assert version_info()["phase_suffix_location"] == "release_label only"

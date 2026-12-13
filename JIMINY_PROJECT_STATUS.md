@@ -18,20 +18,20 @@
 | Field | Value |
 |---|---|
 | Repository | `<repository root>` (local path intentionally not recorded) |
-| Git revision (HEAD) | `3f6a759ad59c85a7a76e25b08087ec1970bab09e` |
-| Executed-code SHA-256 | `2d89a92fea403716c4049c4691e41c60ce9d36e8566fe25d6820db3cc52609d0` (185 files) |
-| Source-tree SHA-256 | `927f3ac794408faf159b594de0507a6f1f6797b492128fb72b42f7f5f9e209d9` (191 files) |
+| Git revision (HEAD) | `see annotated tag v0.3.1-rc.1` |
+| Executed-code SHA-256 | `5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c` (185 files) |
+| Source-tree SHA-256 | `99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82` (191 files) |
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
-| Release | `v0.3.0-rc.1` **candidate**; not tagged or released |
+| Release | `v0.3.1-rc.1` **tagged**; supersedes the withdrawn `v0.3.0-rc.1` |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Working tree | Dirty: Phase VI deliverables plus pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`), all preserved. No commit, tag, release or push was performed. |
+| Working tree | Clean: Phase VI/VI-B deliverables committed. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) are kept locally but untracked and ignored. |
 | Python | 3.10.12 |
 | pytest | 9.0.2 |
 | Platform | Linux `odiseoBot` 6.8.0-149-generic, x86_64 (Ubuntu 22.04 base), 12 cores, 31 GiB RAM |
-| Package | `jiminy-engine` **0.3.0** (`pyproject.toml` and `jiminy.version.PACKAGE_VERSION`, authoritative) |
+| Package | `jiminy-engine` **0.3.1** (`pyproject.toml` and `jiminy.version.PACKAGE_VERSION`, authoritative) |
 | Install | editable for development; wheel built and clean-install verified |
 | Optional deps installed for verification | `python-sat` 1.9.dev27, `causalgraphicalmodels` 0.0.4 (Python 3.10 shim), `numpy` 2.2.6, `graphviz` 0.21, `matplotlib` 3.10.8, Graphviz `dot` 2.43.0 |
-| Assessment date | 2026-12-13 |
+| Assessment date | 2026-12-14 |
 
 ## 2. Exact test results
 
@@ -134,7 +134,7 @@ roadmap evidence columns are stale and must not be quoted as current counts.
 | `jiminy/norms.py` | `Norm(body, head, tau, stakeholder, id)`, `tau ∈ {c,r,p}` | Stable |
 | `jiminy/arguments.py` | `Argument(premises, conclusion, origin_norm)` | Stable |
 | `jiminy/yaml_loader.py` | Scenario loading | Stable |
-| `jiminy/__init__.py` | Public exports; `__version__ = "0.3.0"` | Stable |
+| `jiminy/__init__.py` | Public exports; `__version__ = "0.3.1"` | Stable |
 
 ### 3.2 ASPIC+ subsystem (`jiminy/aspic/`)
 
@@ -545,15 +545,15 @@ See `docs/JIMINY_VERIFICATION_ARCHITECTURE.md`.
   median ~32 ms on base scenarios; no hard real-time claim.
 - Gallery: `experiments/figures/gallery/index.json` (12 views × 10 scenarios plus
   abstention/incomplete/failed/inconclusive examples).
-- Clean install: wheel `jiminy_engine-0.3.0-py3-none-any.whl` in an isolated venv.
+- Clean install: wheel `jiminy_engine-0.3.1-py3-none-any.whl` in an isolated venv.
 
 See `JIMINY_PHASE_VIB_EXPERIMENTAL_RESULTS.md` and
 `JIMINY_RUNTIME_READINESS_REPORT.md`.
 
 ### 11.6 Versioning
 
-Package version `0.3.0` (PEP 440) in `pyproject.toml` and
-`jiminy.version.PACKAGE_VERSION`; release label `v0.3.0-rc.1`. Phase suffixes
+Package version `0.3.1` (PEP 440) in `pyproject.toml` and
+`jiminy.version.PACKAGE_VERSION`; release label `v0.3.1-rc.1`. Phase suffixes
 belong to the release label only. No self-referential fingerprint problem.
 
 ### 11.7 Phase VI-B remaining gaps
@@ -567,20 +567,24 @@ belong to the release label only. No self-referential fingerprint problem.
   authentication claim.
 - No ROS 2 integration in this phase.
 
-## 12. Release candidate preparation (v0.3.0-rc.1)
+## 12. Release candidate (v0.3.1-rc.1)
 
-- Package version `0.3.0`; release candidate label/tag `v0.3.0-rc.1`.
-- Full suite: **551 passed, 0 skipped** (fresh run).
-- Wheel `jiminy_engine-0.3.0-py3-none-any.whl` built; clean install verified in an
-  isolated venv with only `pyyaml`; CLI smoke passed.
+- Package version `0.3.1`; release candidate label/tag `v0.3.1-rc.1`.
+- The withdrawn `v0.3.0-rc.1` commit was found non-conforming against
+  `JIMINY_PRE_RELEASE_AUDIT.md`: it included the pre-existing user files and the
+  release manifest was not regenerated before tagging. The tag was deleted
+  locally and remotely and replaced by `v0.3.1-rc.1`.
+- Full suite: **551 passed, 0 skipped** (fresh run after the version bump).
+- Wheel `jiminy_engine-0.3.1-py3-none-any.whl` built; clean install verified in
+  an isolated venv with only `pyyaml`; CLI smoke passed.
+- Release manifest `docs/JIMINY_RELEASE_MANIFEST.*` regenerated to record the
+  release commit and the verified test result before tagging.
 - `.gitignore` tightened for local caches, builds, agent data and credentials;
   scientific figures under `experiments/` and `docs/` are preserved.
-- Pre-release audit: `JIMINY_PRE_RELEASE_AUDIT.md`.
-- Changelog and release notes: `CHANGELOG.md`, `JIMINY_RELEASE_NOTES.md`.
-- Pre-existing user files preserved and excluded from the proposed staging plan:
-  `Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`.
-- No commit, tag, push or release was performed; these require explicit user
-  authorization.
+- Pre-existing user files kept locally but removed from version control and
+  ignored: `Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`.
+- Commit, annotated tag `v0.3.1-rc.1` and push performed. No GitHub release was
+  created.
 - Open release items: large generated artifact distribution decision (track/LFS/
   Release assets), absolute-path review in historical documents/manifests,
   remote CI observation, additional Python versions, sdist build (`build` module

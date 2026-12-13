@@ -1,9 +1,9 @@
-# JIMINY 0.3.0 Release Candidate — Release Notes
+# JIMINY 0.3.1 Release Candidate — Release Notes
 
-**Release candidate:** `v0.3.0-rc.1`
-**Package version:** `0.3.0`
-**Status:** prepared, not tagged or released. No commit, tag, push or GitHub
-release was performed during preparation.
+**Release candidate:** `v0.3.1-rc.1`
+**Package version:** `0.3.1`
+**Status:** tagged as annotated `v0.3.1-rc.1` and pushed; supersedes the
+withdrawn `v0.3.0-rc.1`. No GitHub release was created.
 
 ## Summary
 
@@ -12,6 +12,14 @@ architecture and runtime readiness. It does not add a new reasoning paradigm.
 The principal scientific correction is the decision-metric audit: Phase VI
 abstentions were counted as normatively acceptable and as avoidable adverse
 outcomes; corrected selected-only rates are reported with explicit denominators.
+
+## Remediation since v0.3.0-rc.1
+
+The `v0.3.0-rc.1` commit did not satisfy `JIMINY_PRE_RELEASE_AUDIT.md`: it
+included the pre-existing user-owned files that the audit excludes from all
+commits, and the release manifest was not regenerated to record the release
+commit before tagging. This release corrects both defects and updates the
+release-state documents. The `v0.3.0-rc.1` tag was deleted locally and remotely.
 
 ## Highlights
 
@@ -37,12 +45,12 @@ outcomes; corrected selected-only rates are reported with explicit denominators.
 | Check | Result |
 |---|---|
 | Full regression suite | **551 passed, 0 skipped** (`.venv/bin/python -m pytest -q`) |
-| Wheel build | `jiminy_engine-0.3.0-py3-none-any.whl` built with `pip wheel` |
+| Wheel build | `jiminy_engine-0.3.1-py3-none-any.whl` built with `pip wheel` |
 | Clean install | isolated venv with only `pyyaml`; import and CLI smoke passed |
-| Package/module version | `0.3.0` / `0.3.0` |
-| Release label | `v0.3.0-rc.1` |
-| Executed-code SHA-256 | `2d89a92fea403716c4049c4691e41c60ce9d36e8566fe25d6820db3cc52609d0` (185 files) |
-| Source-tree SHA-256 | `927f3ac794408faf159b594de0507a6f1f6797b492128fb72b42f7f5f9e209d9` (191 files) |
+| Package/module version | `0.3.1` / `0.3.1` |
+| Release label | `v0.3.1-rc.1` |
+| Executed-code SHA-256 | `5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c` (185 files) |
+| Source-tree SHA-256 | `99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82` (191 files) |
 
 The `build` module was unavailable, so an sdist was not built; the wheel was
 built with `pip wheel`. Only Python 3.10.12 was available. Remote CI was not
@@ -65,7 +73,7 @@ observed.
 
 ## Upgrade notes
 
-- The package version is `0.3.0`; phase suffixes belong only to release labels.
+- The package version is `0.3.1`; phase suffixes belong only to release labels.
 - Historical Phase VI raw results are preserved unchanged; Phase VI-B results are
   separate.
 - Existing decision policy identifiers and versions are preserved; new policies
@@ -85,7 +93,8 @@ observed.
   integration, process isolation and expanded independent validation remain
   pending.
 
-## Release actions not taken
+## Release actions
 
-No commit, annotated tag, push or GitHub release was performed. These require
-explicit user authorization after reviewing `JIMINY_PRE_RELEASE_AUDIT.md`.
+- Commit, annotated tag `v0.3.1-rc.1` and push: performed.
+- GitHub release: not created.
+- Withdrawn tag `v0.3.0-rc.1`: deleted locally and remotely.

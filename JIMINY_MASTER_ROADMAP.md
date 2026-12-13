@@ -13,14 +13,14 @@
 
 | Field | Value |
 |---|---|
-| Git revision (HEAD) | `3f6a759ad59c85a7a76e25b08087ec1970bab09e` |
-| Executed-code SHA-256 | `2d89a92fea403716c4049c4691e41c60ce9d36e8566fe25d6820db3cc52609d0` |
-| Source-tree SHA-256 | `927f3ac794408faf159b594de0507a6f1f6797b492128fb72b42f7f5f9e209d9` |
+| Git revision (HEAD) | `see annotated tag v0.3.1-rc.1` |
+| Executed-code SHA-256 | `5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c` |
+| Source-tree SHA-256 | `99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82` |
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
-| Release | `v0.3.0-rc.1` candidate; not tagged or released |
+| Release | `v0.3.1-rc.1` tagged; supersedes withdrawn `v0.3.0-rc.1` |
 | Branch | `feature/causal-reasoning-phase-iii` |
 | Test suite | 551 passed, 0 skipped (Phase VI-B) |
-| Package | `jiminy-engine` 0.3.0 (PEP 440) |
+| Package | `jiminy-engine` 0.3.1 (PEP 440) |
 | Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels` (Python 3.10 shim), `numpy`, `graphviz`, `matplotlib`, Graphviz `dot` 2.43.0 |
 
 ## 2. Inherited subsystems (summary)
@@ -242,7 +242,7 @@ Frozen protocol: `experiments/protocols/phase_vib_protocol.md`.
 | VIB-13 | P1 | Controlled ablation | EXECUTED | `controlled_ablation.json`; C1/C2 `NOT_APPLICABLE` |
 | VIB-14 | P1 | Runtime evaluation | EXECUTED | `runtime_eval.json`; 3 repetitions; no hard real-time claim |
 | VIB-15 | P1 | Visualization gallery | COMPLETE | 12 views × 10 scenarios + 4 explicit examples |
-| VIB-16 | P0 | Release consistency | COMPLETE | Package 0.3.0; label `v0.3.0-rc.1`; isolated clean install |
+| VIB-16 | P0 | Release consistency | COMPLETE | Package 0.3.1; label `v0.3.1-rc.1`; isolated clean install |
 | VIB-17 | P1 | Persistent deliverables | COMPLETE | Phase VI-B reports/docs/task matrix |
 | VIB-18 | P2 | Expanded independent validation | DEFERRED | Phase VI reference results preserved; larger/seeded instances not run |
 | VIB-19 | P2 | Process isolation for expensive operations | NOT IMPLEMENTED | Cooperative cancellation only |
@@ -258,24 +258,26 @@ Frozen protocol: `experiments/protocols/phase_vib_protocol.md`.
 5. Add proof-complexity certificates and cryptographic authentication.
 6. Conduct the systematic literature review before any novelty claim.
 7. Keep Phase VI and Phase VI-B artifacts separate and immutable.
-8. Do not commit, tag, release or push without explicit user authorization.
+8. Commit, tag, release and push only with explicit user authorization (granted
+   for the `v0.3.1-rc.1` remediation).
 
-## 9. Release candidate preparation (v0.3.0-rc.1)
+## 9. Release candidate (v0.3.1-rc.1)
 
 | Item | Status | Evidence |
 |---|---|---|
-| Package version `0.3.0` | VERIFIED | `pyproject.toml`, `jiminy.version`, `jiminy.__version__` |
-| Release label/tag `v0.3.0-rc.1` | PREPARED | tag does not exist yet |
+| Package version `0.3.1` | VERIFIED | `pyproject.toml`, `jiminy.version`, `jiminy.__version__` |
+| Release label/tag `v0.3.1-rc.1` | TAGGED | annotated tag created and pushed |
 | Full regression suite | VERIFIED | 551 passed, 0 skipped |
-| Wheel build | VERIFIED | `jiminy_engine-0.3.0-py3-none-any.whl` |
+| Wheel build | VERIFIED | `jiminy_engine-0.3.1-py3-none-any.whl` |
 | Clean install | VERIFIED | isolated venv, only `pyyaml`; CLI smoke |
-| Repository hygiene | IMPLEMENTED | `.gitignore` updated; scientific artifacts preserved |
+| Repository hygiene | IMPLEMENTED | `.gitignore` updated; user files untracked; scientific artifacts preserved |
 | Security/privacy audit | PERFORMED | no credentials/internal addresses in candidate contents |
 | OpenCode/Superpowers audit | PERFORMED | external plugins not vendored; plans tracked; local caches ignored |
-| Pre-release audit | DOCUMENTED | `JIMINY_PRE_RELEASE_AUDIT.md` |
-| Commit/tag/push | PENDING AUTHORIZATION | proposed plan in the audit |
-| Large artifact distribution | REVIEW_REQUIRED | figures/reports 19 MB + 20 MB; stale wheel ignored |
-| Absolute-path review | REVIEW_REQUIRED | historical docs/manifests; preserve history |
+| Pre-release audit | DOCUMENTED | `JIMINY_PRE_RELEASE_AUDIT.md` (superseded note added) |
+| Commit/tag/push | COMPLETE | `v0.3.1-rc.1`; withdrawn `v0.3.0-rc.1` deleted locally and remotely |
+| Release-process remediation | COMPLETE | user files untracked; manifest regenerated; release docs updated |
+| Large artifact distribution | DECIDED | track figures/reports as-is; stale wheel ignored |
+| Absolute-path review | DECIDED | historical docs/manifests preserved as historical records |
 | sdist build | NOT PERFORMED | `build` module unavailable |
 | Additional Python versions | NOT TESTED | only 3.10.12 available |
 | Remote CI | NOT OBSERVED | not claimed |

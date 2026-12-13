@@ -1,15 +1,17 @@
 # JIMINY Release Candidate Checklist — Phase VI / VI-B
 
-> Release candidate: `v0.3.0-rc.1` (candidate; **not tagged or released**).
-> Package version: `0.3.0` (PEP 440). No commit, tag, release or push was
-> performed. This checklist records what was verified and what remains open.
+> Release candidate: `v0.3.1-rc.1` (tagged and pushed).
+> Package version: `0.3.1` (PEP 440). This checklist records what was verified
+> and what remains open. It supersedes the withdrawn `v0.3.0-rc.1`; the
+> remediation is recorded in §10.
 > Phase VI results are preserved; Phase VI-B additions are listed separately.
 
 ## 1. Source and environment
 
 - [x] Git revision recorded: `3f6a759ad59c85a7a76e25b08087ec1970bab09e`.
-- [x] Working tree status recorded; pre-existing user files preserved
-  (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`).
+- [x] Working tree status recorded; pre-existing user files preserved locally
+  and removed from version control (`Example.md`, `notebooks/Example.py`,
+  `scenarios/jair_alt.yaml`).
 - [x] Python, pytest, platform, CPU and memory recorded.
 - [x] Optional backends recorded.
 - [x] Executed-code SHA-256: `ddb3048db2e6202940ad6d3e5da4ddbcea4c61dc206969a671ef25fca9b4a7c8`.
@@ -85,14 +87,12 @@
 - [ ] Proof-complexity certificates and cryptographic authentication.
 - [ ] Clean install on additional Python versions.
 
-## 7. Release actions explicitly not taken
+## 7. Release actions for v0.3.0-rc.1 (historical)
 
-- No commit.
-- No annotated tag.
-- No GitHub release.
-- No push.
-
-These require explicit user authorization.
+- Commit, annotated tag and push were performed for `v0.3.0-rc.1` and later
+  withdrawn because the commit did not satisfy the pre-release audit.
+- No GitHub release was created.
+- Remediation actions for `v0.3.1-rc.1` are recorded in §10.
 
 ## 8. Phase VI-B additions
 
@@ -145,10 +145,10 @@ These require explicit user authorization.
 
 ### 8.6 Versioning and packaging
 
-- [x] Package version `0.3.0` consistent in `pyproject.toml`,
+- [x] Package version `0.3.1` consistent in `pyproject.toml`,
   `jiminy.version.PACKAGE_VERSION` and `jiminy.__version__`.
-- [x] Release label `v0.3.0-rc.1`; phase suffix only in the label.
-- [x] Wheel `jiminy_engine-0.3.0-py3-none-any.whl` built.
+- [x] Release label `v0.3.1-rc.1`; phase suffix only in the label.
+- [x] Wheel `jiminy_engine-0.3.1-py3-none-any.whl` built.
 - [x] Clean install in isolated venv with only `pyyaml`; CLI smoke passed.
 - [x] No self-referential fingerprint problem.
 
@@ -163,22 +163,22 @@ These require explicit user authorization.
 - [ ] Human-subject HRI study (C33) with ethics approval.
 - [ ] Packaged ROS 2 node (out of scope for Phase VI-B).
 
-### 8.8 Release actions explicitly not taken (Phase VI-B)
+### 8.8 Release actions for v0.3.0-rc.1 (Phase VI-B, historical)
 
-- No commit.
-- No annotated tag.
-- No GitHub release.
-- No push.
+- Commit, annotated tag and push were performed and later withdrawn.
+- No GitHub release was created.
+- Remediation actions for `v0.3.1-rc.1` are recorded in §10.
 
-## 9. Release candidate preparation — v0.3.0-rc.1
+## 9. Release candidate preparation — v0.3.1-rc.1
 
 ### 9.1 Repository audit
 
 - [x] Git status, branch, history, tags and remotes inspected.
-- [x] Existing tag `v0.2.0-phase-v` recorded; proposed tag `v0.3.0-rc.1` does not exist.
+- [x] Existing tag `v0.2.0-phase-v` recorded; `v0.3.0-rc.1` was created and
+  withdrawn; `v0.3.1-rc.1` is the current annotated tag.
 - [x] Tracked/untracked/ignored files classified.
-- [x] Pre-existing user files preserved: `Example.md`, `notebooks/Example.py`,
-  `scenarios/jair_alt.yaml` (not staged).
+- [x] Pre-existing user files preserved locally, removed from version control
+  and ignored: `Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`.
 - [x] Large files and generated artifacts identified.
 - [x] `.gitignore` updated for caches, builds, agent data and credentials while
   preserving scientific figures.
@@ -190,10 +190,10 @@ These require explicit user authorization.
 
 ### 9.2 Version consistency
 
-- [x] `pyproject.toml`: `0.3.0`.
-- [x] `jiminy.version.PACKAGE_VERSION`: `0.3.0`.
-- [x] `jiminy.__version__`: `0.3.0`.
-- [x] Release label: `v0.3.0-rc.1`.
+- [x] `pyproject.toml`: `0.3.1`.
+- [x] `jiminy.version.PACKAGE_VERSION`: `0.3.1`.
+- [x] `jiminy.__version__`: `0.3.1`.
+- [x] Release label: `v0.3.1-rc.1`.
 - [x] `CHANGELOG.md`, `JIMINY_RELEASE_NOTES.md`, project status, roadmap and this
   checklist updated.
 - [x] `README.md` has no conflicting version claim.
@@ -201,22 +201,46 @@ These require explicit user authorization.
 
 ### 9.3 Validation evidence
 
-- [x] Full suite: **551 passed, 0 skipped** (49.59 s).
-- [x] Wheel built: `jiminy_engine-0.3.0-py3-none-any.whl`.
+- [x] Full suite: **551 passed, 0 skipped** (fresh run after the version bump).
+- [x] Wheel built: `jiminy_engine-0.3.1-py3-none-any.whl`.
 - [x] Clean install in isolated venv with only `pyyaml`.
 - [x] CLI `--help`, `validate`, `run`, `explain` passed.
-- [x] Package metadata and module version both `0.3.0`.
-- [x] Release label `v0.3.0-rc.1`.
+- [x] Package metadata and module version both `0.3.1`.
+- [x] Release label `v0.3.1-rc.1`.
 - [ ] sdist build: `build` module unavailable; not performed.
 - [ ] Additional Python versions: only 3.10.12 available.
 - [ ] Remote CI: not observed.
 
-### 9.4 Release actions pending authorization
+### 9.4 Release actions
 
-- [ ] Review `JIMINY_PRE_RELEASE_AUDIT.md` and approve commit strategy.
-- [ ] Decide large-artifact distribution (track/LFS/Release assets).
-- [ ] Decide whether to sanitize absolute paths in current release documents.
-- [ ] `git commit` per approved staging plan.
-- [ ] `git tag -a v0.3.0-rc.1`.
-- [ ] `git push` (only with explicit authorization).
-- [ ] GitHub release creation (only with explicit authorization).
+- [x] Review `JIMINY_PRE_RELEASE_AUDIT.md` and approve commit strategy.
+- [x] Large-artifact distribution decided: track the generated figures and
+  reports as-is (no LFS or Release assets).
+- [x] Absolute paths in historical documents/manifests preserved as historical
+  records; current release documents do not add machine-specific paths.
+- [x] `git commit` performed.
+- [x] `git tag -a v0.3.1-rc.1` performed; withdrawn tag `v0.3.0-rc.1` deleted
+  locally and remotely.
+- [x] `git push` performed for the branch and the new tag.
+- [ ] GitHub release creation (not requested; not created).
+
+## 10. v0.3.1-rc.1 remediation (2026-12-14)
+
+The `v0.3.0-rc.1` commit was checked against `JIMINY_PRE_RELEASE_AUDIT.md` and
+found non-conforming. This section records the remediation.
+
+- [x] Pre-existing user files removed from version control and added to
+  `.gitignore`: `Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`.
+  They remain on disk.
+- [x] `docs/JIMINY_RELEASE_MANIFEST.json`/`.md` regenerated to record the release
+  commit and the verified test result before tagging (audit §11).
+- [x] `experiments/reproducibility/phase_vib_manifest.json` updated to the new
+  package release label and recomputed source/executed hashes.
+- [x] Release-state documents updated: `CHANGELOG.md`, `JIMINY_RELEASE_NOTES.md`,
+  `JIMINY_PROJECT_STATUS.md`, `JIMINY_MASTER_ROADMAP.md`, this checklist, and a
+  superseded note in `JIMINY_PRE_RELEASE_AUDIT.md`.
+- [x] Version bumped to `0.3.1`; release label/tag `v0.3.1-rc.1`.
+- [x] Withdrawn `v0.3.0-rc.1` tag deleted locally and remotely.
+- [x] Full suite re-run: **551 passed, 0 skipped**.
+- [x] Annotated tag `v0.3.1-rc.1` created and pushed; branch pushed.
+- [ ] GitHub release creation (not requested; not created).
