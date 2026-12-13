@@ -1,8 +1,8 @@
 {
-  "base_commit": "3f6a759ad59c85a7a76e25b08087ec1970bab09e",
+  "base_commit": "3608d992921d4575cbe049c514afafdecba63237",
   "environment": {
-    "captured_at_utc": "2026-12-13T23:18:00.688080+00:00",
-    "git_revision": "3f6a759ad59c85a7a76e25b08087ec1970bab09e",
+    "captured_at_utc": "2026-12-13T23:53:49.714538+00:00",
+    "git_revision": "3608d992921d4575cbe049c514afafdecba63237",
     "machine": "x86_64",
     "packages": {
       "causalgraphicalmodels": "0.0.4",
@@ -18,7 +18,7 @@
     "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
     "python_executable": "/home/odiseo/Projects/jiminyFramework/src/jiminy/.venv/bin/python"
   },
-  "executed_code_hash": "2d89a92fea403716c4049c4691e41c60ce9d36e8566fe25d6820db3cc52609d0",
+  "executed_code_hash": "5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c",
   "executed_file_count": 185,
   "files": {
     "cli/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -81,7 +81,7 @@
     "jiminy/scenario/reports.py": "dc47c8c997eecd33f0f479a68a6992807b7dec27ec852c4cbaf1266d97396cd4",
     "jiminy/scenario/runner.py": "843c02144580bdbc2566012453601cae2852ae603f09659f26a6a5492b1b4da1",
     "jiminy/scenario/schema.py": "7fa239b13ea3d7c73c1579950bc4b395450355138f8c8f7677aaf8c9d90d2a2f",
-    "jiminy/version.py": "ba99dbc20efa3c23e6dffffbf124745bb240c1b49e0c904d059c3f1f3a2e9acb",
+    "jiminy/version.py": "f63a9b056c0a83505c7e11687fd7e41ea3d97f49c1c60b74bfae5e7f9a25f3cc",
     "jiminy/visualization/__init__.py": "eeeefeff7637019e67d7a53ac75a8b2ddce0a80fd24ad953e461518c0bc54d80",
     "jiminy/visualization/argumentation_visualizer.py": "45a3d428b2758f7d0bd0eb145972cae598cce59f4d4c6b03ec84ae9b1fab7ea6",
     "jiminy/visualization/graph.py": "30962505ff750c80d0667601b84aa456a89c6d92cb4619bb41b96381864e3c83",
@@ -89,7 +89,7 @@
     "jiminy/visualization/views.py": "cc13fc8405dbf3fd971f121beb5a19367fb9423ad953c0d5bf4a349ccedcf0d8",
     "jiminy/visualization/visualizer.py": "52099be70cc9b50acf7fd0de285a570a5d160a28f2d2040e91940903a7d0558b",
     "jiminy/yaml_loader.py": "a3343c76cb82d8f2ece33f7dab6a647e9f1b044e8bededbca40cf8f54190b22a",
-    "pyproject.toml": "91885b172b7a07ac41053493922ec2a2fe03751aa1c02fe31e4e59b91e97f0d7",
+    "pyproject.toml": "6b5cdd82b9a1bddc9b6ad18dd653bcd0db57520848b538fe260899ec18447fe1",
     "requirements.txt": "c4bb7499e4f9c2d30baa7e568365b9414065d0e2fd83b35176aa44e8963cc43e",
     "scenarios/agrobot.yaml": "3bf4324f0cd5f53e2ae45c047ac89d9bb97c54d6d66ccfd78b39cde5cd2ad46b",
     "scenarios/candy_unified.yaml": "3e7e3361f23971be02cb98d924572e4ada3302b267444e317e2eae227111af13",
@@ -183,7 +183,7 @@
     "tests/test_phase_vib_decision.py": "eb59789f9f4e9e7f162ed7dc0c1b3036e122542e9bf15642deb6964c268cc99b",
     "tests/test_phase_vib_observation.py": "d48b1396a0708480241888f4a4c28ec767ad60a3535d8946e91acd5cef41a864",
     "tests/test_phase_vib_reasoning.py": "1afd99926371249d611c2f8a6723776cb03aee312ed2107c8ac3659e83379240",
-    "tests/test_phase_vib_version.py": "bfb61f3ab678ea98776e14aaa8af366f41aedef33f947f29a0e5fa926a45eb9c",
+    "tests/test_phase_vib_version.py": "409cb0aec856154b7c97dfa62f0b185075e854ead9fcb17827d4af87f2594ff9",
     "tests/test_priority_semantics.py": "b89c4c3e431b7552993ab4c72d3733476cbfca50a2064ebd791ad2ed2e9be485",
     "tests/test_ros2_adapter.py": "11bd05447d07a043c469783ee497690295b304fd928540d8be546836cd35565c",
     "tests/test_scenario_reports.py": "44d946dcf9a568f3f3f336e84fe1e0c1a554c2a0eacdefa2241fc0eb85280afd",
@@ -207,11 +207,11 @@
     "tui/app/results_panel.py": "56927f8234f3f492d804d64f820edc53f6392c4e16f6a5e6238821e83ae6a93d",
     "tui/run_tui.py": "b51e4e536095d52bf2ca42a9bb079efcbe73cb222d8af076a0b2464716b3c8e6"
   },
-  "generated_at_utc": "2026-12-13T23:18:00.688104+00:00",
+  "generated_at_utc": "2026-12-13T23:53:49.714558+00:00",
   "hash_algorithm": "sha256-tree (sorted relative path + NUL + file sha256 digest)",
   "manifest_version": "1.0",
-  "release": "v0.3.0-rc.1",
-  "release_commit": "working tree; no commit/tag/release performed",
+  "release": "v0.3.1-rc.1",
+  "release_commit": "3608d992921d4575cbe049c514afafdecba63237",
   "scope": {
     "excluded": [
       "Example.md",
@@ -243,7 +243,7 @@
     ]
   },
   "source_file_count": 191,
-  "source_tree_hash": "927f3ac794408faf159b594de0507a6f1f6797b492128fb72b42f7f5f9e209d9",
+  "source_tree_hash": "99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82",
   "test_command": ".venv/bin/python -m pytest -q",
   "test_result": "551 passed, 0 skipped"
 }
