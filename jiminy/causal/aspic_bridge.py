@@ -16,6 +16,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from hashlib import sha1
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
+from urllib.parse import quote
 
 from ..aspic.language import Contrariness, DefeasibleRule, KnowledgeBase, Literal, Rule
 from ..aspic.preferences import PreferenceRelation
@@ -25,18 +26,71 @@ from .causes import actual_causes, causal_responsibility
 from .model import CausalModel
 
 
-def _sanitize(value: Any) -> str:
-    text = str(value)
-    return "".join(
-        ch if ch.isalnum() or ch in "_-:" else "_" for ch in text
-    )
+def _encode_name(name: str) -> str:
+    """Encode a name so that distinct names yield distinct tokens.
+
+    Already-safe identifiers are left unchanged for readability and backwards
+    compatibility (``F`` stays ``F``).  Any other name is percent-encoded,
+    which is reversible and therefore collision-free.
+    """
+    if name and all(ch.isalnum() or ch in "_-" for ch in name):
+        return name
+    # ``~`` cannot start a safe name, so this branch cannot collide with one.
+    return "~" + quote(name, safe="")
+
+
+def _encode_value(value: Any) -> str:
+    """Encode a causal value injectively.
+
+    Bare integers keep their historical encoding (``1`` -> ``1``).  Every other
+    type is tagged with its type name and its percent-encoded ``repr`` so that
+    distinct values, including values that a lossy sanitiser would collapse
+    (for example ``"a b"`` and ``"a_b"``, or ``1`` and ``"1"``), cannot produce
+    identical identifiers (H02).
+    """
+    if type(value) is int:
+        return str(value)
+    type_name = f"{type(value).__module__}.{type(value).__qualname__}"
+    return type_name + "_" + quote(repr(value), safe="")
+
+
+def _canonical_value(value: Any) -> str:
+    """Produce a stable, order-independent textual canonical form."""
+    if isinstance(value, Mapping):
+        items = sorted(value.items(), key=lambda item: repr(item[0]))
+        return type(value).__name__ + "{" + ",".join(
+            f"{_canonical_value(key)}:{_canonical_value(item)}"
+            for key, item in items
+        ) + "}"
+    if isinstance(value, tuple):
+        return "tuple(" + ",".join(
+            _canonical_value(item) for item in value
+        ) + ")"
+    if isinstance(value, list):
+        return "list[" + ",".join(
+            _canonical_value(item) for item in value
+        ) + "]"
+    return repr(value)
+
+
+def _context_token(prefix: str, mapping: Mapping[str, Any]) -> str:
+    """Build an injective context token from a (possibly nested) mapping."""
+    return prefix + ":" + quote(_canonical_value(mapping), safe="")
 
 
 def causal_literal(kind: str, variable: str, value: Any, context: str = "") -> str:
-    """Build a distinct literal for a causal claim."""
-    base = f"causal:{kind}:{variable}={_sanitize(value)}"
+    """Build a distinct literal for a causal claim.
+
+    The encoding is injective: distinct kinds, variables, values (including
+    values of different Python types) and contexts cannot collide.  See
+    :func:`_encode_value` and :func:`_context_token`.
+    """
+    base = (
+        f"causal:{_encode_name(kind)}:{_encode_name(variable)}="
+        f"{_encode_value(value)}"
+    )
     if context:
-        base += f"@{_sanitize(context)}"
+        base += f"@{quote(context, safe='')}"
     return base
 
 
@@ -87,7 +141,8 @@ def claims_from_model(
     for variable in variables:
         literal = causal_literal("observed", variable, world[variable])
         claim_id = "C" + sha1(
-            f"{model_hash}|observed|{variable}|{world[variable]}".encode("utf-8")
+            f"{model_hash}|observed|{variable}|"
+            f"{_encode_value(world[variable])}".encode("utf-8")
         ).hexdigest()[:12]
         claims.append(
             CausalClaim(
@@ -109,11 +164,12 @@ def claims_from_model(
                 "intervention",
                 variable,
                 intervened[variable],
-                context="do_" + "_".join(f"{k}={v}" for k, v in sorted(interventions.items())),
+                context=_context_token("do", interventions),
             )
             claim_id = "C" + sha1(
-                f"{model_hash}|intervention|{variable}|{intervened[variable]}|"
-                f"{sorted(interventions.items())}".encode("utf-8")
+                f"{model_hash}|intervention|{variable}|"
+                f"{_encode_value(intervened[variable])}|"
+                f"{_context_token('do', interventions)}".encode("utf-8")
             ).hexdigest()[:12]
             claims.append(
                 CausalClaim(
@@ -149,13 +205,19 @@ def claims_from_model(
                 "counterfactual",
                 variable,
                 value,
-                context="obs_" + "_".join(f"{k}={v}" for k, v in sorted(observations.items())),
+                context=_context_token(
+                    "cf",
+                    {
+                        "observations": observations,
+                        "interventions": interventions or {},
+                    },
+                ),
             )
             claim_id = "C" + sha1(
-                f"{model_hash}|counterfactual|{variable}|{value!r}|"
-                f"{sorted(observations.items())}|{sorted((interventions or {}).items())}".encode(
-                    "utf-8"
-                )
+                f"{model_hash}|counterfactual|{variable}|"
+                f"{_canonical_value(value)}|"
+                f"{_canonical_value(observations)}|"
+                f"{_canonical_value(interventions or {})}".encode("utf-8")
             ).hexdigest()[:12]
             claims.append(
                 CausalClaim(
@@ -185,16 +247,18 @@ def claims_from_model(
             max_worlds=max_worlds,
         )
         for cause in search.causes:
-            label = ",".join(
-                f"{v}={val}" for v, val in zip(cause.variables, cause.values)
+            label = _canonical_value(
+                list(zip(cause.variables, cause.values))
             )
             literal = causal_literal(
-                "cause", include_causes_for, label, context=str(outcome_value)
+                "cause",
+                include_causes_for,
+                label,
+                context=_encode_value(outcome_value),
             )
             claim_id = "C" + sha1(
-                f"{model_hash}|cause|{include_causes_for}|{label}|{outcome_value}".encode(
-                    "utf-8"
-                )
+                f"{model_hash}|cause|{include_causes_for}|{label}|"
+                f"{_encode_value(outcome_value)}".encode("utf-8")
             ).hexdigest()[:12]
             claims.append(
                 CausalClaim(
@@ -328,26 +392,34 @@ def merge_theories(
     preferences are unioned.  This is an engineering merge; no equivalence is
     claimed.
     """
-    used_names = {r.name for r in first.rules} | {r.name for r in second.rules}
+    first_kb = first.knowledge_base
+    second_kb = second.knowledge_base
     object_literals = {
-        str(x)
-        for x in first.knowledge_base.all() | second.knowledge_base.all()
+        str(x) for x in first_kb.all() | second_kb.all()
     }
     for theory in (first, second):
         for rule in theory.rules:
             object_literals.update(str(a) for a in rule.antecedents)
             object_literals.add(str(rule.consequent))
 
-    renamed: Dict[str, str] = {}
-    rules = list(first.rules)
-    for rule in second.rules:
+    # Rule names must be unique and must not collide with any object literal in
+    # the merged theory.  Rename only rules that actually collide (including a
+    # first-theory rule that collides with a second-theory literal), and remap
+    # every contrariness/preference reference to a renamed rule.
+    used_names = set(object_literals)
+    renamed_first: Dict[str, str] = {}
+    renamed_second: Dict[str, str] = {}
+    rules: List[Rule] = []
+
+    def rename(rule: Rule, mapping: Dict[str, str]) -> None:
         name = rule.name
         suffix = 1
-        while name in used_names or name in object_literals:
+        while name in used_names:
             name = f"{rule.name}_{suffix}"
             suffix += 1
         used_names.add(name)
-        renamed[rule.name] = name
+        if name != rule.name:
+            mapping[rule.name] = name
         rules.append(
             Rule(
                 name=name,
@@ -357,28 +429,75 @@ def merge_theories(
                 description=rule.description,
             )
         )
-    contrariness_pairs = set(first.contrariness.pairs) | set(
-        second.contrariness.pairs
-    )
-    # Rule preferences refer to rule names; remap the renamed second rules.
-    second_preferences = {
-        (renamed.get(a, a), renamed.get(b, b))
-        for a, b in second.rule_preferences.pairs
+
+    for rule in first.rules:
+        rename(rule, renamed_first)
+    for rule in second.rules:
+        rename(rule, renamed_second)
+
+    def remap(
+        pair: Tuple[str, str], mapping: Dict[str, str]
+    ) -> Tuple[str, str]:
+        return (mapping.get(pair[0], pair[0]), mapping.get(pair[1], pair[1]))
+
+    contrariness_pairs = {
+        remap(pair, renamed_first) for pair in first.contrariness.pairs
+    } | {
+        remap(pair, renamed_second) for pair in second.contrariness.pairs
     }
-    preferences = set(first.rule_preferences.pairs) | second_preferences
+    preferences = {
+        remap(pair, renamed_first)
+        for pair in first.rule_preferences.pairs
+    } | {
+        remap(pair, renamed_second)
+        for pair in second.rule_preferences.pairs
+    }
     premise_preferences = set(first.premise_preferences.pairs) | set(
         second.premise_preferences.pairs
     )
+
+    axioms = first_kb.axioms | second_kb.axioms
+    # A literal that is an axiom in one theory and an ordinary premise in the
+    # other cannot be both in the merged knowledge base (KnowledgeBase requires
+    # disjointness).  An axiom is stronger (non-attackable), so the axiom wins
+    # and the literal is removed from the merged premise set (H03).
+    conflicts = sorted(
+        str(literal)
+        for literal in (first_kb.axioms & second_kb.premises)
+        | (second_kb.axioms & first_kb.premises)
+    )
+    premises = (first_kb.premises | second_kb.premises) - axioms
+    descriptions = dict(first_kb.premise_descriptions)
+    for key, value in second_kb.premise_descriptions.items():
+        descriptions.setdefault(key, value)
+    descriptions = {
+        key: value
+        for key, value in descriptions.items()
+        if Literal(key) in premises
+    }
+    metadata: Dict[str, Any] = {
+        "source": "merged",
+        "merged_from": [first.description, second.description],
+        "first_metadata": dict(first.metadata),
+        "second_metadata": dict(second.metadata),
+        "rule_renames": {
+            "first": dict(renamed_first),
+            "second": dict(renamed_second),
+        },
+        "axiom_premise_conflicts": conflicts,
+    }
+    if conflicts:
+        metadata["axiom_premise_resolution"] = "axiom_wins"
     return ArgumentationTheory(
         KnowledgeBase(
-            axioms=first.knowledge_base.axioms | second.knowledge_base.axioms,
-            premises=first.knowledge_base.premises
-            | second.knowledge_base.premises,
+            axioms=axioms,
+            premises=premises,
+            premise_descriptions=descriptions,
         ),
         rules,
         contrariness=Contrariness(contrariness_pairs),
         rule_preferences=PreferenceRelation(preferences),
         premise_preferences=PreferenceRelation(premise_preferences),
-        metadata={"source": "merged", "merged_from": [first.description, second.description]},
+        metadata=metadata,
         description=description,
     )

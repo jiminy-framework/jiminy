@@ -1,5 +1,9 @@
 # ASPIC+ Development Roadmap
 
+> **Superseded for status (Phase IV-B):** current status and verified counts are
+> in `JIMINY_PROJECT_STATUS.md` and `JIMINY_MASTER_ROADMAP.md`. The test counts
+> in this historical roadmap are stale.
+>
 > Machine-readable task table. States: TODO, IN_PROGRESS, IMPLEMENTED, VERIFIED,
 > FAILED, BLOCKED, EXPERIMENTAL, DEFERRED.
 > Implementation and independent verification are distinguished.

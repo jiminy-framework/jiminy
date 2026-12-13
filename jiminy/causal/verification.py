@@ -30,6 +30,7 @@ from .causes import (
     causal_responsibility,
     cause_responsibility,
 )
+from .certificates import verify_cause_certificate
 from .model import CausalModel, CausalModelError
 
 
@@ -348,6 +349,8 @@ def verify_causal_explanation(
                 outcome_variable,
                 outcome_value,
                 max_worlds=explanation.get("max_worlds", 200_000),
+                variant=explanation.get("variant", "original"),
+                exclude_outcome=explanation.get("exclude_outcome", True),
             )
             recomputed_causes = result.causes
             actual_causes_normalized = _normalize_causes(
@@ -373,6 +376,41 @@ def verify_causal_explanation(
         except Exception as exc:
             errors.append(f"cannot recompute actual causes: {exc}")
 
+    # Independent positive-witness check: verify each claimed cause directly
+    # against the model without trusting the production cause search (H05).
+    independent_witness_checks: List[bool] = []
+    for cause in claimed_causes or []:
+        if "witness_variables" not in cause or "alternative_values" not in cause:
+            continue
+        witness_changes = int(cause.get("witness_changes", 0))
+        certificate = {
+            "model_hash": explanation.get("model_hash"),
+            "exogenous": exogenous,
+            "outcome_variable": outcome_variable,
+            "outcome_value": outcome_value,
+            "variant": explanation.get("variant", "original"),
+            "exclude_outcome": explanation.get("exclude_outcome", True),
+            "cause": {
+                "variables": cause.get("variables", []),
+                "values": cause.get("values", []),
+            },
+            "alternative_values": cause.get("alternative_values", []),
+            "witness": {
+                "variables": cause.get("witness_variables", []),
+                "values": cause.get("witness_values", []),
+            },
+            "witness_changes": witness_changes,
+            "responsibility": 1.0 / (witness_changes + 1),
+        }
+        witness_result = verify_cause_certificate(model, certificate)
+        independent_witness_checks.append(witness_result["verified"])
+        if not witness_result["verified"]:
+            errors.append(
+                "claimed cause witness failed independent verification: "
+                + "; ".join(witness_result["errors"])
+            )
+    checks["cause_witnesses_independently_verified"] = independent_witness_checks
+
     claimed_cause_responsibility = explanation.get("cause_responsibility")
     if claimed_cause_responsibility is not None and recomputed_causes is not None:
         recomputed = {
@@ -396,6 +434,8 @@ def verify_causal_explanation(
                 outcome_variable,
                 outcome_value,
                 max_worlds=explanation.get("max_worlds", 200_000),
+                variant=explanation.get("variant", "original"),
+                exclude_outcome=explanation.get("exclude_outcome", True),
             )
             recomputed = {
                 variable: causal_responsibility(

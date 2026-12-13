@@ -220,6 +220,16 @@ def decision_provenance(
     result: ActionResult,
     arguments: Optional[Sequence[Any]] = None,
     acceptance: Optional[Mapping[str, Any]] = None,
+    decision_id: Optional[str] = None,
+    event_id: Optional[str] = None,
+    agent_id: Optional[str] = None,
+    model_version: Optional[str] = None,
+    norm_version: Optional[str] = None,
+    preference_version: Optional[str] = None,
+    candidate_actions: Optional[Sequence[Mapping[str, Any]]] = None,
+    observed_outcomes: Optional[Mapping[str, Any]] = None,
+    explanations: Optional[Sequence[Any]] = None,
+    verification: Optional[Mapping[str, Any]] = None,
 ) -> Dict[str, Any]:
     record = {
         "kind": "decision_provenance",
@@ -239,8 +249,113 @@ def decision_provenance(
             getattr(argument, "id", str(argument)) for argument in (arguments or [])
         ],
         "acceptance": dict(acceptance or {}),
+        # Phase IV §10: optional accountability identifiers and versions.
+        "decision_id": decision_id,
+        "event_id": event_id,
+        "agent_id": agent_id,
+        "model_version": model_version,
+        "norm_version": norm_version,
+        "preference_version": preference_version,
+        "candidate_actions": [
+            dict(action) for action in (candidate_actions or [])
+        ],
+        "observed_outcomes": dict(observed_outcomes or {}),
+        "explanations": list(explanations or []),
+        "verification": dict(verification or {}),
     }
     return record
+
+
+def replay_decision(
+    record: Mapping[str, Any],
+    jim: Any,
+    model: CausalModel,
+    exogenous: Mapping[str, Any],
+    fact_mapper: Callable[[str, Any], str] = default_fact_mapper,
+    semantics: str = "jiminy",
+) -> Dict[str, Any]:
+    """Recompute a recorded decision from its action and the model version.
+
+    Reproducible replay uses the recorded action and the supplied exogenous
+    context; the record's ``model_hash`` is checked against the model.  The
+    replay verifies the predicted world, context, institutional facts,
+    permissions, obligations and norm statuses.  It does not verify that the
+    recorded outcome happened in the real world.
+    """
+    errors: List[str] = []
+    checks: Dict[str, Any] = {}
+    claimed_hash = record.get("model_hash")
+    checks["model_hash_matches"] = claimed_hash == model.hash()
+    if claimed_hash != model.hash():
+        errors.append("model hash mismatch")
+
+    action = record.get("action")
+    if not isinstance(action, Mapping):
+        errors.append("record has no action mapping")
+        return {
+            "replayed": False,
+            "verified": False,
+            "checks": checks,
+            "errors": errors,
+            "model_hash": model.hash(),
+            "replayed_result": None,
+        }
+
+    try:
+        replayed = evaluate_action(
+            jim,
+            model,
+            exogenous,
+            action,
+            fact_mapper=fact_mapper,
+            semantics=semantics,
+        )
+    except Exception as exc:  # noqa: BLE001 - replay reports failures explicitly
+        errors.append(f"cannot replay action: {exc}")
+        return {
+            "replayed": False,
+            "verified": False,
+            "checks": checks,
+            "errors": errors,
+            "model_hash": model.hash(),
+            "replayed_result": None,
+        }
+
+    checks["world_matches"] = dict(replayed.world) == dict(
+        record.get("world", {})
+    )
+    checks["context_matches"] = list(replayed.context) == list(
+        record.get("context", [])
+    )
+    checks["institutional_matches"] = sorted(replayed.institutional) == sorted(
+        record.get("institutional", [])
+    )
+    checks["permissions_matches"] = sorted(replayed.permissions) == sorted(
+        record.get("permissions", [])
+    )
+    checks["obligations_matches"] = sorted(replayed.obligations) == sorted(
+        record.get("obligations", [])
+    )
+    claimed_statuses = {
+        status.get("norm_id"): status for status in record.get("norm_statuses", [])
+    }
+    replayed_statuses = {
+        status.norm_id: status.to_dict() for status in replayed.norm_statuses
+    }
+    checks["norm_statuses_match"] = claimed_statuses == replayed_statuses
+    for name, ok in checks.items():
+        if not ok:
+            errors.append(f"{name} failed")
+    verified = not errors
+    return {
+        "replayed": True,
+        "verified": verified,
+        "checks": checks,
+        "errors": errors,
+        "model_hash": model.hash(),
+        "replayed_result": replayed.to_dict(),
+    }
+
 
 
 def _canonical(record: Mapping[str, Any]) -> str:
@@ -315,9 +430,15 @@ class AuditTrail:
         result: ActionResult,
         arguments: Optional[Sequence[Any]] = None,
         acceptance: Optional[Mapping[str, Any]] = None,
+        **provenance_fields: Any,
     ) -> Dict[str, Any]:
         return self.append(
-            decision_provenance(result, arguments=arguments, acceptance=acceptance)
+            decision_provenance(
+                result,
+                arguments=arguments,
+                acceptance=acceptance,
+                **provenance_fields,
+            )
         )
 
     @property
@@ -356,6 +477,44 @@ class AuditTrail:
 
     def reconstruct(self) -> List[Dict[str, Any]]:
         return reconstruct_events(self._records)
+
+    def replay(
+        self,
+        jim: Any,
+        model: CausalModel,
+        exogenous: Any,
+        fact_mapper: Callable[[str, Any], str] = default_fact_mapper,
+        semantics: str = "jiminy",
+    ) -> Dict[str, Any]:
+        """Replay every recorded decision against the supplied model.
+
+        ``exogenous`` may be a mapping (used for every record) or a callable
+        ``record -> mapping`` for records that used different contexts.  Replay
+        checks the recorded model hash, action, world, context, institutional
+        facts, permissions, obligations and norm statuses.
+        """
+        results: List[Dict[str, Any]] = []
+        for record in self._records:
+            context = (
+                exogenous(record)
+                if callable(exogenous)
+                else exogenous
+            )
+            results.append(
+                replay_decision(
+                    record,
+                    jim,
+                    model,
+                    context,
+                    fact_mapper=fact_mapper,
+                    semantics=semantics,
+                )
+            )
+        return {
+            "records": len(results),
+            "all_verified": all(result["verified"] for result in results),
+            "results": results,
+        }
 
     def to_dict(self) -> Dict[str, Any]:
         return {

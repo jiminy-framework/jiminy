@@ -15,15 +15,29 @@ dependencies = ["pyyaml"]
 [project.optional-dependencies]
 visualization = ["graphviz", "matplotlib"]
 solvers = ["python-sat"]
+external = ["causalgraphicalmodels", "numpy"]
 test = ["pytest"]
-all = ["graphviz", "matplotlib", "python-sat", "pytest"]
+all = ["graphviz", "matplotlib", "python-sat", "causalgraphicalmodels", "numpy", "pytest"]
 
 [project.scripts]
+jiminy = "cli.main:main"
 jiminy-aspic = "cli.aspic_cli:main"
 jiminy-causal = "cli.causal_cli:main"
 
 [tool.setuptools]
-packages = ["jiminy", "jiminy.aspic", "jiminy.causal", "jiminy.visualization", "cli"]
+packages = [
+    "jiminy",
+    "jiminy.aspic",
+    "jiminy.causal",
+    "jiminy.decision",
+    "jiminy.explanation",
+    "jiminy.scenario",
+    "jiminy.evaluation",
+    "jiminy.visualization",
+    "cli",
+    "tui",
+    "tui.app",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

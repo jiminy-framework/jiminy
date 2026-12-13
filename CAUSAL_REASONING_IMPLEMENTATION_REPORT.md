@@ -1,5 +1,10 @@
 # Causal Reasoning Implementation Report
 
+> **Superseded for status (Phase IV-B):** current status and verified test
+> counts are in `JIMINY_PROJECT_STATUS.md` and `JIMINY_MASTER_ROADMAP.md`; the
+> counts below are stale. See `CAUSAL_REASONING_INDEPENDENT_AUDIT.md` for the
+> formal audit and `docs/JIMINY_VERIFICATION_ARCHITECTURE.md` for verification.
+>
 > Status: implemented and tested. This report distinguishes formal definitions,
 > engineering choices, empirical validation and open research questions. It does
 > not claim scientific novelty: no systematic literature review was performed.

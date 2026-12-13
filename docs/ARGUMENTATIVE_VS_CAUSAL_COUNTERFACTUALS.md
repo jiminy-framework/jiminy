@@ -108,6 +108,49 @@ operation: (1) compute the structural counterfactual with the SCM, then
 resulting theory. That preserves both paradigms and makes the two steps
 inspectable.
 
+## 5.1 Separated counterfactual query interface (C32)
+
+`jiminy/causal/coordination.py` implements one query per changed object.  It does
+**not** compose them:
+
+| Kind | Object changed | Engine |
+|---|---|---|
+| `argumentative_premise_removal` | a premise in the knowledge base | ASPIC+ |
+| `argumentative_rule_modification` | a rule (removed or replaced) | ASPIC+ |
+| `normative_policy_modification` | norms, context or authority | JIMINY |
+| `preference_modification` | rule preference relation | ASPIC+ |
+| `structural_intervention` | structural equation via `do` | causal |
+| `structural_mechanism_modification` | a structural equation (perturbation) | causal |
+| `exogenous_context_modification` | the exogenous assignment | causal |
+
+Each result records `kind`, `engine`, `question`, `before`, `after`, `changed`,
+`assumptions`, and the explicit flags `composition_claimed=False` and
+`equivalence_claimed=False`.  `run_counterfactual_query(kind, **kwargs)`
+dispatches by kind.
+
+### Examples and counterexamples
+
+- **Redundant intervention.** In `F = L ∨ M` with `L=1, M=1`, the structural
+  query `do(L=0)` leaves `F=1`.  Removing the premise `L=1` from an
+  argumentation theory may change whether the claim `L=1` is accepted, but it
+  does not change the structural outcome.  The two answers can agree
+  numerically while answering different questions.
+- **Non-reducibility (H4).** A `do`-counterfactual is not reducible to premise
+  removal: premise removal cannot create a world in which a variable is forced
+  contrary to its structural equation unless the encoding explicitly carries
+  intervention-context evidence.
+- **Mechanism vs rule.** `replace_equation(F, 0)` changes the physical
+  mechanism and gives `F=0`; removing a defeasible rule that supports a claim
+  about `F` changes only the argumentative support.  Neither operation models
+  the other.
+- **Normative policy vs structure.** Adding or removing a norm changes JIMINY's
+  obligations; it does not change any causal mechanism, and a structural
+  intervention does not change any norm.
+
+The interface is deliberately *coordinated but separated*: callers can run each
+query independently and compare the results, but no composed semantics is
+asserted.
+
 ## 6. Worked example: forest fire
 
 Model: `F = L or M`, actual context `L = 1, M = 1`, so `F = 1`.

@@ -11,6 +11,18 @@ from .arguments import (
     CyclicArgumentError,
 )
 from .attacks import Attack, Defeat, find_attacks, resolve_defeats
+from .certificates import (
+    build_acceptance_certificate,
+    build_argument_certificate,
+    build_attack_certificate,
+    build_defeat_certificate,
+    build_extension_certificate,
+    verify_acceptance_certificate,
+    verify_argument_certificate,
+    verify_attack_certificate,
+    verify_defeat_certificate,
+    verify_extension_certificate,
+)
 from .backends import (
     BackendError,
     BackendLimit,
@@ -72,6 +84,11 @@ __all__ = [
     "Rule",
     "StrictRule",
     "all_conflict_free_sets",
+    "build_acceptance_certificate",
+    "build_argument_certificate",
+    "build_attack_certificate",
+    "build_defeat_certificate",
+    "build_extension_certificate",
     "compute_extensions",
     "conversion_diagnostics",
     "explain_conclusion",
@@ -84,7 +101,12 @@ __all__ = [
     "set_less",
     "theory_hash",
     "transposition_closure",
+    "verify_acceptance_certificate",
+    "verify_argument_certificate",
+    "verify_attack_certificate",
+    "verify_defeat_certificate",
     "verify_explanation",
+    "verify_extension_certificate",
     "why_accepted",
     "why_rejected",
 ]

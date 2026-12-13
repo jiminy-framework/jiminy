@@ -1,5 +1,10 @@
 # ASPIC+ Independent Audit — JIMINY
 
+> **Superseded for status (Phase IV-B):** the audit findings remain the formal
+> record; current counts and status are in `JIMINY_PROJECT_STATUS.md`. See
+> `docs/JIMINY_VERIFICATION_ARCHITECTURE.md` for the verification taxonomy and
+> `docs/JIMINY_ASPIC_CORRESPONDENCE.md` for the updated A23 results.
+>
 > Independent verification of the previous ASPIC+ intervention.
 > Repository: `/home/odiseo/Projects/jiminyFramework/src/jiminy`
 > Date: 2026-12-12

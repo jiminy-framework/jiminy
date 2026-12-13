@@ -1,0 +1,92 @@
+schema_version: '1.0'
+scenario_id: norm_violation_without_harm
+description: norm violation without physical harm
+metadata:
+  simulated: true
+context:
+  observations:
+    danger: 1
+  exogenous:
+    danger: 1
+stakeholders:
+  Audit:
+    authority: 1
+  Safety:
+    authority: 5
+norms:
+- id: n_stop
+  body:
+  - danger=1
+  head: brake=1
+  tau: r
+  stakeholder: Safety
+- id: n_report
+  body:
+  - brake=1
+  head: brake=0
+  tau: r
+  stakeholder: Audit
+preferences:
+  contrariness:
+    brake=0:
+    - brake=1
+    brake=1:
+    - brake=0
+  base_priorities:
+    Audit: 1
+    Safety: 5
+causal_model:
+  name: violation_no_harm
+  description: ''
+  variables:
+  - name: brake
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: collision
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: danger
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  equations:
+  - target: brake
+    parents: []
+    expression: '0'
+    description: ''
+  - target: collision
+    parents:
+    - danger
+    - brake
+    expression: danger and (1 - brake)
+    description: ''
+candidate_actions:
+- id: brake
+  interventions:
+    brake: 1
+  description: ''
+- id: go
+  interventions:
+    brake: 0
+  description: ''
+outcome_variable: collision
+risk: {}
+policy: pareto_unique
+expected:
+  decision:
+    selected: brake
+    abstained: false
+  verification:
+    all_verified: true
+  explanation:
+    verification_status: VERIFIED
+  reasoning:
+    simulated: true

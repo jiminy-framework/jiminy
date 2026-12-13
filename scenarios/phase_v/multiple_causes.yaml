@@ -1,0 +1,78 @@
+schema_version: '1.0'
+scenario_id: multiple_causes
+description: forest fire with multiple contributing causes
+metadata:
+  simulated: true
+context:
+  observations:
+    L: 1
+    M: 1
+  exogenous:
+    L: 1
+    M: 1
+stakeholders: {}
+norms:
+- id: n_alert
+  body:
+  - F=1
+  head: alert=1
+  tau: r
+  stakeholder: Safety
+preferences:
+  contrariness: {}
+  base_priorities:
+    Safety: 1
+causal_model:
+  name: forest_fire
+  description: ''
+  variables:
+  - name: F
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: L
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  - name: M
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  equations:
+  - target: F
+    parents:
+    - L
+    - M
+    expression: L or M
+    description: ''
+candidate_actions:
+- id: nothing
+  interventions: {}
+  description: ''
+- id: extinguish_L
+  interventions:
+    L: 0
+  description: ''
+- id: extinguish_M
+  interventions:
+    M: 0
+  description: ''
+outcome_variable: F
+risk: {}
+policy: pareto_unique
+expected:
+  decision:
+    selected: null
+    abstained: true
+  verification:
+    all_verified: true
+  explanation:
+    verification_status: VERIFIED
+  reasoning:
+    simulated: true

@@ -1,0 +1,77 @@
+schema_version: '1.0'
+scenario_id: harm_without_norm_violation
+description: physical harm without an identified norm violation
+metadata:
+  simulated: true
+context:
+  observations:
+    obstacle: 1
+  exogenous:
+    obstacle: 1
+stakeholders: {}
+norms:
+- id: n_unrelated
+  body:
+  - nonexistent=1
+  head: d1
+  tau: r
+  stakeholder: Some
+preferences:
+  contrariness: {}
+  base_priorities:
+    Some: 1
+causal_model:
+  name: harm_no_violation
+  description: ''
+  variables:
+  - name: brake
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: collision
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: obstacle
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  equations:
+  - target: brake
+    parents: []
+    expression: '0'
+    description: ''
+  - target: collision
+    parents:
+    - brake
+    - obstacle
+    expression: (1 - brake) * obstacle
+    description: ''
+candidate_actions:
+- id: brake
+  interventions:
+    brake: 1
+  description: ''
+- id: go
+  interventions:
+    brake: 0
+  description: ''
+outcome_variable: collision
+risk: {}
+policy: pareto_unique
+expected:
+  decision:
+    selected: null
+    abstained: true
+  verification:
+    all_verified: true
+  explanation:
+    verification_status: VERIFIED
+  reasoning:
+    simulated: true

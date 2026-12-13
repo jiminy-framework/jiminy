@@ -107,6 +107,21 @@ def test_least_fixed_point_non_convergence_raises():
         )
 
 
+def test_least_fixed_point_rejects_out_of_domain_value():
+    # An equation that produces a value outside the target's domain must not be
+    # returned as a fixed point by the least-fixed-point policy.
+    model = CyclicModel(
+        [
+            Variable("X", (0, 1), exogenous=True),
+            Variable("Y", (0, 1)),
+        ],
+        [StructuralEquation("Y", (), expression="2")],
+        name="out_of_domain",
+    )
+    with pytest.raises(CyclicModelError):
+        model.evaluate({"X": 0}, policy="least_fixed_point")
+
+
 def test_fixed_point_enumeration_limit_is_explicit():
     with pytest.raises(TemporalLimit):
         two_cycle().evaluate({}, policy="fixed_point", max_assignments=1)

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+scenario_id: conflicting_stakeholders
+description: conflicting stakeholder preferences (navigation has higher authority)
+metadata:
+  simulated: true
+context:
+  observations:
+    obstacle: 1
+    sensor_ok: 1
+  exogenous:
+    obstacle: 1
+    sensor_ok: 1
+stakeholders:
+  Navigation:
+    authority: 5
+  Safety:
+    authority: 1
+norms:
+- id: n_stop
+  body:
+  - danger=1
+  head: brake=1
+  tau: r
+  stakeholder: Safety
+- id: n_go
+  body:
+  - danger=1
+  head: brake=0
+  tau: r
+  stakeholder: Navigation
+preferences:
+  contrariness:
+    brake=0:
+    - brake=1
+    brake=1:
+    - brake=0
+  base_priorities:
+    Navigation: 5
+    Safety: 1
+causal_model:
+  name: obstacle
+  description: ''
+  variables:
+  - name: brake
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: collision
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: danger
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: obstacle
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  - name: sensor_ok
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  equations:
+  - target: brake
+    parents: []
+    expression: '0'
+    description: ''
+  - target: collision
+    parents:
+    - brake
+    - danger
+    expression: (1 - brake) * danger
+    description: ''
+  - target: danger
+    parents:
+    - obstacle
+    - sensor_ok
+    expression: obstacle and sensor_ok
+    description: ''
+candidate_actions:
+- id: stop
+  interventions:
+    brake: 1
+  description: ''
+- id: go
+  interventions:
+    brake: 0
+  description: ''
+outcome_variable: collision
+risk: {}
+policy: pareto_unique
+expected:
+  decision:
+    selected: go
+    abstained: false
+  verification:
+    all_verified: true
+  explanation:
+    verification_status: VERIFIED
+  reasoning:
+    simulated: true

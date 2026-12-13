@@ -35,6 +35,61 @@ class CausalModelError(ValueError):
     """Raised when a causal model is invalid or a query is impossible."""
 
 
+class _DependencyCheckedMapping(Mapping[str, Any]):
+    """A read-only environment that rejects undeclared dependencies.
+
+    Function structural equations receive only their declared parents.  Any
+    attempt to read (or test membership of) another name is an undeclared
+    dependency and raises :class:`CausalModelError`.  Iteration, ``keys``,
+    ``items`` and ``values`` expose only the declared parents, so idioms such as
+    ``dict(environment)`` remain usable without silently widening the
+    dependency set.
+    """
+
+    def __init__(
+        self, data: Mapping[str, Any], target: str, allowed: Iterable[str]
+    ) -> None:
+        self._data = dict(data)
+        self._target = target
+        self._allowed = frozenset(allowed)
+
+    def _reject(self, key: Any) -> None:
+        raise CausalModelError(
+            f"equation for {self._target!r} accesses undeclared dependency "
+            f"{key!r}; declare it in parents"
+        )
+
+    def __getitem__(self, key: str) -> Any:
+        if key not in self._allowed:
+            self._reject(key)
+        return self._data[key]
+
+    def get(self, key: str, default: Any = None) -> Any:
+        if key not in self._allowed:
+            self._reject(key)
+        return self._data[key]
+
+    def __contains__(self, key: object) -> bool:
+        if key not in self._allowed:
+            self._reject(key)
+        return True
+
+    def __iter__(self):
+        return iter(self._data)
+
+    def __len__(self) -> int:
+        return len(self._data)
+
+    def keys(self):
+        return self._data.keys()
+
+    def items(self):
+        return self._data.items()
+
+    def values(self):
+        return self._data.values()
+
+
 class CausalLimit(RuntimeError):
     """Raised when an exhaustive causal query exceeds an explicit limit."""
 
@@ -252,7 +307,16 @@ class StructuralEquation:
         if self.expression is not None:
             return evaluate_expression(self.expression, environment)
         assert self.function is not None
-        return self.function(environment)
+        # Python functions cannot be dependency-checked statically.  Restrict
+        # the environment to the declared parents so that reading any other
+        # variable is rejected as an undeclared dependency (H04).
+        allowed = frozenset(self.parents)
+        restricted = _DependencyCheckedMapping(
+            {parent: environment[parent] for parent in self.parents},
+            self.target,
+            allowed,
+        )
+        return self.function(restricted)
 
     def __repr__(self) -> str:
         rhs = self.expression or "<function>"
@@ -470,14 +534,30 @@ class CausalModel:
 
         Exhaustive over the finite exogenous domains; this is exact for finite
         deterministic models but exponential in the number of exogenous
-        variables.
+        variables.  Observation variable names must be model variables and
+        observation values must lie in the corresponding domains; otherwise a
+        :class:`CausalModelError` is raised instead of silently returning no
+        consistent assignment (H01).
         """
+        unknown = sorted(set(observations) - set(self.variables))
+        if unknown:
+            raise CausalModelError(
+                f"unknown observation variable(s) {unknown}; "
+                f"model variables are {sorted(self.variables)}"
+            )
+        for name, value in observations.items():
+            domain = self.variables[name].domain
+            if value not in domain:
+                raise CausalModelError(
+                    f"observation {name}={value!r} is outside its domain "
+                    f"{domain!r}"
+                )
         solutions: List[Dict[str, Any]] = []
         for assignment in self.exogenous_assignments(limit=limit):
-            try:
-                world = self.evaluate(exogenous=assignment)
-            except CausalModelError:
-                continue
+            # Do not swallow model errors: an assignment that cannot be
+            # evaluated (undeclared dependency, out-of-domain value, ...) is a
+            # model defect, not an inconsistent observation (H01/H04).
+            world = self.evaluate(exogenous=assignment)
             if all(world.get(name) == value for name, value in observations.items()):
                 solutions.append(assignment)
         return solutions

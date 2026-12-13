@@ -1,5 +1,10 @@
 # ASPIC+ Implementation Report — JIMINY
 
+> **Superseded for status (Phase IV-B):** this historical record is preserved as
+> an engineering log. Current status and verified test counts are in
+> `JIMINY_PROJECT_STATUS.md` and `JIMINY_MASTER_ROADMAP.md`; the counts below are
+> stale.
+>
 > Persistent engineering log. Update after every significant work block.
 > Repository: `/home/odiseo/Projects/jiminyFramework/src/jiminy`
 > Date: 2026-12-11

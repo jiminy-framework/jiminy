@@ -1,0 +1,111 @@
+schema_version: '1.0'
+scenario_id: sensor_failure
+description: sensor failure with multiple causes
+metadata:
+  simulated: true
+context:
+  observations:
+    obstacle: 1
+    sensor_ok: 0
+  exogenous:
+    obstacle: 1
+    sensor_ok: 0
+stakeholders:
+  Navigation:
+    authority: 1
+  Safety:
+    authority: 5
+norms:
+- id: n_stop
+  body:
+  - danger=1
+  head: brake=1
+  tau: r
+  stakeholder: Safety
+- id: n_go
+  body:
+  - obstacle=1
+  head: brake=0
+  tau: r
+  stakeholder: Navigation
+preferences:
+  contrariness:
+    brake=0:
+    - brake=1
+    brake=1:
+    - brake=0
+  base_priorities:
+    Navigation: 1
+    Safety: 5
+causal_model:
+  name: sensor_failure
+  description: ''
+  variables:
+  - name: brake
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: collision
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: danger
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: obstacle
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  - name: sensor_ok
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  equations:
+  - target: brake
+    parents: []
+    expression: '0'
+    description: ''
+  - target: collision
+    parents:
+    - brake
+    - danger
+    expression: danger and (1 - brake)
+    description: ''
+  - target: danger
+    parents:
+    - obstacle
+    expression: obstacle
+    description: ''
+candidate_actions:
+- id: brake
+  interventions:
+    brake: 1
+  description: ''
+- id: ignore
+  interventions:
+    brake: 0
+  description: ''
+outcome_variable: collision
+risk: {}
+policy: pareto_unique
+expected:
+  decision:
+    selected: brake
+    abstained: false
+  verification:
+    all_verified: true
+  explanation:
+    verification_status: VERIFIED
+  reasoning:
+    simulated: true

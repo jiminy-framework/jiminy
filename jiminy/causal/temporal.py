@@ -181,6 +181,16 @@ class CyclicModel:
                 )
         return exogenous
 
+    def _check_world_domains(self, world: Mapping[str, Any]) -> None:
+        """Raise if any assigned value lies outside its variable's domain."""
+        for name, value in world.items():
+            variable = self.variables.get(name)
+            if variable is not None and value not in variable.domain:
+                raise CyclicModelError(
+                    f"value {value!r} of {name!r} is outside its domain "
+                    f"{variable.domain!r}"
+                )
+
     def _topological_order(self) -> Tuple[str, ...]:
         order: List[str] = []
         visiting: Set[str] = set()
@@ -207,18 +217,156 @@ class CyclicModel:
             visit(name)
         return tuple(order)
 
+    def _require_total_order(
+        self, domains: Mapping[str, Sequence[Any]]
+    ) -> None:
+        """Raise unless every domain is totally ordered by ``<=``.
+
+        ``least_fixed_point`` uses ``min`` and pointwise ``<=``; both are only
+        well defined for a total order.  Partially ordered domains (for
+        example sets compared by inclusion) can leave incomparable fixed points
+        with no least element.
+        """
+        for name, domain in domains.items():
+            values = list(domain)
+            for lower in values:
+                for upper in values:
+                    try:
+                        comparable = (lower <= upper) or (upper <= lower)
+                    except TypeError as exc:
+                        raise CyclicModelError(
+                            f"domain of {name!r} is not totally ordered; "
+                            "least_fixed_point requires a total order"
+                        ) from exc
+                    if not comparable:
+                        raise CyclicModelError(
+                            f"domain of {name!r} is not totally ordered "
+                            f"({lower!r} and {upper!r} are incomparable); "
+                            "least_fixed_point requires a total order"
+                        )
+
+    def _endogenous_assignments(self) -> Iterable[Dict[str, Any]]:
+        endogenous = sorted(self.equations)
+        domains = [self.variables[name].domain for name in endogenous]
+        for values in product(*domains):
+            yield dict(zip(endogenous, values))
+
+    def _apply_equations(
+        self, exogenous: Mapping[str, Any], assignment: Mapping[str, Any]
+    ) -> Dict[str, Any]:
+        world = dict(exogenous)
+        world.update(assignment)
+        return {
+            name: self.equations[name].evaluate(world)
+            for name in self.equations
+        }
+
+    def check_monotone(
+        self,
+        exogenous: Mapping[str, Any],
+        max_pairs: int = 200_000,
+    ) -> Dict[str, Any]:
+        """Exhaustively check that the equation map is monotone.
+
+        Monotonicity is the precondition that makes synchronous iteration from
+        the bottom value converge to the **least** fixed point (Kleene).  The
+        check is exact for finite models: for every pair of endogenous
+        assignments ``a <= b`` (pointwise, using the natural order on domain
+        values), it verifies ``F(a) <= F(b)`` pointwise.
+
+        Returns ``monotone`` (``True``/``False``/``None`` when the check was
+        truncated), ``complete``, ``pairs_checked`` and, for a violation, a
+        witness.  Domains must be totally ordered; otherwise a
+        :class:`CyclicModelError` is raised.
+        """
+        if max_pairs <= 0:
+            raise ValueError("max_pairs must be positive")
+        exogenous = self._check_exogenous(exogenous)
+        endogenous = sorted(self.equations)
+        self._require_total_order(
+            {name: self.variables[name].domain for name in endogenous}
+        )
+        assignments = list(self._endogenous_assignments())
+        pairs_checked = 0
+        for lower in assignments:
+            for upper in assignments:
+                try:
+                    ordered = all(
+                        lower[name] <= upper[name] for name in endogenous
+                    )
+                except TypeError as exc:
+                    raise CyclicModelError(
+                        "check_monotone requires totally ordered domain values"
+                    ) from exc
+                if not ordered:
+                    continue
+                pairs_checked += 1
+                if pairs_checked > max_pairs:
+                    return {
+                        "monotone": None,
+                        "complete": False,
+                        "pairs_checked": pairs_checked,
+                        "reason": (
+                            f"monotonicity check exceeded max_pairs={max_pairs}"
+                        ),
+                    }
+                f_lower = self._apply_equations(exogenous, lower)
+                f_upper = self._apply_equations(exogenous, upper)
+                violated = [
+                    name
+                    for name in endogenous
+                    if not (f_lower[name] <= f_upper[name])
+                ]
+                if violated:
+                    return {
+                        "monotone": False,
+                        "complete": True,
+                        "pairs_checked": pairs_checked,
+                        "witness": {
+                            "lower": dict(lower),
+                            "upper": dict(upper),
+                            "f_lower": f_lower,
+                            "f_upper": f_upper,
+                            "violated_variables": violated,
+                        },
+                    }
+        return {
+            "monotone": True,
+            "complete": True,
+            "pairs_checked": pairs_checked,
+        }
+
     def evaluate(
         self,
         exogenous: Mapping[str, Any],
         policy: str = "reject",
         max_assignments: int = 200_000,
         max_iterations: int = 10_000,
+        require_monotone: bool = False,
     ) -> Dict[str, Any]:
         """Evaluate the model under a documented cycle policy.
 
         Returns a dictionary with ``world`` (when a single world is determined),
         ``fixed_points``, ``policy``, ``complete``, ``cycles``, ``iterations``
-        and ``assignments``.
+        and ``assignments``.  For ``least_fixed_point`` the result also carries
+        a ``guarantees`` record:
+
+        - ``is_fixed_point``: the returned world satisfies every equation;
+        - ``monotonicity``: ``"verified"`` when :meth:`check_monotone` succeeded,
+          ``"not_verified"`` otherwise;
+        - ``is_least``: true only when monotonicity was verified (Kleene's
+          theorem); otherwise the returned world is *a* fixed point reached by
+          synchronous iteration, not a guaranteed least fixed point.
+
+        ``require_monotone=True`` makes the precondition explicit: the
+        monotonicity check is run and a non-monotone model raises
+        :class:`CyclicModelError` instead of silently returning a non-least
+        fixed point.
+
+        For ``least_fixed_point`` the ``fixed_points`` list contains only the
+        point reached by iteration and ``fixed_points_complete`` is ``False``:
+        other fixed points may exist.  Use the ``fixed_point`` or ``unique``
+        policy to enumerate all fixed points.
         """
         if policy not in _POLICIES:
             raise ValueError(
@@ -294,9 +442,36 @@ class CyclicModel:
             }
 
         # least_fixed_point: synchronous iteration from the bottom value.
+        # Check the precondition BEFORE iterating so that a non-monotone model
+        # raises CyclicModelError instead of oscillating into TemporalLimit.
+        monotone_report: Optional[Dict[str, Any]] = None
+        if require_monotone:
+            self._require_total_order(
+                {name: self.variables[name].domain for name in endogenous}
+            )
+            monotone_report = self.check_monotone(exogenous)
+            if not monotone_report["complete"]:
+                raise TemporalLimit(
+                    "cannot establish the least-fixed-point guarantee: "
+                    + str(
+                        monotone_report.get(
+                            "reason", "monotonicity check was truncated"
+                        )
+                    )
+                )
+            if not monotone_report["monotone"]:
+                raise CyclicModelError(
+                    "least_fixed_point requires monotone equations; "
+                    "the model is not monotone"
+                )
         current = dict(exogenous)
-        for name in endogenous:
-            current[name] = min(self.variables[name].domain)
+        try:
+            for name in endogenous:
+                current[name] = min(self.variables[name].domain)
+        except TypeError as exc:
+            raise CyclicModelError(
+                "least_fixed_point requires totally ordered domain values"
+            ) from exc
         iterations = 0
         while True:
             iterations += 1
@@ -308,14 +483,30 @@ class CyclicModel:
             new_world = dict(exogenous)
             for name in endogenous:
                 new_world[name] = self.equations[name].evaluate(current)
+            self._check_world_domains(new_world)
             if new_world == current:
+                if require_monotone:
+                    guarantees = {
+                        "is_fixed_point": True,
+                        "monotonicity": "verified",
+                        "is_least": True,
+                        "monotone_report": monotone_report,
+                    }
+                else:
+                    guarantees = {
+                        "is_fixed_point": True,
+                        "monotonicity": "not_verified",
+                        "is_least": False,
+                    }
                 return {
                     "world": new_world,
                     "fixed_points": [new_world],
+                    "fixed_points_complete": False,
                     "policy": policy,
                     "complete": True,
                     "cycles": cycles,
                     "iterations": iterations,
                     "assignments": 0,
+                    "guarantees": guarantees,
                 }
             current = new_world

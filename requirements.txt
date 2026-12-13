@@ -1,6 +1,12 @@
-pytest
+# Development / verification requirements. pyproject.toml is authoritative for
+# the package metadata; this file mirrors it for CI and local setup.
+-e .
 pyyaml
+pytest
+python-sat
+causalgraphicalmodels
+numpy
 graphviz
+matplotlib
 jupyter
 notebook
-matplotlib

@@ -228,6 +228,35 @@ def test_updated_definition_removes_conjunctive_cause():
     assert ("A",) not in updated_vars
 
 
+def test_updated_quantifier_structure_matches_primary_definition():
+    # Independent check of AC2(bu) as stated by Halpern (2015, arXiv:1505.00162):
+    # sufficiency must hold for every W' subset of W *and* every Z' subset of Z.
+    # Model: A = not X, B = X and Y, O = A or B, actual X=0, Y=1, O=1.
+    # A W'-only reading admits Y as a cause (via W={X}); the published updated
+    # definition does not, because restoring Z'={B} to its actual value breaks
+    # sufficiency.
+    model = CausalModel(
+        [
+            Variable("X", (0, 1), exogenous=True),
+            Variable("Y", (0, 1), exogenous=True),
+            Variable("A", (0, 1)),
+            Variable("B", (0, 1)),
+            Variable("O", (0, 1)),
+        ],
+        [
+            StructuralEquation("A", ("X",), expression="1 - X"),
+            StructuralEquation("B", ("X", "Y"), expression="X and Y"),
+            StructuralEquation("O", ("A", "B"), expression="A or B"),
+        ],
+        name="flip",
+    )
+    updated = actual_causes(model, {"X": 0, "Y": 1}, "O", 1, variant="updated")
+    updated_vars = {cause.variables for cause in updated.causes}
+    assert ("A",) in updated_vars
+    assert ("X",) in updated_vars
+    assert ("Y",) not in updated_vars
+
+
 def test_default_variant_is_original():
     model = prisoner_model()
     exogenous = {"A": 1, "B": 0, "C": 1}

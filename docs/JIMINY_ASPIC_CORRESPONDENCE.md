@@ -104,25 +104,58 @@ The relationship document records these counterexamples:
 
 ## 6. Validation
 
-Property tests (in `tests/test_aspic_integration_policies.py`):
+### 6.1 Conjecture R (symmetric / empty attacks)
 
-- `test_restricted_correspondence_without_attacks` — all total authority orders
-  for three heads with no attacks: obligations and skeptical acceptance both
-  equal all heads.
-- `test_restricted_correspondence_with_symmetric_attacks` — all total authority
-  orders and all symmetric attack subsets for three heads: obligations equal
-  skeptical acceptance in every case.
+`tests/test_aspic_correspondence_exhaustive.py` enumerates every total authority
+order and every symmetric attack subset:
 
-These are finite exhaustive checks, not a general proof. They support the
-conjecture for the restricted family and do not extend it.
+| Heads | Cases | Agreement |
+|---|---|---|
+| 3 | 6 orders × 2^3 = 48 | 48 / 48 |
+| 4 | 24 orders × 2^6 = 1536 | 1536 / 1536 |
+
+### 6.2 Conjecture R′ (authority-respecting asymmetric attacks, C7)
+
+`C7` restricts every asymmetric attack to go from a strictly higher-authority
+head to a strictly lower-authority head.  The exhaustive check enumerates every
+total authority order and every subset of the authority-respecting directed
+edges:
+
+| Heads | Cases | Agreement |
+|---|---|---|
+| 3 | 6 orders × 2^3 = 48 | 48 / 48 |
+| 4 | 24 orders × 2^6 = 1536 | 1536 / 1536 |
+
+Reproduce with:
+
+```text
+.venv/bin/python scripts/verify_aspic_correspondence.py --max-heads 4
+```
+
+### 6.3 General case (refuted)
+
+The general correspondence is **refuted** by the counterexample in §5: with
+`d0 ≻ d1 ≻ d2` and a one-way contrary from `d1` to `d0`, JIMINY selects
+`{d0,d1,d2}` while ASPIC+ skeptically accepts only `{d1,d2}`.  The divergence is
+reproduced by
+`tests/test_aspic_correspondence_exhaustive.py::test_general_correspondence_counterexample`.
+
+### 6.4 What the checks establish
+
+These are **bounded exhaustive checks** for the tested finite families.  They
+are not a general mathematical proof.  The sketch in §4 is a proof only for the
+stated restricted family (one defeasible argument per head, total authority,
+symmetric or authority-respecting attacks, no permissions/chaining/constitutive
+norms/meta-priorities).  The general claim is refuted, not merely unproved.
 
 ## 7. Status and open problems
 
-- **A23: EXPERIMENTAL (restricted conjecture).** The restricted family C1–C6 is
-  stated, sketched and exhaustively checked on small instances; the general
-  correspondence is open and has known counterexamples.
-- Open: prove or refute Conjecture R for asymmetric attack graphs with a unique
-  preferred extension.
+- **A23: EXPERIMENTAL (restricted conjecture).** R (symmetric/empty) and R′
+  (authority-respecting asymmetric) are stated, sketched for the restricted
+  family, and exhaustively checked for 3 and 4 heads with zero mismatches.  The
+  general correspondence is **refuted** by an explicit counterexample.
+- Open: a proof for arbitrary head counts under C1–C7 (the sketch is not yet a
+  full induction; the exhaustive checks are bounded).
 - Open: a faithful encoding of permissions and obligation filtering.
 - Open: representing JIMINY's greedy tie-break inside Dung semantics.
 - Open: meta-priority escalation as a dynamic argument ordering.

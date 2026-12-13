@@ -11,6 +11,7 @@ from .aspic import (
     StrictRule,
 )
 
+__version__ = "0.1.0"
 
 __all__ = [
     "Jiminy",
@@ -23,4 +24,5 @@ __all__ = [
     "Literal",
     "Rule",
     "StrictRule",
+    "__version__",
 ]
