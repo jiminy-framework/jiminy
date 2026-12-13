@@ -1,0 +1,5 @@
+digraph "normative_reasoning" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+}

@@ -1,0 +1,28 @@
+digraph "counterfactual_comparison" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "brake" [label="Var: brake", shape=ellipse, color="#17becf", style="filled"];
+  "collision" [label="Var: collision", shape=ellipse, color="#17becf", style="filled"];
+  "danger" [label="Var: danger", shape=ellipse, color="#17becf", style="filled"];
+  "action:counterfactual" [label="Act: brake=1", shape=box, color="#7f7f7f", style="rounded,filled"];
+  "outcome:counterfactual" [label="Outcome: collision=0 (counterfactual)", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:observed" [label="Outcome: collision=1 (observed)\n[VERIFIED]", shape=diamond, color="#bcbd22", style="filled,bold", penwidth="3"];
+  "brake" -> "collision" [label="causes", color="#17becf", style="solid"];
+  "danger" -> "collision" [label="causes", color="#17becf", style="solid"];
+  "action:counterfactual" -> "brake" [label="do", color="#ff7f0e", style="bold"];
+  "action:counterfactual" -> "outcome:counterfactual" [label="do", color="#ff7f0e", style="bold"];
+  "outcome:observed" -> "outcome:counterfactual" [label="compare", color="#7f7f7f", style="dotted"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Var: causal_variable", shape=ellipse, color="#17becf", style="filled"];
+    "legend_node_1" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_2" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_edge_0" [label="causes", shape=plaintext];
+    "legend_edge_1" [label="do", shape=plaintext];
+    "legend_edge_2" [label="provenance", shape=plaintext];
+    "legend_status_0" [label="VERIFIED", shape=plaintext];
+  }
+}

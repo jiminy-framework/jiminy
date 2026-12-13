@@ -1,0 +1,795 @@
+{
+  "argumentative": {
+    "answer": "The ASPIC+ theory exposes the support, attack and defeat structure; acceptance is not proof of causation.",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite ground propositional ASPIC+ theory",
+      "attack is distinct from effective defeat",
+      "argument acceptance is not proof of causation"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "COMPLETE",
+    "conclusions": [
+      ""
+    ],
+    "context": {},
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [],
+    "explanation_id": "arg-ee104b23397f4d2b",
+    "explanation_type": "argumentative",
+    "formal_semantics": "ASPIC+ structured argumentation with grounded semantics",
+    "interventions": [],
+    "limitations": [
+      "structural verification is recomputation-based unless certificates are supplied"
+    ],
+    "payload": {
+      "acceptance": {
+        "credulous_conclusions": [
+          "brake=0",
+          "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+          "causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1",
+          "causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D",
+          "causal:intervention:collision=1@do%3Adict%257B%257D",
+          "causal:observed:collision=1",
+          "causal_evidence:C7027ec62434a",
+          "causal_evidence:C9494fe6a9d4a",
+          "causal_evidence:C9da9af927115",
+          "causal_evidence:Cbd274db17beb",
+          "causal_evidence:Cecce995717f7",
+          "collision=1",
+          "obstacle=1"
+        ],
+        "extensions": [
+          [
+            "A26c84879fba8",
+            "A402ceed7fd51",
+            "A48e09cd128d4",
+            "A64bc707a026b",
+            "A74942d51a4c1",
+            "A77807f210d46",
+            "A79c777771670",
+            "A7ac926eaa87b",
+            "A88e46c2afe3b",
+            "Ace19bd3c9a99",
+            "Add79a43d95f0",
+            "Ae4d32feb281b",
+            "Affd5ef8f6979"
+          ]
+        ],
+        "no_extensions": false,
+        "semantics": "grounded",
+        "skeptical_conclusions": [
+          "brake=0",
+          "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+          "causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1",
+          "causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D",
+          "causal:intervention:collision=1@do%3Adict%257B%257D",
+          "causal:observed:collision=1",
+          "causal_evidence:C7027ec62434a",
+          "causal_evidence:C9494fe6a9d4a",
+          "causal_evidence:C9da9af927115",
+          "causal_evidence:Cbd274db17beb",
+          "causal_evidence:Cecce995717f7",
+          "collision=1",
+          "obstacle=1"
+        ]
+      },
+      "argument_ids": [
+        "A26c84879fba8",
+        "A402ceed7fd51",
+        "A48e09cd128d4",
+        "A64bc707a026b",
+        "A74942d51a4c1",
+        "A77807f210d46",
+        "A79c777771670",
+        "A7ac926eaa87b",
+        "A88e46c2afe3b",
+        "Ace19bd3c9a99",
+        "Add79a43d95f0",
+        "Ae4d32feb281b",
+        "Affd5ef8f6979"
+      ],
+      "attacks": [],
+      "conclusion": "",
+      "defeats": [],
+      "extensions": [
+        [
+          "A26c84879fba8",
+          "A402ceed7fd51",
+          "A48e09cd128d4",
+          "A64bc707a026b",
+          "A74942d51a4c1",
+          "A77807f210d46",
+          "A79c777771670",
+          "A7ac926eaa87b",
+          "A88e46c2afe3b",
+          "Ace19bd3c9a99",
+          "Add79a43d95f0",
+          "Ae4d32feb281b",
+          "Affd5ef8f6979"
+        ]
+      ]
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "5b4e8b7ca2e73ef1da96f74539bbc304dfc7bd921da18109c849439d41f06dcf",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "COMPLETE",
+        "method": "argument_set_comparison",
+        "status": "VERIFIED",
+        "valid": null
+      },
+      "theory_hash": "T39aa98359dc07712e08c29de634a77a1abb26305"
+    },
+    "question": "Which arguments support or attack the selected action?",
+    "reasoning_engine": "aspic+",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [
+      {
+        "conclusion": "causal_evidence:Cbd274db17beb",
+        "defeasible_rules": [],
+        "id": "A26c84879fba8",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cbd274db17beb"
+        ]
+      },
+      {
+        "conclusion": "causal:intervention:collision=1@do%3Adict%257B%257D",
+        "defeasible_rules": [
+          "causal_rule_1"
+        ],
+        "id": "A402ceed7fd51",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cbd274db17beb"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C9494fe6a9d4a",
+        "defeasible_rules": [],
+        "id": "A48e09cd128d4",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9494fe6a9d4a"
+        ]
+      },
+      {
+        "conclusion": "obstacle=1",
+        "defeasible_rules": [],
+        "id": "A64bc707a026b",
+        "ordinary_premises": [],
+        "premises": [
+          "obstacle=1"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C9da9af927115",
+        "defeasible_rules": [],
+        "id": "A74942d51a4c1",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9da9af927115"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C7027ec62434a",
+        "defeasible_rules": [],
+        "id": "A77807f210d46",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C7027ec62434a"
+        ]
+      },
+      {
+        "conclusion": "brake=0",
+        "defeasible_rules": [],
+        "id": "A79c777771670",
+        "ordinary_premises": [],
+        "premises": [
+          "brake=0"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:Cecce995717f7",
+        "defeasible_rules": [],
+        "id": "A7ac926eaa87b",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cecce995717f7"
+        ]
+      },
+      {
+        "conclusion": "causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D",
+        "defeasible_rules": [
+          "causal_rule_2"
+        ],
+        "id": "A88e46c2afe3b",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cecce995717f7"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_3"
+        ],
+        "id": "Ace19bd3c9a99",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C7027ec62434a"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_4"
+        ],
+        "id": "Add79a43d95f0",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9da9af927115"
+        ]
+      },
+      {
+        "conclusion": "causal:observed:collision=1",
+        "defeasible_rules": [
+          "causal_rule_0"
+        ],
+        "id": "Ae4d32feb281b",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9494fe6a9d4a"
+        ]
+      },
+      {
+        "conclusion": "collision=1",
+        "defeasible_rules": [],
+        "id": "Affd5ef8f6979",
+        "ordinary_premises": [],
+        "premises": [
+          "collision=1"
+        ]
+      }
+    ],
+    "verification_status": "VERIFIED"
+  },
+  "causal": {
+    "answer": "The observed outcome collision=1 is explained by the actual cause(s): brake=0; obstacle=1.",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "observations are the exogenous/observed context",
+      "causes are computed relative to the model"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [
+      {
+        "source": "brake",
+        "target": "collision"
+      },
+      {
+        "source": "obstacle",
+        "target": "collision"
+      }
+    ],
+    "certificates": [
+      {
+        "alternative_values": [
+          1
+        ],
+        "cause": {
+          "values": [
+            0
+          ],
+          "variables": [
+            "brake"
+          ]
+        },
+        "exclude_outcome": true,
+        "exogenous": {
+          "obstacle": 1
+        },
+        "kind": "causal_cause_witness",
+        "limitations": [
+          "a witness establishes AC1, AC2(a) and AC2(b) only",
+          "AC3 minimality is a universal condition and is not established by a single witness",
+          "completeness of the cause set requires exhaustive enumeration"
+        ],
+        "model_hash": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051",
+        "outcome_value": 1,
+        "outcome_variable": "collision",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "responsibility": 1.0,
+        "variant": "original",
+        "verification": {
+          "checks": {
+            "ac1": true,
+            "ac2a": true,
+            "ac2b": true,
+            "ac2b_obligations_checked": 4,
+            "model_hash_matches": true,
+            "no_duplicate_cause_variables": true,
+            "no_duplicate_witness_variables": true,
+            "responsibility_matches": true,
+            "self_cause_rejected": true,
+            "well_formed": true,
+            "witness_changes_matches": true
+          },
+          "errors": [],
+          "model_hash": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051",
+          "proves": {
+            "completeness": false,
+            "minimality": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_witness_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": {
+          "values": [],
+          "variables": []
+        },
+        "witness_changes": 0
+      },
+      {
+        "alternative_values": [
+          0
+        ],
+        "cause": {
+          "values": [
+            1
+          ],
+          "variables": [
+            "obstacle"
+          ]
+        },
+        "exclude_outcome": true,
+        "exogenous": {
+          "obstacle": 1
+        },
+        "kind": "causal_cause_witness",
+        "limitations": [
+          "a witness establishes AC1, AC2(a) and AC2(b) only",
+          "AC3 minimality is a universal condition and is not established by a single witness",
+          "completeness of the cause set requires exhaustive enumeration"
+        ],
+        "model_hash": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051",
+        "outcome_value": 1,
+        "outcome_variable": "collision",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "responsibility": 1.0,
+        "variant": "original",
+        "verification": {
+          "checks": {
+            "ac1": true,
+            "ac2a": true,
+            "ac2b": true,
+            "ac2b_obligations_checked": 4,
+            "model_hash_matches": true,
+            "no_duplicate_cause_variables": true,
+            "no_duplicate_witness_variables": true,
+            "responsibility_matches": true,
+            "self_cause_rejected": true,
+            "well_formed": true,
+            "witness_changes_matches": true
+          },
+          "errors": [],
+          "model_hash": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051",
+          "proves": {
+            "completeness": false,
+            "minimality": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_witness_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": {
+          "values": [],
+          "variables": []
+        },
+        "witness_changes": 0
+      }
+    ],
+    "completeness_status": "COMPLETE",
+    "conclusions": [
+      "brake=0",
+      "obstacle=1"
+    ],
+    "context": {
+      "obstacle": 1
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "kind": "observation",
+        "value": 1,
+        "variable": "obstacle"
+      }
+    ],
+    "explanation_id": "cau-61c46daa58c9ea98",
+    "explanation_type": "causal",
+    "formal_semantics": "finite deterministic structural causal model; Halpern\u2013Pearl actual causation (AC1, AC2(a), AC2(b), AC3) with responsibility",
+    "interventions": [],
+    "limitations": [
+      "model-relative: correctness is relative to the causal model and observations, not real-world causal validity",
+      "completeness and AC3 minimality of the cause set are bounded by the configured search limits",
+      "argument acceptance is not proof of causation"
+    ],
+    "payload": {
+      "actual_world": {
+        "brake": 0,
+        "collision": 1,
+        "obstacle": 1
+      },
+      "causes": [
+        {
+          "alternative_values": [
+            1
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "collision",
+          "values": [
+            0
+          ],
+          "variables": [
+            "brake"
+          ],
+          "witness_changes": 0,
+          "witness_values": [],
+          "witness_variables": []
+        },
+        {
+          "alternative_values": [
+            0
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "collision",
+          "values": [
+            1
+          ],
+          "variables": [
+            "obstacle"
+          ],
+          "witness_changes": 0,
+          "witness_values": [],
+          "witness_variables": []
+        }
+      ],
+      "minimal_explanations": [
+        {
+          "cause": {
+            "alternative_values": [
+              1
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "collision",
+            "values": [
+              0
+            ],
+            "variables": [
+              "brake"
+            ],
+            "witness_changes": 0,
+            "witness_values": [],
+            "witness_variables": []
+          },
+          "counterfactual": {
+            "set_to": {
+              "brake": 1
+            },
+            "witness": {},
+            "witness_changes": 0
+          },
+          "responsibility": 1.0
+        },
+        {
+          "cause": {
+            "alternative_values": [
+              0
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "collision",
+            "values": [
+              1
+            ],
+            "variables": [
+              "obstacle"
+            ],
+            "witness_changes": 0,
+            "witness_values": [],
+            "witness_variables": []
+          },
+          "counterfactual": {
+            "set_to": {
+              "obstacle": 0
+            },
+            "witness": {},
+            "witness_changes": 0
+          },
+          "responsibility": 1.0
+        }
+      ],
+      "model_hash": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051",
+      "outcome_value": 1,
+      "outcome_variable": "collision",
+      "responsibility": {
+        "brake": 1.0,
+        "collision": 0.0,
+        "obstacle": 1.0
+      }
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "f4295ab375e0b6f11c7f006da58dd98246c6dd31d0371832456c1b1a216755df",
+      "exogenous": {
+        "obstacle": 1
+      },
+      "generator": "jiminy.causal.causes.causal_explanation",
+      "id_seed": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051",
+      "last_verification": {
+        "completeness_status": "COMPLETE",
+        "method": "bounded_exhaustive_recomputation",
+        "status": "VERIFIED",
+        "valid": null
+      },
+      "model_hash": "Mdcdbe77eea4dbbe90f604c3116ceb23977a17051"
+    },
+    "question": "Why did collision=1 occur?",
+    "reasoning_engine": "causal",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "VERIFIED"
+  },
+  "contrastive": {
+    "answer": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "JIMINY normative semantics, not a deontic logic",
+      "risk is supplied by the caller and is not inferred",
+      "causal responsibility is not moral, legal or institutional responsibility"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "UNKNOWN",
+    "conclusions": [],
+    "context": {},
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [],
+    "explanation_id": "con-d6c73d99bd273e26",
+    "explanation_type": "contrastive",
+    "formal_semantics": "Pareto partial order over explicit decision criteria; no silent resolution of incomparable actions",
+    "interventions": [],
+    "limitations": [
+      "contrastive comparison uses caller-supplied criteria",
+      "risk is supplied by the caller and is not inferred"
+    ],
+    "payload": {
+      "alternatives": [
+        "brake",
+        "go"
+      ],
+      "chosen": null,
+      "criteria": {
+        "brake": {
+          "activated": 0,
+          "authority": 0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "go": {
+          "activated": 0,
+          "authority": 0,
+          "risk": 0.0,
+          "violations": 0
+        }
+      },
+      "pareto_frontier": [
+        "brake",
+        "go"
+      ],
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "unresolved": [
+        "brake",
+        "go"
+      ]
+    },
+    "preferences": {
+      "brake": {
+        "activated": 0,
+        "authority": 0,
+        "risk": 0.0,
+        "violations": 0
+      },
+      "go": {
+        "activated": 0,
+        "authority": 0,
+        "risk": 0.0,
+        "violations": 0
+      }
+    },
+    "provenance": {
+      "answer_hash": "8fc72910d1d61c09299ab2604a731ce211e6d7175b259391acd56bd17fea8f5e",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "UNKNOWN",
+        "method": "not_applicable",
+        "status": "UNVERIFIED",
+        "valid": null
+      },
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution"
+    },
+    "question": "Why did the decision abstain?",
+    "reasoning_engine": "decision",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  },
+  "decision": {
+    "answer": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "JIMINY normative semantics, not a deontic logic",
+      "risk is supplied by the caller and is not inferred",
+      "causal responsibility is not moral, legal or institutional responsibility"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "PARTIAL",
+    "conclusions": [],
+    "context": {
+      "policy": "pareto_unique"
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "action": {
+          "brake": 1
+        },
+        "action_id": "brake",
+        "activated": [],
+        "criteria": {
+          "activated": 0,
+          "authority": 0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "violations": []
+      },
+      {
+        "action": {
+          "brake": 0
+        },
+        "action_id": "go",
+        "activated": [],
+        "criteria": {
+          "activated": 0,
+          "authority": 0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "violations": []
+      }
+    ],
+    "explanation_id": "dec-ab03f65cb00fb1bd",
+    "explanation_type": "decision",
+    "formal_semantics": "explicit decision policy over a Pareto partial order; abstains when incomparable actions are not explicitly resolved",
+    "interventions": [],
+    "limitations": [
+      "deterministic causal models only; no distributional decision-making",
+      "risk is caller-supplied, not inferred"
+    ],
+    "payload": {
+      "abstained": true,
+      "evidence": {
+        "assumptions": [
+          "finite deterministic acyclic causal model",
+          "JIMINY normative semantics, not a deontic logic",
+          "risk is supplied by the caller and is not inferred",
+          "causal responsibility is not moral, legal or institutional responsibility"
+        ],
+        "candidates": 2,
+        "criteria_order": [
+          "violations (min)",
+          "risk (min)",
+          "authority (max)",
+          "activated (max)"
+        ],
+        "evaluated": 2,
+        "excluded": []
+      },
+      "pareto_frontier": [
+        "brake",
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "ranked": [
+        {
+          "action": {
+            "brake": 1
+          },
+          "action_id": "brake",
+          "activated": [],
+          "criteria": {
+            "activated": 0,
+            "authority": 0,
+            "risk": 0.0,
+            "violations": 0
+          },
+          "violations": []
+        },
+        {
+          "action": {
+            "brake": 0
+          },
+          "action_id": "go",
+          "activated": [],
+          "criteria": {
+            "activated": 0,
+            "authority": 0,
+            "risk": 0.0,
+            "violations": 0
+          },
+          "violations": []
+        }
+      ],
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "selected": null,
+      "selected_criteria": {},
+      "unresolved": [
+        "brake",
+        "go"
+      ]
+    },
+    "preferences": {
+      "pareto_frontier": [
+        "brake",
+        "go"
+      ]
+    },
+    "provenance": {
+      "answer_hash": "8fc72910d1d61c09299ab2604a731ce211e6d7175b259391acd56bd17fea8f5e",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "PARTIAL",
+        "method": "caller_supplied_policy",
+        "status": "UNVERIFIED",
+        "valid": null
+      }
+    },
+    "question": "Why was this action selected or why was the decision to abstain taken?",
+    "reasoning_engine": "decision",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  }
+}

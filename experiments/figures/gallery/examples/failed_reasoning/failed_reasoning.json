@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "failed",
+      "source": "model:scm",
+      "target": "certificate:cause"
+    }
+  ],
+  "graph_id": "failed_reasoning_example",
+  "metadata": {
+    "reason": "causal model evaluation failed explicitly; no result is presented as complete"
+  },
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "SCM evaluation",
+      "node_id": "model:scm",
+      "node_type": "causal_variable",
+      "status": "failed"
+    },
+    {
+      "attributes": {},
+      "label": "cause certificate unavailable",
+      "node_id": "certificate:cause",
+      "node_type": "certificate",
+      "status": "failed"
+    }
+  ],
+  "view": "failed_reasoning"
+}

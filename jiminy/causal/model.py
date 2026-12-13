@@ -94,6 +94,23 @@ class CausalLimit(RuntimeError):
     """Raised when an exhaustive causal query exceeds an explicit limit."""
 
 
+def _freeze(value: Any) -> Any:
+    """Return a hashable, deterministic representation of ``value``."""
+    if isinstance(value, Mapping):
+        return tuple(
+            sorted((str(key), _freeze(item)) for key, item in value.items())
+        )
+    if isinstance(value, (list, tuple)):
+        return tuple(_freeze(item) for item in value)
+    if isinstance(value, (set, frozenset)):
+        return tuple(sorted(_freeze(item) for item in value))
+    try:
+        hash(value)
+    except TypeError:
+        return repr(value)
+    return value
+
+
 _BINARY_OPS = {
     ast.Add: operator.add,
     ast.Sub: operator.sub,
@@ -350,6 +367,15 @@ class CausalModel:
         self.exogenous: FrozenSet[str] = frozenset(
             name for name, variable in self.variables.items() if variable.exogenous
         )
+        # Structural evaluations are cached because actual-cause searches call
+        # ``evaluate`` many times on repeated intervention worlds.  The model is
+        # treated as immutable after construction; callers that mutate it must
+        # call :meth:`clear_cache`.  The cache is bounded and never changes the
+        # result of an evaluation.
+        self._topological_cache: Optional[Tuple[str, ...]] = None
+        self._evaluation_cache: Dict[Any, Dict[str, Any]] = {}
+        self._hash_cache: Optional[str] = None
+        self._cache_max_entries = 100_000
         self._validate()
 
     # ------------------------------------------------------------------
@@ -408,6 +434,8 @@ class CausalModel:
 
     def topological_order(self) -> Tuple[str, ...]:
         """Return a deterministic topological order of endogenous variables."""
+        if self._topological_cache is not None:
+            return self._topological_cache
         order: List[str] = []
         visiting: Set[str] = set()
         visited: Set[str] = set()
@@ -429,7 +457,8 @@ class CausalModel:
 
         for name in sorted(self.variables):
             visit(name)
-        return tuple(order)
+        self._topological_cache = tuple(order)
+        return self._topological_cache
 
     def parents(self, name: str) -> Tuple[str, ...]:
         equation = self.equations.get(name)
@@ -474,7 +503,16 @@ class CausalModel:
         """
         exogenous = dict(exogenous or {})
         interventions = dict(interventions or {})
-        environment: Dict[str, Any] = dict(context or {})
+        context_map = dict(context or {})
+        cache_key = (
+            _freeze(exogenous),
+            _freeze(interventions),
+            _freeze(context_map),
+        )
+        cached = self._evaluation_cache.get(cache_key)
+        if cached is not None:
+            return dict(cached)
+        environment: Dict[str, Any] = dict(context_map)
         missing = [name for name in self.exogenous if name not in exogenous]
         if missing:
             raise CausalModelError(
@@ -495,7 +533,16 @@ class CausalModel:
                 raise CausalModelError(
                     f"value {environment[name]!r} of {name!r} is outside its domain"
                 )
+        if len(self._evaluation_cache) >= self._cache_max_entries:
+            self._evaluation_cache.clear()
+        self._evaluation_cache[cache_key] = dict(environment)
         return environment
+
+    def clear_cache(self) -> None:
+        """Invalidate cached evaluations after an intentional model mutation."""
+        self._evaluation_cache.clear()
+        self._topological_cache = None
+        self._hash_cache = None
 
     def do(
         self,
@@ -682,7 +729,11 @@ class CausalModel:
         return "\n".join(lines)
 
     def hash(self) -> str:
-        return "M" + sha1(self.to_json().encode("utf-8")).hexdigest()
+        if self._hash_cache is None:
+            self._hash_cache = "M" + sha1(
+                self.to_json().encode("utf-8")
+            ).hexdigest()
+        return self._hash_cache
 
     def __repr__(self) -> str:
         return (

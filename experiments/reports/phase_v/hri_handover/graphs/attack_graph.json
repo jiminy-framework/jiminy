@@ -1,0 +1,240 @@
+{
+  "edges": [
+    {
+      "attributes": {
+        "element": "robot_action=1",
+        "id": "X612f352b41dc",
+        "preference_independent": false
+      },
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A0431905ad59e",
+      "target": "aspic:arg:Ad05043418bac"
+    },
+    {
+      "attributes": {
+        "element": "robot_action=1",
+        "id": "X4f6153637d11",
+        "preference_independent": false
+      },
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A3dfbe9d70cac",
+      "target": "aspic:arg:Ad05043418bac"
+    },
+    {
+      "attributes": {
+        "element": "robot_action=0",
+        "id": "X85ed1454f2e8",
+        "preference_independent": false
+      },
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:Ad05043418bac",
+      "target": "aspic:arg:A3dfbe9d70cac"
+    }
+  ],
+  "graph_id": "attack_graph",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "premises": [
+          "robot_action=0"
+        ]
+      },
+      "label": "robot_action=0",
+      "node_id": "aspic:arg:A0431905ad59e",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C47bc6fa09f5b"
+        ]
+      },
+      "label": "causal:counterfactual:injury=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527robot_action%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527approaching%2527%253A1%252C%2527consent%2527%253A0%252C%2527injury%2527%253A1%252C%2527robot_action%2527%253A0%257D%257D",
+      "node_id": "aspic:arg:A0556880521cf",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C47bc6fa09f5b"
+        ]
+      },
+      "label": "causal_evidence:C47bc6fa09f5b",
+      "node_id": "aspic:arg:A0e020ef1afd4",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C76c4c6627d92"
+        ]
+      },
+      "label": "causal_evidence:C76c4c6627d92",
+      "node_id": "aspic:arg:A157d7ea2c375",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C1dbd4cd26bd4"
+        ]
+      },
+      "label": "causal_evidence:C1dbd4cd26bd4",
+      "node_id": "aspic:arg:A1ad9a116abc1",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Ce902038c87a3"
+        ]
+      },
+      "label": "causal_evidence:Ce902038c87a3",
+      "node_id": "aspic:arg:A1fb3f6c69d0a",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "approaching=1"
+        ]
+      },
+      "label": "robot_action=0",
+      "node_id": "aspic:arg:A3dfbe9d70cac",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C1dbd4cd26bd4"
+        ]
+      },
+      "label": "causal:cause:injury=builtins.str_%22list%5Btuple%28%27consent%27%2C0%29%5D%22@1",
+      "node_id": "aspic:arg:A4689f38eb3fd",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "injury=1"
+        ]
+      },
+      "label": "injury=1",
+      "node_id": "aspic:arg:A6dd919b78114",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Ce902038c87a3"
+        ]
+      },
+      "label": "causal:cause:injury=builtins.str_%22list%5Btuple%28%27robot_action%27%2C0%29%5D%22@1",
+      "node_id": "aspic:arg:A9207e4fe379f",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "consent=0"
+        ]
+      },
+      "label": "consent=0",
+      "node_id": "aspic:arg:A9a0bc7687559",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "approaching=1"
+        ]
+      },
+      "label": "approaching=1",
+      "node_id": "aspic:arg:Aa92d17847518",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cf1ccc691c9af"
+        ]
+      },
+      "label": "causal:intervention:injury=0@do%3Adict%257B%2527robot_action%2527%253A1%257D",
+      "node_id": "aspic:arg:Aca3ed2b6479d",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C2053511554b4"
+        ]
+      },
+      "label": "causal:observed:injury=1",
+      "node_id": "aspic:arg:Acc1e46c452f6",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C76c4c6627d92"
+        ]
+      },
+      "label": "causal:cause:injury=builtins.str_%22list%5Btuple%28%27approaching%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:Ace4881aaee31",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "approaching=1"
+        ]
+      },
+      "label": "robot_action=1",
+      "node_id": "aspic:arg:Ad05043418bac",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C2053511554b4"
+        ]
+      },
+      "label": "causal_evidence:C2053511554b4",
+      "node_id": "aspic:arg:Adb5872fb1c7c",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cf1ccc691c9af"
+        ]
+      },
+      "label": "causal_evidence:Cf1ccc691c9af",
+      "node_id": "aspic:arg:Aff7b44574859",
+      "node_type": "argument",
+      "status": null
+    }
+  ],
+  "view": "attack_graph"
+}

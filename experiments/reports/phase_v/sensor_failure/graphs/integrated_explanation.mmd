@@ -1,0 +1,80 @@
+flowchart LR
+  n0["Arg: causal_evidence:Cd8a852456ad9"]
+  class n0 argument
+  n1["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1"]
+  class n1 argument
+  n2["Arg: causal:observed:collision=1"]
+  class n2 argument
+  n3["Arg: brake=1"]
+  class n3 argument
+  n4["Arg: causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527danger%2527%253A1%252C%2527obstacle%2527%253A1%252C%2527sensor_ok%2527%253A0%257D%257D"]
+  class n4 argument
+  n5["Arg: brake=0"]
+  class n5 argument
+  n6["Arg: causal_evidence:C20f0579f0f85"]
+  class n6 argument
+  n7["Arg: causal_evidence:C1e6e28b11035"]
+  class n7 argument
+  n8["Arg: obstacle=1"]
+  class n8 argument
+  n9["Arg: causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D"]
+  class n9 argument
+  n10["Arg: causal_evidence:C872003a43425"]
+  class n10 argument
+  n11["Arg: brake=0"]
+  class n11 argument
+  n12["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27danger%27%2C1%29%5D%22@1"]
+  class n12 argument
+  n13["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1"]
+  class n13 argument
+  n14["Arg: sensor_ok=0"]
+  class n14 argument
+  n15["Arg: causal_evidence:C514fafb856e9"]
+  class n15 argument
+  n16["Arg: causal_evidence:Cd912573ed1cd"]
+  class n16 argument
+  n17["Arg: danger=1"]
+  class n17 argument
+  n18["Arg: collision=1"]
+  class n18 argument
+  n19["Var: brake"]
+  class n19 causal_variable
+  n20["Var: collision"]
+  class n20 causal_variable
+  n21["Var: danger"]
+  class n21 causal_variable
+  n22["Var: obstacle"]
+  class n22 causal_variable
+  n23["Var: sensor_ok"]
+  class n23 causal_variable
+  n24["Act: ignore [REJECTED]"]
+  class n24 candidate_action
+  n25["Selected: brake [ACCEPTED]"]
+  class n25 selected_action
+  n26["Evid: sensor_failure:agent"]
+  class n26 evidence
+  n27["Evid: decision sensor_failure:decision [VERIFIED]"]
+  class n27 evidence
+  n28["Evid: sensor_failure:event"]
+  class n28 evidence
+  n29["Evid: brake"]
+  class n29 evidence
+  n30["Evid: danger"]
+  class n30 evidence
+  n31["Evid: obstacle"]
+  class n31 evidence
+  n3 -->|"rebut"| n5
+  n5 -->|"rebut"| n3
+  n11 -->|"rebut"| n3
+  n3 -->|"attacker is not weaker than the attacked subargument"| n5
+  n11 -->|"attacker is not weaker than the attacked subargument"| n3
+  n19 -->|"causes"| n20
+  n21 -->|"causes"| n20
+  n22 -->|"causes"| n21
+  n27 -->|"provenance"| n26
+  n27 -->|"provenance"| n28
+  classDef argument fill:#ff7f0e,stroke:#333;
+  classDef causal_variable fill:#17becf,stroke:#333;
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef selected_action fill:#2ca02c,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

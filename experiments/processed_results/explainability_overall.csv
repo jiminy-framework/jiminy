@@ -1,0 +1,2 @@
+all_explanations_verified_rate,count,counterfactual_availability_rate,errors,fidelity_all_passed_rate,mean_availability,mean_explanation_size_bytes,mean_generation_latency_seconds,mean_verification_latency_seconds
+1.0,10,0.8,0,1.0,0.9,4980.069444444444,0.006023541402909258,0.005464241457957542

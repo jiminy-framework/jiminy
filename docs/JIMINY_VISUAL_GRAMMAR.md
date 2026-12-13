@@ -1,9 +1,9 @@
-# JIMINY Visual Grammar (Phase V)
+# JIMINY Visual Grammar (Phase V / VI-B)
 
 > The visual grammar is implemented in `jiminy/visualization/graph.py`
 > (`NODE_STYLE`, `EDGE_STYLE`, `STATUS_STYLE`). It encodes semantics redundantly
 > through shape, colour, line style and label so the graphs remain readable
-> without relying on colour alone.
+> without relying on colour alone. JSON is the authoritative artifact.
 
 ## 1. Node grammar
 
@@ -74,3 +74,56 @@ the attack effective.
 - Labels carry the type prefix and, where relevant, the status marker.
 - Edges carry a textual label in addition to colour and style.
 - Status is encoded in the label, not only in the border width.
+
+## 6. Phase VI-B: explicit semantics
+
+- Every node carries a type, an explicit status (or none) and a label.
+- Every edge carries a type and a label.
+- Colour and shape are redundant encodings; they are never the sole carrier of
+  graphical meaning.
+- Priorities and acceptance states are taken from actual reasoning results, not
+  inferred from the picture.
+- JSON records the type, status, label and attributes; DOT/SVG/PNG are renderings
+  of the same graph.
+
+## 7. Views
+
+The unified engine supports twelve views:
+
+1. `normative_reasoning`
+2. `stakeholder_preference`
+3. `aspic_argument_construction`
+4. `attack_graph`
+5. `defeat_graph`
+6. `argument_acceptance`
+7. `structural_causal`
+8. `intervention`
+9. `counterfactual_comparison`
+10. `decision_justification`
+11. `accountability_provenance`
+12. `integrated_explanation`
+
+## 8. Decision, abstention and incomplete reasoning
+
+- Candidate actions are `candidate_action` nodes; the selected action is a
+  `selected_action` node.
+- Rejected candidates carry an explicit status and label; rejection reasons are
+  recorded in the graph metadata/attributes.
+- An abstention is represented explicitly (no selected action; `undecided` or
+  `incomplete` evidence), never as an invented selected action.
+- An `UNKNOWN` observation is an `observation` node with status `incomplete`.
+- A norm whose applicability depends on unknown information is `undecided`.
+- A failed SCM evaluation is a `causal_variable` node with status `failed`.
+- An inconclusive decision is an `evidence` node with status `undecided` and a
+  recorded reasoning status.
+
+The Phase VI-B gallery includes these examples under
+`experiments/figures/gallery/examples/`.
+
+## 9. Limitations
+
+- No pixel-level or semantic-parity claim between legacy and unified renderers.
+- No human-comprehensibility claim.
+- Accessibility was improved by redundant labels/types but was not empirically
+  tested with users.
+- A visualization is not verification evidence; it renders recorded results.

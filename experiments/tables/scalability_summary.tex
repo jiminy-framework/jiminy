@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Scalability measurements with explicit resource limits and retained failures.}
+\label{tab:scalability}
+\begin{tabular}{lllll}
+\toprule
+Experiment & Size & Status & Duration (s) & Peak memory (KiB) \\
+\midrule
+aspic:chain\_strict & 5 & ok & 0.0023 & 64.0 \\
+aspic:chain\_strict & 10 & ok & 0.0059 & 64.9 \\
+aspic:chain\_strict & 15 & ok & 0.0142 & 83.3 \\
+aspic:chain\_strict & 20 & ok & 0.0243 & 113.1 \\
+aspic:branching & 5 & ok & 0.0055 & 38.2 \\
+aspic:branching & 10 & ok & 0.0162 & 75.0 \\
+aspic:branching & 15 & ok & 0.0383 & 95.4 \\
+aspic:branching & 20 & ok & 0.0508 & 149.6 \\
+normative & 2 & ok & 0.0334 & 276.9 \\
+normative & 4 & ok & 0.0285 & 224.4 \\
+normative & 8 & ok & 0.0294 & 218.1 \\
+normative & 16 & ok & 0.0324 & 222.1 \\
+normative & 32 & ok & 0.0374 & 217.0 \\
+causal:chain & 2 & ok & 0.0014 & 53.3 \\
+causal:chain & 4 & ok & 0.0174 & 130.8 \\
+causal:chain & 6 & ok & 0.2719 & 409.2 \\
+causal:chain & 8 & CausalLimit & 1.6495 & 3269.6 \\
+certificates:aspic & 3 & ok & 0.0227 & 74.7 \\
+certificates:aspic & 5 & ok & 0.0374 & 80.1 \\
+certificates:aspic & 8 & ok & 0.0709 & 120.8 \\
+certificates:aspic & 12 & ok & 0.1320 & 175.4 \\
+certificates:causal & 2 & ok & 0.0024 & 80.5 \\
+certificates:causal & 4 & ok & 0.0183 & 120.9 \\
+certificates:causal & 6 & ok & 0.2735 & 181.8 \\
+decision & 2 & ok & 0.0258 & 203.7 \\
+decision & 4 & ok & 0.0266 & 203.3 \\
+decision & 6 & ok & 0.0274 & 195.6 \\
+decision & 8 & ok & 0.0287 & 195.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

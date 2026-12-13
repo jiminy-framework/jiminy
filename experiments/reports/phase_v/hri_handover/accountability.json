@@ -1,0 +1,93 @@
+{
+  "acceptance": {},
+  "action": {
+    "robot_action": 1
+  },
+  "activated": [
+    {
+      "activated": true,
+      "applicable": true,
+      "norm_id": "n_safe",
+      "reason": "obligation selected",
+      "stakeholder": "Safety",
+      "tau": "r",
+      "violated": false
+    }
+  ],
+  "agent_id": "hri_handover:agent",
+  "arguments": [],
+  "candidate_actions": [],
+  "causal_outcomes": {
+    "approaching": 1,
+    "consent": 0,
+    "injury": 0,
+    "robot_action": 1
+  },
+  "context": [
+    "approaching=1",
+    "consent=0",
+    "injury=0",
+    "robot_action=1"
+  ],
+  "decision_id": "hri_handover:decision",
+  "event_id": "hri_handover:event",
+  "explanations": [],
+  "institutional": [
+    "approaching=1",
+    "consent=0",
+    "injury=0",
+    "robot_action=1"
+  ],
+  "kind": "decision_provenance",
+  "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+  "model_version": "M20a73e101bf94473923078d5f21120d66646325c",
+  "norm_statuses": [
+    {
+      "activated": true,
+      "applicable": true,
+      "norm_id": "n_safe",
+      "reason": "obligation selected",
+      "stakeholder": "Safety",
+      "tau": "r",
+      "violated": false
+    },
+    {
+      "activated": false,
+      "applicable": true,
+      "norm_id": "n_fast",
+      "reason": "obligation not selected; contrary active element(s): robot_action=1",
+      "stakeholder": "Performance",
+      "tau": "r",
+      "violated": true
+    }
+  ],
+  "norm_version": null,
+  "obligations": [
+    "robot_action=1"
+  ],
+  "observed_outcomes": {},
+  "permissions": [],
+  "preference_version": null,
+  "previous_hash": "",
+  "record_hash": "3e6750fb313603974683fca25730fae5a0521d3f5b2a6324fde634766a69682a",
+  "sequence": 1,
+  "timestamp_utc": "2026-12-13T20:04:35Z",
+  "verification": {},
+  "violations": [
+    {
+      "activated": false,
+      "applicable": true,
+      "norm_id": "n_fast",
+      "reason": "obligation not selected; contrary active element(s): robot_action=1",
+      "stakeholder": "Performance",
+      "tau": "r",
+      "violated": true
+    }
+  ],
+  "world": {
+    "approaching": 1,
+    "consent": 0,
+    "injury": 0,
+    "robot_action": 1
+  }
+}

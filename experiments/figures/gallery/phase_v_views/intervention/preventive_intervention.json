@@ -1,0 +1,135 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "brake",
+      "target": "collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "danger",
+      "target": "collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "obstacle",
+      "target": "danger"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "sensor_ok",
+      "target": "danger"
+    },
+    {
+      "attributes": {},
+      "edge_type": "intervention",
+      "label": "",
+      "source": "action:intervention",
+      "target": "brake"
+    },
+    {
+      "attributes": {},
+      "edge_type": "intervention",
+      "label": "",
+      "source": "action:intervention",
+      "target": "outcome:collision"
+    }
+  ],
+  "graph_id": "intervention",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "brake",
+      "node_id": "brake",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "collision",
+      "node_id": "collision",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "danger",
+      "node_id": "danger",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "obstacle",
+      "node_id": "obstacle",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "sensor_ok",
+      "node_id": "sensor_ok",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "brake=1",
+      "node_id": "action:intervention",
+      "node_type": "candidate_action",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "collision",
+      "node_id": "outcome:collision",
+      "node_type": "outcome",
+      "status": null
+    }
+  ],
+  "view": "intervention"
+}

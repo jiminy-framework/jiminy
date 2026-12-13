@@ -1,0 +1,32 @@
+{
+  "counterfactual_analysis": {
+    "go": {
+      "unique": true,
+      "values": [
+        1
+      ]
+    },
+    "stop": {
+      "unique": true,
+      "values": [
+        0
+      ]
+    }
+  },
+  "separated_counterfactual": {
+    "after": 1,
+    "assumptions": [
+      "finite deterministic acyclic structural causal model",
+      "do-operator holds the other mechanisms fixed",
+      "this is not argumentative premise removal"
+    ],
+    "before": 1,
+    "changed": false,
+    "composition_claimed": false,
+    "engine": "structural",
+    "equivalence_claimed": false,
+    "kind": "structural_intervention",
+    "note": "this query changes one object with its own semantics; it is not equivalent to, and is not composed with, the other counterfactual notions",
+    "question": "Structurally, what would 'collision' be under do({'brake': 0})?"
+  }
+}

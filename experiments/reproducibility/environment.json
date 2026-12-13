@@ -1,0 +1,61 @@
+{
+  "captured_at_utc": "2026-12-13T20:27:52.197056+00:00",
+  "cpu_count": 12,
+  "git_revision": "3f6a759ad59c85a7a76e25b08087ec1970bab09e",
+  "git_status": {
+    "modified": [
+      "JIMINY_MASTER_ROADMAP.md",
+      "JIMINY_PROJECT_STATUS.md",
+      "cli/main.py",
+      "docs/JIMINY_EXPERIMENTAL_PROTOCOL.md",
+      "docs/JIMINY_REQUIREMENTS_MATRIX.csv",
+      "jiminy/engine.py",
+      "jiminy/explanation/__init__.py",
+      "jiminy/explanation/verification.py",
+      "jiminy/scenario/reports.py"
+    ],
+    "untracked": [
+      "Example.md",
+      "JIMINY_EXPERIMENTAL_RESULTS.md",
+      "JIMINY_PHASE_VI_REPORT.md",
+      "JIMINY_RELEASE_CANDIDATE_CHECKLIST.md",
+      "JIMINY_REPRODUCIBILITY_REPORT.md",
+      "docs/JIMINY_MANUSCRIPT_OUTLINE.md",
+      "docs/JIMINY_THREATS_TO_VALIDITY.md",
+      "experiments/",
+      "notebooks/Example.py",
+      "scenarios/jair_alt.yaml",
+      "tests/test_phase_vi.py"
+    ]
+  },
+  "graphviz_dot_version": "dot - graphviz version 2.43.0 (0)",
+  "machine": "x86_64",
+  "memory": {
+    "mem_available": "14216840 kB",
+    "mem_total": "32703920 kB"
+  },
+  "operating_system": "Linux",
+  "optional_backends": {
+    "causalgraphicalmodels": true,
+    "dot_binary": true,
+    "graphviz": true,
+    "matplotlib": true,
+    "numpy": true,
+    "pysat": true
+  },
+  "os_release": "6.8.0-149-generic",
+  "packages": {
+    "causalgraphicalmodels": "0.0.4",
+    "graphviz": "0.21",
+    "jiminy-engine": "0.1.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.2.6",
+    "pytest": "9.0.2",
+    "python-sat": "1.9.dev27",
+    "pyyaml": "6.0.3"
+  },
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "processor": "x86_64",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "python_executable": "/home/odiseo/Projects/jiminyFramework/src/jiminy/.venv/bin/python"
+}

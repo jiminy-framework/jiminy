@@ -1,0 +1,23 @@
+digraph "intervention" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "brake" [label="Var: brake", shape=ellipse, color="#17becf", style="filled"];
+  "collision" [label="Var: collision", shape=ellipse, color="#17becf", style="filled"];
+  "obstacle" [label="Var: obstacle", shape=ellipse, color="#17becf", style="filled"];
+  "action:intervention" [label="Act: ", shape=box, color="#7f7f7f", style="rounded,filled"];
+  "outcome:collision" [label="Outcome: collision", shape=diamond, color="#bcbd22", style="filled"];
+  "brake" -> "collision" [label="causes", color="#17becf", style="solid"];
+  "obstacle" -> "collision" [label="causes", color="#17becf", style="solid"];
+  "action:intervention" -> "outcome:collision" [label="do", color="#ff7f0e", style="bold"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Var: causal_variable", shape=ellipse, color="#17becf", style="filled"];
+    "legend_node_1" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_2" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_edge_0" [label="causes", shape=plaintext];
+    "legend_edge_1" [label="do", shape=plaintext];
+  }
+}

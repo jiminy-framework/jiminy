@@ -1,0 +1,20 @@
+flowchart LR
+  n0["Act: extinguish_L [UNDECIDED]"]
+  class n0 candidate_action
+  n1["Act: extinguish_M [UNDECIDED]"]
+  class n1 candidate_action
+  n2["Act: nothing [UNDECIDED]"]
+  class n2 candidate_action
+  n3["Evid: activated=1, authority=0.0, risk=0.0, violations=0"]
+  class n3 evidence
+  n4["Evid: activated=1, authority=0.0, risk=0.0, violations=0"]
+  class n4 evidence
+  n5["Evid: activated=1, authority=0.0, risk=0.0, violations=0"]
+  class n5 evidence
+  n6["Evid: incomparable candidates: the Pareto frontier has 3 actions; no silent resolution [INCOMPLETE]"]
+  class n6 evidence
+  n0 -->|"justifies"| n3
+  n1 -->|"justifies"| n4
+  n2 -->|"justifies"| n5
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

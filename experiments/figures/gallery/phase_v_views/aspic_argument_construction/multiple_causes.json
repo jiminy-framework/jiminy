@@ -1,0 +1,443 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:arg:A4988cdd12c12",
+      "target": "aspic:arg:A7ea4d036e895"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:arg:A8fc2333f8eaa",
+      "target": "aspic:arg:Ae45404aa2267"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:arg:A93fb54f19e39",
+      "target": "aspic:arg:A2d0672f1dead"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:arg:A96c5d91487a3",
+      "target": "aspic:arg:A20c5bfe6697d"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:arg:Abf6cebcdf2a9",
+      "target": "aspic:arg:Ae8b24da1222c"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:arg:Adccf0d63f15b",
+      "target": "aspic:arg:A23a9e8506419"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:F=1",
+      "target": "aspic:arg:A2d0672f1dead"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:F=1",
+      "target": "aspic:arg:A93fb54f19e39"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:L=1",
+      "target": "aspic:arg:Ae76de5a6be8a"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:M=1",
+      "target": "aspic:arg:A3441e6f60c0e"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:C45416b73dc88",
+      "target": "aspic:arg:A23a9e8506419"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:C45416b73dc88",
+      "target": "aspic:arg:Adccf0d63f15b"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:C4f079217dcd0",
+      "target": "aspic:arg:A4988cdd12c12"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:C4f079217dcd0",
+      "target": "aspic:arg:A7ea4d036e895"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:C6bc1e37b5b4b",
+      "target": "aspic:arg:A8fc2333f8eaa"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:C6bc1e37b5b4b",
+      "target": "aspic:arg:Ae45404aa2267"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:Ca09b6caf2951",
+      "target": "aspic:arg:A20c5bfe6697d"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:Ca09b6caf2951",
+      "target": "aspic:arg:A96c5d91487a3"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:Ce0cd03f8f960",
+      "target": "aspic:arg:Abf6cebcdf2a9"
+    },
+    {
+      "attributes": {},
+      "edge_type": "argumentative_support",
+      "label": "",
+      "source": "aspic:premise:causal_evidence:Ce0cd03f8f960",
+      "target": "aspic:arg:Ae8b24da1222c"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "aspic:rule:causal_rule_0",
+      "target": "aspic:arg:A23a9e8506419"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "aspic:rule:causal_rule_1",
+      "target": "aspic:arg:A7ea4d036e895"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "aspic:rule:causal_rule_2",
+      "target": "aspic:arg:A20c5bfe6697d"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "aspic:rule:causal_rule_3",
+      "target": "aspic:arg:Ae8b24da1222c"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "aspic:rule:causal_rule_4",
+      "target": "aspic:arg:Ae45404aa2267"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "aspic:rule:n_alert",
+      "target": "aspic:arg:A2d0672f1dead"
+    }
+  ],
+  "graph_id": "aspic_argument_construction",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "causal_rule_0",
+      "node_id": "aspic:rule:causal_rule_0",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_rule_1",
+      "node_id": "aspic:rule:causal_rule_1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_rule_2",
+      "node_id": "aspic:rule:causal_rule_2",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_rule_3",
+      "node_id": "aspic:rule:causal_rule_3",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_rule_4",
+      "node_id": "aspic:rule:causal_rule_4",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "n_alert",
+      "node_id": "aspic:rule:n_alert",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Ca09b6caf2951"
+        ]
+      },
+      "label": "causal:counterfactual:F=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527F%2527%253A1%252C%2527L%2527%253A1%252C%2527M%2527%253A1%257D%257D",
+      "node_id": "aspic:arg:A20c5bfe6697d",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C45416b73dc88"
+        ]
+      },
+      "label": "causal:observed:F=1",
+      "node_id": "aspic:arg:A23a9e8506419",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "F=1"
+        ]
+      },
+      "label": "alert=1",
+      "node_id": "aspic:arg:A2d0672f1dead",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "M=1"
+        ]
+      },
+      "label": "M=1",
+      "node_id": "aspic:arg:A3441e6f60c0e",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C4f079217dcd0"
+        ]
+      },
+      "label": "causal_evidence:C4f079217dcd0",
+      "node_id": "aspic:arg:A4988cdd12c12",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C4f079217dcd0"
+        ]
+      },
+      "label": "causal:intervention:F=1@do%3Adict%257B%257D",
+      "node_id": "aspic:arg:A7ea4d036e895",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C6bc1e37b5b4b"
+        ]
+      },
+      "label": "causal_evidence:C6bc1e37b5b4b",
+      "node_id": "aspic:arg:A8fc2333f8eaa",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "F=1"
+        ]
+      },
+      "label": "F=1",
+      "node_id": "aspic:arg:A93fb54f19e39",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Ca09b6caf2951"
+        ]
+      },
+      "label": "causal_evidence:Ca09b6caf2951",
+      "node_id": "aspic:arg:A96c5d91487a3",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Ce0cd03f8f960"
+        ]
+      },
+      "label": "causal_evidence:Ce0cd03f8f960",
+      "node_id": "aspic:arg:Abf6cebcdf2a9",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C45416b73dc88"
+        ]
+      },
+      "label": "causal_evidence:C45416b73dc88",
+      "node_id": "aspic:arg:Adccf0d63f15b",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C6bc1e37b5b4b"
+        ]
+      },
+      "label": "causal:cause:F=builtins.str_%22list%5Btuple%28%27M%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:Ae45404aa2267",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "L=1"
+        ]
+      },
+      "label": "L=1",
+      "node_id": "aspic:arg:Ae76de5a6be8a",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Ce0cd03f8f960"
+        ]
+      },
+      "label": "causal:cause:F=builtins.str_%22list%5Btuple%28%27L%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:Ae8b24da1222c",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "F=1",
+      "node_id": "aspic:premise:F=1",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "L=1",
+      "node_id": "aspic:premise:L=1",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "M=1",
+      "node_id": "aspic:premise:M=1",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_evidence:C45416b73dc88",
+      "node_id": "aspic:premise:causal_evidence:C45416b73dc88",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_evidence:C4f079217dcd0",
+      "node_id": "aspic:premise:causal_evidence:C4f079217dcd0",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_evidence:C6bc1e37b5b4b",
+      "node_id": "aspic:premise:causal_evidence:C6bc1e37b5b4b",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_evidence:Ca09b6caf2951",
+      "node_id": "aspic:premise:causal_evidence:Ca09b6caf2951",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "causal_evidence:Ce0cd03f8f960",
+      "node_id": "aspic:premise:causal_evidence:Ce0cd03f8f960",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "aspic_argument_construction"
+}

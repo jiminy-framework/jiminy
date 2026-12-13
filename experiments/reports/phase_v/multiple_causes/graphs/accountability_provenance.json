@@ -1,0 +1,86 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:multiple_causes:decision",
+      "target": "agent_id:multiple_causes:agent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:multiple_causes:decision",
+      "target": "event_id:multiple_causes:event"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:multiple_causes:decision",
+      "target": "outcome:F"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:multiple_causes:decision",
+      "target": "outcome:L"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:multiple_causes:decision",
+      "target": "outcome:M"
+    }
+  ],
+  "graph_id": "accountability_provenance",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "F=1",
+      "node_id": "outcome:F",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "L=1",
+      "node_id": "outcome:L",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "M=1",
+      "node_id": "outcome:M",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "multiple_causes:agent",
+      "node_id": "agent_id:multiple_causes:agent",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "decision multiple_causes:decision",
+      "node_id": "decision:multiple_causes:decision",
+      "node_type": "evidence",
+      "status": "verified"
+    },
+    {
+      "attributes": {},
+      "label": "multiple_causes:event",
+      "node_id": "event_id:multiple_causes:event",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "accountability_provenance"
+}

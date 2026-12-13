@@ -1,0 +1,5 @@
+abstention,argumentatively_justified_selected,avoidable_adverse_all_including_abstention_baseline,avoidable_adverse_selected,causally_effective_selected,normatively_acceptable_all_abstention_not_acceptable,normatively_acceptable_selected,scope
+0.1875,0.3384615384615385,0.3375,0.2153846153846154,0.5692307692307692,0.175,0.2153846153846154,overall
+1.0,,,,,,,policy:abstain
+0.0,0.3,,0.2,0.6,,0.2,policy:lexicographic
+0.25,0.4666666666666667,,0.26666666666666666,0.4666666666666667,,0.26666666666666666,policy:pareto_unique

@@ -1,0 +1,163 @@
+schema_version: '1.0'
+scenario_id: conflicting_stakeholders__arguments_4
+description: conflicting_stakeholders (arguments_4); generated with seed 20261213
+metadata:
+  simulated: true
+  generator: experiments.generators.scenario_families
+  seed: 20261213
+  family: conflicting_stakeholders
+  variant: arguments_4
+  parameters:
+    n_norms: 0
+    n_stakeholders: 0
+    n_arguments: 4
+    argument_density: 0.8
+    chain_depth: 0
+    n_causal_vars: 0
+    n_actions: 2
+    perturbation: null
+    policy: pareto_unique
+context:
+  observations:
+    obstacle: 1
+    sensor_ok: 1
+  exogenous:
+    obstacle: 1
+    sensor_ok: 1
+stakeholders:
+  Safety:
+    authority: 5
+  Navigation:
+    authority: 5
+norms:
+- id: n_stop
+  body:
+  - danger=1
+  head: brake=1
+  tau: r
+  stakeholder: Safety
+- id: n_go
+  body:
+  - obstacle=1
+  head: brake=0
+  tau: r
+  stakeholder: Navigation
+- id: arg_norm_0
+  body:
+  - obstacle=1
+  head: arg_head_0=1
+  tau: r
+  stakeholder: Navigation
+- id: arg_norm_1
+  body:
+  - obstacle=1
+  head: arg_head_1=1
+  tau: r
+  stakeholder: Safety
+- id: arg_norm_2
+  body:
+  - obstacle=1
+  head: arg_head_2=1
+  tau: r
+  stakeholder: Navigation
+- id: arg_norm_3
+  body:
+  - obstacle=1
+  head: arg_head_3=1
+  tau: r
+  stakeholder: Safety
+preferences:
+  contrariness:
+    arg_head_0=1:
+    - arg_head_1=1
+    - arg_head_2=1
+    - arg_head_3=1
+    arg_head_1=1:
+    - arg_head_0=1
+    - arg_head_2=1
+    arg_head_2=1:
+    - arg_head_0=1
+    - arg_head_1=1
+    - arg_head_3=1
+    arg_head_3=1:
+    - arg_head_0=1
+    - arg_head_1=1
+    - arg_head_2=1
+    brake=0:
+    - brake=1
+    brake=1:
+    - brake=0
+    handover=0:
+    - handover=1
+    handover=1:
+    - handover=0
+    move=0:
+    - move=1
+    move=1:
+    - move=0
+  base_priorities:
+    Navigation: 5
+    Safety: 5
+causal_model:
+  name: conflicting_stakeholders
+  description: ''
+  variables:
+  - name: brake
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: obstacle
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  - name: sensor_ok
+    domain:
+    - 0
+    - 1
+    exogenous: true
+    description: ''
+  - name: danger
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  - name: harm
+    domain:
+    - 0
+    - 1
+    exogenous: false
+    description: ''
+  equations:
+  - target: brake
+    parents: []
+    expression: '0'
+    description: ''
+  - target: danger
+    parents:
+    - obstacle
+    - sensor_ok
+    expression: obstacle and sensor_ok
+    description: ''
+  - target: harm
+    parents:
+    - danger
+    - brake
+    expression: danger and (1 - brake)
+    description: ''
+candidate_actions:
+- id: stop
+  interventions:
+    brake: 1
+  description: ''
+- id: go
+  interventions:
+    brake: 0
+  description: ''
+outcome_variable: harm
+risk: {}
+policy: pareto_unique

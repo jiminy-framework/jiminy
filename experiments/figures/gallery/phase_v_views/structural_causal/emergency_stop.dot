@@ -1,0 +1,17 @@
+digraph "structural_causal" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "brake" [label="Var: brake", shape=ellipse, color="#17becf", style="filled"];
+  "collision" [label="Var: collision", shape=ellipse, color="#17becf", style="filled"];
+  "emergency" [label="Var: emergency", shape=ellipse, color="#17becf", style="filled"];
+  "brake" -> "collision" [label="causes", color="#17becf", style="solid"];
+  "emergency" -> "collision" [label="causes", color="#17becf", style="solid"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Var: causal_variable", shape=ellipse, color="#17becf", style="filled"];
+    "legend_edge_0" [label="causes", shape=plaintext];
+  }
+}

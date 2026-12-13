@@ -95,3 +95,81 @@ adds that behaviour.
 not silently resolved; lexicographic explicit resolution; hard-constraint
 exclusion; explicit abstention; empty/duplicate inputs; unknown policy; and that
 selected decisions include policy and evidence.
+
+## 11. Phase VI-B: explicit candidate evaluation
+
+`jiminy/decision/evaluation.py` defines `CandidateEvaluation`, which records for
+each candidate:
+
+- applicability and feasibility;
+- normative permission, prohibition, obligations and violations;
+- argumentative acceptance, rejection, uncertainty or `UNAVAILABLE`;
+- predicted causal outcome and normalised outcome improvement;
+- risk (caller-supplied);
+- stakeholder preference data (authority of activated norms);
+- evidence quality and reasoning completeness.
+
+Candidate evaluation is separated from selection. Missing information is
+`UNAVAILABLE`; it is never false, zero or imputed.
+
+## 12. Phase VI-B: versioned policy interface
+
+`jiminy/decision/policies.py` defines `DecisionPolicy`, `PolicyMetadata` and
+`PolicyOutcome`. Historical policies keep their identifiers and version `1`:
+
+- `pareto_unique`: select iff the Pareto frontier is a singleton; else abstain.
+- `lexicographic`: minimise violations, then risk; maximise authority, then
+  activated; tie-break by `action_id`.
+- `abstain`: always abstain.
+
+Additive policies (version `1`): `norm_first`, `safety_first`,
+`causal_effectiveness_first`, `argumentation_first`, `risk_aware`,
+`conservative`. Each declares its semantics, guarantees, limitations and required
+information. Policies either select a unique optimum under a declared ordering or
+abstain; no arbitrary weighted sum is introduced.
+
+## 13. Phase VI-B: explicit rationale
+
+Every decision records:
+
+- policy identifier, version, metadata and parameters;
+- selected action and criteria;
+- Pareto frontier and unresolved set;
+- rationale (the rule that produced the selection);
+- rejected alternatives with per-candidate reasons;
+- unavailable information;
+- candidate evaluations.
+
+This makes "why selected", "why alternatives rejected", "which constraints were
+satisfied/violated", "which trade-offs were accepted" and "which information was
+unavailable" inspectable.
+
+## 14. Phase VI-B: decision verification
+
+`jiminy/decision/verification.py` verifies structural validity, criteria
+recomputation, Pareto-frontier recomputation, admissibility, policy conformance
+(re-applying the declared policy to the recorded evaluations) and optimality
+(only when all required alternatives were evaluated). It distinguishes:
+
+- **admissible**: the selected action is feasible;
+- **optimal under the declared policy**: the policy's re-selection matches the
+  record with all alternatives evaluated.
+
+A policy being present does not establish conformance. See
+`docs/JIMINY_VERIFICATION_ARCHITECTURE.md`.
+
+## 15. Phase VI-B: common decision adapter
+
+`jiminy/decision/adapter.py` applies the same policy interface across ablation
+configurations. Configurations without a normative decision mechanism are
+reported `NOT_APPLICABLE`; no decision is invented. The adapter distinguishes the
+observation regime (norms over observations plus intervention facts; predicted
+outcomes unavailable) from the causal regime (norms over the predicted world).
+
+## 16. Additional limitations
+
+- New policies are documented engineering orderings, not normative theories.
+- No universal safety guarantee is claimed.
+- The observation regime can inflate normative acceptability when derived
+  variables are unavailable; comparisons are information-regime comparisons.
+- Risk remains caller-supplied; no calibrated risk model is claimed.

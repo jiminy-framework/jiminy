@@ -1,0 +1,158 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:n_fast",
+      "target": "decision:hri_handover:decision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:n_safe",
+      "target": "decision:hri_handover:decision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "decision:hri_handover:decision",
+      "target": "action:recorded"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:approaching"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:consent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:injury"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:robot_action"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:hri_handover:decision",
+      "target": "agent_id:hri_handover:agent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:hri_handover:decision",
+      "target": "event_id:hri_handover:event"
+    }
+  ],
+  "graph_id": "accountability_provenance",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "activated": false,
+        "applicable": true,
+        "norm_id": "n_fast",
+        "reason": "obligation not selected; contrary active element(s): robot_action=1",
+        "stakeholder": "Performance",
+        "tau": "r",
+        "violated": true
+      },
+      "label": "n_fast",
+      "node_id": "norm:n_fast",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "activated": true,
+        "applicable": true,
+        "norm_id": "n_safe",
+        "reason": "obligation selected",
+        "stakeholder": "Safety",
+        "tau": "r",
+        "violated": false
+      },
+      "label": "n_safe",
+      "node_id": "norm:n_safe",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "robot_action=1",
+      "node_id": "action:recorded",
+      "node_type": "candidate_action",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "approaching=1",
+      "node_id": "outcome:approaching",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "consent=0",
+      "node_id": "outcome:consent",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "injury=0",
+      "node_id": "outcome:injury",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "robot_action=1",
+      "node_id": "outcome:robot_action",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "hri_handover:agent",
+      "node_id": "agent_id:hri_handover:agent",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "decision hri_handover:decision",
+      "node_id": "decision:hri_handover:decision",
+      "node_type": "evidence",
+      "status": "verified"
+    },
+    {
+      "attributes": {},
+      "label": "hri_handover:event",
+      "node_id": "event_id:hri_handover:event",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "accountability_provenance"
+}

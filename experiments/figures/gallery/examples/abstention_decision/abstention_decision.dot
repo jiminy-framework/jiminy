@@ -1,0 +1,22 @@
+digraph "decision_justification" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "move" [label="Act: move\n[UNDECIDED]", shape=box, color="#7f7f7f", style="rounded,filled,dotted"];
+  "stop" [label="Act: stop\n[UNDECIDED]", shape=box, color="#7f7f7f", style="rounded,filled,dotted"];
+  "criteria:move" [label="Evid: activated=1, authority=5.0, risk=0.0, violations=1", shape=parallelogram, color="#aec7e8", style="filled"];
+  "criteria:stop" [label="Evid: activated=1, authority=5.0, risk=0.0, violations=1", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:abstain" [label="Evid: incomparable candidates: the Pareto frontier has 2 actions; no silent resolution\n[INCOMPLETE]", shape=parallelogram, color="#aec7e8", style="filled,dashed"];
+  "move" -> "criteria:move" [label="justifies", color="#2ca02c", style="bold"];
+  "stop" -> "criteria:stop" [label="justifies", color="#2ca02c", style="bold"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_1" [label="Evid: evidence", shape=parallelogram, color="#aec7e8", style="filled"];
+    "legend_edge_0" [label="justifies", shape=plaintext];
+    "legend_status_0" [label="UNDECIDED", shape=plaintext];
+    "legend_status_1" [label="INCOMPLETE", shape=plaintext];
+  }
+}

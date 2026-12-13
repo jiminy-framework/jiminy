@@ -1,0 +1,120 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "extinguish_L",
+      "target": "criteria:extinguish_L"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "extinguish_M",
+      "target": "criteria:extinguish_M"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "nothing",
+      "target": "criteria:nothing"
+    }
+  ],
+  "graph_id": "decision_justification",
+  "metadata": {
+    "abstained": true,
+    "pareto_frontier": [
+      "nothing",
+      "extinguish_L",
+      "extinguish_M"
+    ],
+    "policy": "pareto_unique",
+    "unresolved": [
+      "nothing",
+      "extinguish_L",
+      "extinguish_M"
+    ]
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "interventions": {
+          "L": 0
+        }
+      },
+      "label": "extinguish_L",
+      "node_id": "extinguish_L",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "interventions": {
+          "M": 0
+        }
+      },
+      "label": "extinguish_M",
+      "node_id": "extinguish_M",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "interventions": {}
+      },
+      "label": "nothing",
+      "node_id": "nothing",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=0.0, risk=0.0, violations=0",
+      "node_id": "criteria:extinguish_L",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=0.0, risk=0.0, violations=0",
+      "node_id": "criteria:extinguish_M",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=0.0, risk=0.0, violations=0",
+      "node_id": "criteria:nothing",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "incomparable candidates: the Pareto frontier has 3 actions; no silent resolution",
+      "node_id": "decision:abstain",
+      "node_type": "evidence",
+      "status": "incomplete"
+    }
+  ],
+  "view": "decision_justification"
+}

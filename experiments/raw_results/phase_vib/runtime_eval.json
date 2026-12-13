@@ -1,0 +1,2380 @@
+{
+  "experiment_id": "phase-vib-runtime-evaluation",
+  "methodology": {
+    "hard_real_time_guarantees": false,
+    "machine_scope": "single machine; descriptive only",
+    "repetitions": 3,
+    "statistics": [
+      "median",
+      "mean",
+      "stdev",
+      "p95",
+      "max"
+    ],
+    "warm_up": "one unmeasured run per (scenario, mode)"
+  },
+  "records": [
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.07601792900823057,
+        "mean": 0.07529265167734896,
+        "median": 0.07554300900665112,
+        "p95": 0.07601792900823057,
+        "stdev": 0.0008776585296053188
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0010804740013554692,
+        "mean": 0.001032018995222946,
+        "median": 0.0010102969827130437,
+        "p95": 0.0010804740013554692,
+        "stdev": 4.2037997067000616e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0013119910145178437,
+        "mean": 0.0012553913402371109,
+        "median": 0.0012301100068725646,
+        "p95": 0.0013119910145178437,
+        "stdev": 4.9109609157052254e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0010509729909244925,
+        "mean": 0.0010200359877975036,
+        "median": 0.0010047699906863272,
+        "p95": 0.0010509729909244925,
+        "stdev": 2.6792995911482074e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014064860006328672,
+        "mean": 0.0013139343354851007,
+        "median": 0.0012777619995176792,
+        "p95": 0.0014064860006328672,
+        "stdev": 8.078637685213393e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.13211879099253565,
+        "mean": 0.13165612833108753,
+        "median": 0.1315423400083091,
+        "p95": 0.13211879099253565,
+        "stdev": 0.00041756306402818155
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.000964025006396696,
+        "mean": 0.0009624070080462843,
+        "median": 0.0009626410028431565,
+        "p95": 0.000964025006396696,
+        "stdev": 1.7467900338169143e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0011829919822048396,
+        "mean": 0.0011790886637754738,
+        "median": 0.0011782729998230934,
+        "p95": 0.0011829919822048396,
+        "stdev": 3.5661472637488462e-06
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009193650039378554,
+        "mean": 0.0009188246816241493,
+        "median": 0.0009186130191665143,
+        "p95": 0.0009193650039378554,
+        "stdev": 4.715752854282345e-07
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012840410054195672,
+        "mean": 0.0012824056708874803,
+        "median": 0.001283605000935495,
+        "p95": 0.0012840410054195672,
+        "stdev": 2.464552178144225e-06
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.019640163984149694,
+        "mean": 0.019429695326834917,
+        "median": 0.019528361008269712,
+        "p95": 0.019640163984149694,
+        "stdev": 0.0002734922410224952
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009596860036253929,
+        "mean": 0.0009448263250912229,
+        "median": 0.0009378079848829657,
+        "p95": 0.0009596860036253929,
+        "stdev": 1.2875436539378789e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012275160115677863,
+        "mean": 0.0011705683427862823,
+        "median": 0.0011443630210123956,
+        "p95": 0.0012275160115677863,
+        "stdev": 4.937027328493123e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.000950952002312988,
+        "mean": 0.0009507276602865508,
+        "median": 0.0009506339847575873,
+        "p95": 0.000950952002312988,
+        "stdev": 1.9516426813671483e-07
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0011898009979631752,
+        "mean": 0.0011810053353353094,
+        "median": 0.0011772620200645179,
+        "p95": 0.0011898009979631752,
+        "stdev": 7.645335312996863e-06
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.03193510300479829,
+        "mean": 0.031411413326471425,
+        "median": 0.0312403219868429,
+        "p95": 0.03193510300479829,
+        "stdev": 0.0004625195747937689
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009363459830638021,
+        "mean": 0.0009330546599812806,
+        "median": 0.0009336470102425665,
+        "p95": 0.0009363459830638021,
+        "stdev": 3.6239898666376877e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0011432759929448366,
+        "mean": 0.0011386859987396747,
+        "median": 0.0011371599975973368,
+        "p95": 0.0011432759929448366,
+        "stdev": 4.048751645808272e-06
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": true,
+      "expected_selected": null,
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0008960319973994046,
+        "mean": 0.0008910969966867318,
+        "median": 0.0008914170030038804,
+        "p95": 0.0008960319973994046,
+        "stdev": 5.1025353972593795e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.001245230989297852,
+        "mean": 0.0012397966638673097,
+        "median": 0.0012374770012684166,
+        "p95": 0.001245230989297852,
+        "stdev": 4.723020856009327e-06
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.08017209701938555,
+        "mean": 0.07978402500157245,
+        "median": 0.07966388299246319,
+        "p95": 0.08017209701938555,
+        "stdev": 0.0003441078921838197
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "emergency_stop__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.001168446004157886,
+        "mean": 0.0011640566711624463,
+        "median": 0.0011620139994192868,
+        "p95": 0.001168446004157886,
+        "stdev": 3.8043114375737852e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014064139977563173,
+        "mean": 0.001398249325575307,
+        "median": 0.0013949329731985927,
+        "p95": 0.0014064139977563173,
+        "stdev": 7.11218214877225e-06
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "emergency_stop__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012641359935514629,
+        "mean": 0.0012274663313291967,
+        "median": 0.0012131260009482503,
+        "p95": 0.0012641359935514629,
+        "stdev": 3.200709502133526e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0015920489968266338,
+        "mean": 0.0015215096645988524,
+        "median": 0.0014897839864715934,
+        "p95": 0.0015920489968266338,
+        "stdev": 6.119156718213206e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.14176701099495403,
+        "mean": 0.1412174529978074,
+        "median": 0.1414383609953802,
+        "p95": 0.14176701099495403,
+        "stdev": 0.0006871798107622221
+      },
+      "scenario_id": "emergency_stop__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011872930044773966,
+        "mean": 0.0011811736621893942,
+        "median": 0.0011830849980469793,
+        "p95": 0.0011872930044773966,
+        "stdev": 7.2660631113499266e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014210520021151751,
+        "mean": 0.0014167263288982213,
+        "median": 0.0014175119868014008,
+        "p95": 0.0014210520021151751,
+        "stdev": 4.767305997119583e-06
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "emergency_stop__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": false,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.000903609994566068,
+        "mean": 0.0008966876581932107,
+        "median": 0.0008945869922172278,
+        "p95": 0.000903609994566068,
+        "stdev": 6.147358937695515e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012883500021416694,
+        "mean": 0.0012774086790159345,
+        "median": 0.0012770130124408752,
+        "p95": 0.0012883500021416694,
+        "stdev": 1.0748952876098417e-05
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "emergency_stop__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "go",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.01857051398837939,
+        "mean": 0.018404548657902826,
+        "median": 0.018397836975054815,
+        "p95": 0.01857051398837939,
+        "stdev": 0.00016271333978786957
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selection": "go",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "go",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0008222839969675988,
+        "mean": 0.0008166743306598315,
+        "median": 0.0008140999998431653,
+        "p95": 0.0008222839969675988,
+        "stdev": 4.863578763712663e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.000957825017394498,
+        "mean": 0.0009537236765027046,
+        "median": 0.0009539170132484287,
+        "p95": 0.000957825017394498,
+        "stdev": 4.20134693985965e-06
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selection": "go",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "go",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0008344999805558473,
+        "mean": 0.00082407698694927,
+        "median": 0.0008197290007956326,
+        "p95": 0.0008344999805558473,
+        "stdev": 9.067786247708141e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0010017580061685294,
+        "mean": 0.0009817589986293267,
+        "median": 0.0009765349968802184,
+        "p95": 0.0010017580061685294,
+        "stdev": 1.7965957989001063e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.030906662985216826,
+        "mean": 0.030901973659638315,
+        "median": 0.03090103401336819,
+        "p95": 0.030906662985216826,
+        "stdev": 4.297255194305152e-06
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selection": "go",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "go",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009980089962482452,
+        "mean": 0.0009202799895623078,
+        "median": 0.0009351999906357378,
+        "p95": 0.0009980089962482452,
+        "stdev": 8.616334357256857e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0011391419975552708,
+        "mean": 0.0010602703259792179,
+        "median": 0.0010724689927883446,
+        "p95": 0.0011391419975552708,
+        "stdev": 8.562521410984023e-05
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selection": "go",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "go",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0006392709910869598,
+        "mean": 0.0006282423273660243,
+        "median": 0.0006242470117285848,
+        "p95": 0.0006392709910869598,
+        "stdev": 9.671141498702916e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0008332339930348098,
+        "mean": 0.0008190000080503523,
+        "median": 0.0008132760121952742,
+        "p95": 0.0008332339930348098,
+        "stdev": 1.2405449852159091e-05
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selection": "go",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "handover",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.09767491000820883,
+        "mean": 0.0937379940005485,
+        "median": 0.09203985700150952,
+        "p95": 0.09767491000820883,
+        "stdev": 0.003420168736211771
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "hri_handover__base",
+      "selection": "handover",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "handover",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.001323521020822227,
+        "mean": 0.0012280683440621942,
+        "median": 0.0011826150002889335,
+        "p95": 0.001323521020822227,
+        "stdev": 8.269568688857851e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0015552160039078444,
+        "mean": 0.001461471333944549,
+        "median": 0.0014148569898679852,
+        "p95": 0.0015552160039078444,
+        "stdev": 8.118567557890043e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "hri_handover__base",
+      "selection": "handover",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "handover",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.001255580980796367,
+        "mean": 0.0012402666616253555,
+        "median": 0.0012477909913286567,
+        "p95": 0.001255580980796367,
+        "stdev": 2.015871761248383e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0015373310016002506,
+        "mean": 0.0015208073212609936,
+        "median": 0.0015292629832401872,
+        "p95": 0.0015373310016002506,
+        "stdev": 2.200565579712011e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.1622093740152195,
+        "mean": 0.16103739833730893,
+        "median": 0.16049148800084367,
+        "p95": 0.1622093740152195,
+        "stdev": 0.0010157516667061368
+      },
+      "scenario_id": "hri_handover__base",
+      "selection": "handover",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "handover",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012781069963239133,
+        "mean": 0.001221702996796618,
+        "median": 0.0012075299746356905,
+        "p95": 0.0012781069963239133,
+        "stdev": 5.0821949830599616e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0015934940020088106,
+        "mean": 0.0014894233318045735,
+        "median": 0.0014561050047632307,
+        "p95": 0.0015934940020088106,
+        "stdev": 9.205082665743126e-05
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "hri_handover__base",
+      "selection": "handover",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": false,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "handover",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009239369828719646,
+        "mean": 0.0009210633191590508,
+        "median": 0.0009232409938704222,
+        "p95": 0.0009239369828719646,
+        "stdev": 4.388406895453342e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0013328010099940002,
+        "mean": 0.0013219063500097643,
+        "median": 0.0013192370242904872,
+        "p95": 0.0013328010099940002,
+        "stdev": 9.835523365281922e-06
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "hri_handover__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.07500005600741133,
+        "mean": 0.07476104899736431,
+        "median": 0.07465513600618578,
+        "p95": 0.07500005600741133,
+        "stdev": 0.00020743183267107383
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "multiple_causes__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012544360070023686,
+        "mean": 0.0012022470085260768,
+        "median": 0.0011828170099761337,
+        "p95": 0.0012544360070023686,
+        "stdev": 4.5685711561623256e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0015018779959063977,
+        "mean": 0.0014417393346472334,
+        "median": 0.0014214580005500466,
+        "p95": 0.0015018779959063977,
+        "stdev": 5.2993384583847616e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "multiple_causes__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012282469833735377,
+        "mean": 0.0012210736555668216,
+        "median": 0.0012196649913676083,
+        "p95": 0.0012282469833735377,
+        "stdev": 6.583020323393416e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.001506425003753975,
+        "mean": 0.0014980406655619543,
+        "median": 0.0014948339958209544,
+        "p95": 0.001506425003753975,
+        "stdev": 7.327622681836253e-06
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.13298853501328267,
+        "mean": 0.13150661665713415,
+        "median": 0.13121701197815128,
+        "p95": 0.13298853501328267,
+        "stdev": 0.0013604346344339758
+      },
+      "scenario_id": "multiple_causes__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.001417127001332119,
+        "mean": 0.0012578289994659524,
+        "median": 0.0011819459905382246,
+        "p95": 0.001417127001332119,
+        "stdev": 0.00013800750974022884
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0016532700101379305,
+        "mean": 0.0014959133404772729,
+        "median": 0.0014242590114008635,
+        "p95": 0.0016532700101379305,
+        "stdev": 0.00013645577221888086
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "multiple_causes__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": false,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009365339938085526,
+        "mean": 0.0009201173379551619,
+        "median": 0.0009357600065413862,
+        "p95": 0.0009365339938085526,
+        "stdev": 2.776688633454976e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0013733179948758334,
+        "mean": 0.001317458663834259,
+        "median": 0.0013097779883537441,
+        "p95": 0.0013733179948758334,
+        "stdev": 5.244254232929796e-05
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "multiple_causes__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.012473017006414011,
+        "mean": 0.012411621011172732,
+        "median": 0.012436787015758455,
+        "p95": 0.012473017006414011,
+        "stdev": 7.712255128211792e-05
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011750010016839951,
+        "mean": 0.001167102998200183,
+        "median": 0.0011640980083029717,
+        "p95": 0.0011750010016839951,
+        "stdev": 6.904708729240776e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014105929876677692,
+        "mean": 0.0013996429916005582,
+        "median": 0.0013978979841340333,
+        "p95": 0.0014105929876677692,
+        "stdev": 1.0190173699916191e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012131230032537133,
+        "mean": 0.0011866873246617615,
+        "median": 0.001175664976472035,
+        "p95": 0.0012131230032537133,
+        "stdev": 2.2999000155666578e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014500379911623895,
+        "mean": 0.0014291193413858612,
+        "median": 0.0014250240055844188,
+        "p95": 0.0014500379911623895,
+        "stdev": 1.9201374650060092e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.018759632017463446,
+        "mean": 0.018668913010818262,
+        "median": 0.018662463000509888,
+        "p95": 0.018759632017463446,
+        "stdev": 8.767212938921863e-05
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011801760119851679,
+        "mean": 0.001174581004306674,
+        "median": 0.0011754189908970147,
+        "p95": 0.0011801760119851679,
+        "stdev": 6.057629392380109e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014134420198388398,
+        "mean": 0.0014066986720232915,
+        "median": 0.0014060219982638955,
+        "p95": 0.0014134420198388398,
+        "stdev": 6.431763414558636e-06
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": false,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009101199975702912,
+        "mean": 0.0009061120023640493,
+        "median": 0.0009047310159076005,
+        "p95": 0.0009101199975702912,
+        "stdev": 3.5264943029616004e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012620360066648573,
+        "mean": 0.0012587410067984213,
+        "median": 0.0012584000069182366,
+        "p95": 0.0012620360066648573,
+        "stdev": 3.1384248403355807e-06
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.019269551994511858,
+        "mean": 0.019225802010623738,
+        "median": 0.019262556015746668,
+        "p95": 0.019269551994511858,
+        "stdev": 6.980619682190903e-05
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012038970016874373,
+        "mean": 0.0011927346737744908,
+        "median": 0.0012035540130455047,
+        "p95": 0.0012038970016874373,
+        "stdev": 1.9037454647140395e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014697430015075952,
+        "mean": 0.0014325683296192437,
+        "median": 0.0014347769902087748,
+        "p95": 0.0014697430015075952,
+        "stdev": 3.8326761464215635e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012308790173847228,
+        "mean": 0.0011984563413231324,
+        "median": 0.0011867349967360497,
+        "p95": 0.0012308790173847228,
+        "stdev": 2.8435584807960394e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0015372560010291636,
+        "mean": 0.001469161332352087,
+        "median": 0.001441489002900198,
+        "p95": 0.0015372560010291636,
+        "stdev": 5.931528988368381e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.031110049021663144,
+        "mean": 0.030802713668284316,
+        "median": 0.030758790991967544,
+        "p95": 0.031110049021663144,
+        "stdev": 0.0002878979501214926
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011817060003522784,
+        "mean": 0.0011671569955069572,
+        "median": 0.0011600339785218239,
+        "p95": 0.0011817060003522784,
+        "stdev": 1.260071840530004e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014118250110186636,
+        "mean": 0.0013934116674742352,
+        "median": 0.0013854709977749735,
+        "p95": 0.0014118250110186636,
+        "stdev": 1.5996598907661024e-05
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": false,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009334959904663265,
+        "mean": 0.0009061270005380114,
+        "median": 0.0008947020105551928,
+        "p95": 0.0009334959904663265,
+        "stdev": 2.380969487483733e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012890060024801642,
+        "mean": 0.001258827008617421,
+        "median": 0.0012460279976949096,
+        "p95": 0.0012890060024801642,
+        "stdev": 2.6235950127304367e-05
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.018765924003673717,
+        "mean": 0.01873498300362068,
+        "median": 0.01873170302133076,
+        "p95": 0.018765924003673717,
+        "stdev": 2.943837352670683e-05
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011245869973208755,
+        "mean": 0.0011152216563156496,
+        "median": 0.0011128649930469692,
+        "p95": 0.0011245869973208755,
+        "stdev": 8.437565926286572e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.001330769999185577,
+        "mean": 0.0013181393345197041,
+        "median": 0.0013145020056981593,
+        "p95": 0.001330769999185577,
+        "stdev": 1.126152610587581e-05
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012136659934185445,
+        "mean": 0.0011550103372428566,
+        "median": 0.0011329310073051602,
+        "p95": 0.0012136659934185445,
+        "stdev": 5.131184294568923e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014424280088860542,
+        "mean": 0.00138318168076997,
+        "median": 0.001367420016322285,
+        "p95": 0.0014424280088860542,
+        "stdev": 5.314825225608979e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.031620060006389394,
+        "mean": 0.031232390669174492,
+        "median": 0.03111728298244998,
+        "p95": 0.031620060006389394,
+        "stdev": 0.00034483847514289555
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012374109937809408,
+        "mean": 0.001172911327254648,
+        "median": 0.0011619210126809776,
+        "p95": 0.0012374109937809408,
+        "stdev": 5.976723493194583e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014427750138565898,
+        "mean": 0.001383225336515655,
+        "median": 0.0013828290102537721,
+        "p95": 0.0014427750138565898,
+        "stdev": 5.935250664376709e-05
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0008791930158622563,
+        "mean": 0.0008714176753225426,
+        "median": 0.0008763380174059421,
+        "p95": 0.0008791930158622563,
+        "stdev": 1.1087065526842659e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012041530280839652,
+        "mean": 0.0011955496738664806,
+        "median": 0.001197556994156912,
+        "p95": 0.0012041530280839652,
+        "stdev": 9.763028527378821e-06
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "UNKNOWN",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.02081126399571076,
+        "mean": 0.020678517321357504,
+        "median": 0.020730038988403976,
+        "p95": 0.02081126399571076,
+        "stdev": 0.0001646678222502872
+      },
+      "mode": "historical_full",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "sensor_failure__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011811130098067224,
+        "mean": 0.0011779863270930946,
+        "median": 0.0011779489868786186,
+        "p95": 0.0011811130098067224,
+        "stdev": 3.108180831320932e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014045679999981076,
+        "mean": 0.0014028799972341706,
+        "median": 0.001402202993631363,
+        "p95": 0.0014045679999981076,
+        "stdev": 1.471361021822524e-06
+      },
+      "mode": "fast",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "sensor_failure__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 1.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0012055659899488091,
+        "mean": 0.0011909169940433155,
+        "median": 0.0011938730021938682,
+        "p95": 0.0012055659899488091,
+        "stdev": 1.632891963723742e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014672230172436684,
+        "mean": 0.0014435706737761695,
+        "median": 0.0014483800041489303,
+        "p95": 0.0014672230172436684,
+        "stdev": 2.6387780201527045e-05
+      },
+      "mode": "deep",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.03371149001759477,
+        "mean": 0.03310478967614472,
+        "median": 0.03280777600593865,
+        "p95": 0.03371149001759477,
+        "stdev": 0.0005254561156514715
+      },
+      "scenario_id": "sensor_failure__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 0.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": true,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0011765870149247348,
+        "mean": 0.0011712773412000388,
+        "median": 0.0011746539967134595,
+        "p95": 0.0011765870149247348,
+        "stdev": 7.584416693194135e-06
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0014048320008441806,
+        "mean": 0.001397545662863801,
+        "median": 0.0014038910157978535,
+        "p95": 0.0014048320008441806,
+        "stdev": 1.181476242267753e-05
+      },
+      "mode": "budget_limited",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "sensor_failure__base",
+      "selection": "stop",
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    },
+    {
+      "abstention_rate": 1.0,
+      "certificate_availability": 0.0,
+      "completeness": "COMPLETE",
+      "deadline_misses": 0,
+      "decision_quality": false,
+      "errors": [],
+      "expected_abstained": false,
+      "expected_selected": "stop",
+      "explanation_latency": {
+        "count": 3,
+        "max": 0.0009160990011878312,
+        "mean": 0.0008988323291608443,
+        "median": 0.0008908979943953454,
+        "p95": 0.0009160990011878312,
+        "stdev": 1.4969705237924572e-05
+      },
+      "latency": {
+        "count": 3,
+        "max": 0.0012623840011656284,
+        "mean": 0.001248511999923115,
+        "median": 0.001246055995579809,
+        "p95": 0.0012623840011656284,
+        "stdev": 1.282164889960232e-05
+      },
+      "mode": "incomplete",
+      "repetitions": 3,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 3,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenario_id": "sensor_failure__base",
+      "selection": null,
+      "statuses": [
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE"
+      ]
+    }
+  ],
+  "summary": {
+    "budget_limited": {
+      "certificate_availability": 0.0,
+      "deadline_misses": 0,
+      "decision_latency": {
+        "count": 10,
+        "max": 0.0014561050047632307,
+        "mean": 0.0013263991015264765,
+        "median": 0.0013946810067864135,
+        "p95": 0.0014561050047632307,
+        "stdev": 0.00013982276389589126
+      },
+      "decision_quality_rate": 1.0,
+      "explanation_latency": {
+        "count": 10,
+        "max": 0.0012075299746356905,
+        "mean": 0.0011076076945755631,
+        "median": 0.0011682875046972185,
+        "p95": 0.0012075299746356905,
+        "stdev": 0.00011401831029015779
+      },
+      "mean_abstention_rate": 0.2,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 10,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenarios": 10
+    },
+    "deep": {
+      "certificate_availability": 0.9,
+      "deadline_misses": 0,
+      "decision_latency": {
+        "count": 10,
+        "max": 0.0015292629832401872,
+        "mean": 0.0013627753010950982,
+        "median": 0.0014332565042423084,
+        "p95": 0.0015292629832401872,
+        "stdev": 0.0001730553384295103
+      },
+      "decision_quality_rate": 1.0,
+      "explanation_latency": {
+        "count": 10,
+        "max": 0.0012477909913286567,
+        "mean": 0.0011144918942591175,
+        "median": 0.0011811999866040424,
+        "p95": 0.0012477909913286567,
+        "stdev": 0.00014139572666020943
+      },
+      "mean_abstention_rate": 0.2,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 10,
+        "max": 0.16049148800084367,
+        "mean": 0.07401768699637615,
+        "median": 0.032024048996390775,
+        "p95": 0.16049148800084367,
+        "stdev": 0.0584686973063563
+      },
+      "scenarios": 10
+    },
+    "fast": {
+      "certificate_availability": 0.0,
+      "deadline_misses": 0,
+      "decision_latency": {
+        "count": 10,
+        "max": 0.0014347769902087748,
+        "mean": 0.0013109017978422343,
+        "median": 0.001396415478666313,
+        "p95": 0.0014347769902087748,
+        "stdev": 0.0001574284592399211
+      },
+      "decision_quality_rate": 1.0,
+      "explanation_latency": {
+        "count": 10,
+        "max": 0.0012035540130455047,
+        "mean": 0.0010948116978397593,
+        "median": 0.0011630560038611293,
+        "p95": 0.0012035540130455047,
+        "stdev": 0.00013099010938089417
+      },
+      "mean_abstention_rate": 0.2,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 10,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenarios": 10
+    },
+    "historical_full": {
+      "certificate_availability": 0.0,
+      "deadline_misses": 0,
+      "decision_latency": {
+        "count": 10,
+        "max": 0.09203985700150952,
+        "mean": 0.0430989168031374,
+        "median": 0.020129199998336844,
+        "p95": 0.09203985700150952,
+        "stdev": 0.032572665798938194
+      },
+      "decision_quality_rate": 1.0,
+      "explanation_latency": {
+        "count": 10,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "mean_abstention_rate": 0.2,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 10,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenarios": 10
+    },
+    "incomplete": {
+      "certificate_availability": 0.0,
+      "deadline_misses": 0,
+      "decision_latency": {
+        "count": 10,
+        "max": 0.0013192370242904872,
+        "mean": 0.001218842703383416,
+        "median": 0.0012522280012490228,
+        "p95": 0.0013192370242904872,
+        "stdev": 0.00014691464982591673
+      },
+      "decision_quality_rate": 0.4,
+      "explanation_latency": {
+        "count": 10,
+        "max": 0.0009357600065413862,
+        "mean": 0.0008754534064792097,
+        "median": 0.0008946445013862103,
+        "p95": 0.0009357600065413862,
+        "stdev": 9.004682730727749e-05
+      },
+      "mean_abstention_rate": 0.8,
+      "resource_limit_events": 0,
+      "retrospective_latency": {
+        "count": 10,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "scenarios": 10
+    }
+  }
+}

@@ -1,7 +1,6 @@
 ## @file engine.py
 ## @brief Jiminy reasoning engine: normative argumentation semantics.
 
-from matplotlib import lines
 from .arguments import Argument
 from .norms import Norm
 import logging

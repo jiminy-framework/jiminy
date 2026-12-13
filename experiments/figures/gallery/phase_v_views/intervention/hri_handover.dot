@@ -1,0 +1,26 @@
+digraph "intervention" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "approaching" [label="Var: approaching", shape=ellipse, color="#17becf", style="filled"];
+  "consent" [label="Var: consent", shape=ellipse, color="#17becf", style="filled"];
+  "injury" [label="Var: injury", shape=ellipse, color="#17becf", style="filled"];
+  "robot_action" [label="Var: robot_action", shape=ellipse, color="#17becf", style="filled"];
+  "action:intervention" [label="Act: robot_action=1", shape=box, color="#7f7f7f", style="rounded,filled"];
+  "outcome:injury" [label="Outcome: injury", shape=diamond, color="#bcbd22", style="filled"];
+  "approaching" -> "injury" [label="causes", color="#17becf", style="solid"];
+  "consent" -> "injury" [label="causes", color="#17becf", style="solid"];
+  "robot_action" -> "injury" [label="causes", color="#17becf", style="solid"];
+  "action:intervention" -> "outcome:injury" [label="do", color="#ff7f0e", style="bold"];
+  "action:intervention" -> "robot_action" [label="do", color="#ff7f0e", style="bold"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Var: causal_variable", shape=ellipse, color="#17becf", style="filled"];
+    "legend_node_1" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_2" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_edge_0" [label="causes", shape=plaintext];
+    "legend_edge_1" [label="do", shape=plaintext];
+  }
+}

@@ -1,0 +1,33 @@
+digraph "normative_reasoning" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "fact:emergency=1" [label="Fact: emergency=1", shape=box, color="#2ca02c", style="rounded,filled"];
+  "norm:n_go" [label="Norm: n_go", shape=note, color="#9467bd", style="filled"];
+  "norm:n_stop" [label="Norm: n_stop", shape=note, color="#9467bd", style="filled"];
+  "conclusion:brake=0" [label="Obl: brake=0\n[ACCEPTED]", shape=ellipse, color="#d62728", style="filled,bold", penwidth="3"];
+  "conclusion:brake=1" [label="Obl: brake=1\n[ACCEPTED]", shape=ellipse, color="#d62728", style="filled,bold", penwidth="3"];
+  "arg:brake=0" [label="Arg: brake=0\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "arg:brake=1" [label="Arg: brake=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "arg:brake=0" -> "conclusion:brake=0" [label="derives", color="#2ca02c", style="solid"];
+  "arg:brake=1" -> "conclusion:brake=1" [label="derives", color="#2ca02c", style="solid"];
+  "fact:emergency=1" -> "arg:brake=0" [label="derives", color="#2ca02c", style="solid"];
+  "fact:emergency=1" -> "arg:brake=1" [label="derives", color="#2ca02c", style="solid"];
+  "arg:brake=0" -> "arg:brake=1" [label="attack", color="#d62728", style="dashed"];
+  "arg:brake=1" -> "arg:brake=0" [label="attack", color="#d62728", style="dashed"];
+  "norm:n_go" -> "arg:brake=0" [label="applies", color="#8c564b", style="solid"];
+  "norm:n_stop" -> "arg:brake=1" [label="applies", color="#8c564b", style="solid"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Fact: fact", shape=box, color="#2ca02c", style="rounded,filled"];
+    "legend_node_1" [label="Norm: norm", shape=note, color="#9467bd", style="filled"];
+    "legend_node_2" [label="Obl: obligation", shape=ellipse, color="#d62728", style="filled"];
+    "legend_node_3" [label="Arg: argument", shape=box, color="#ff7f0e", style="rounded,filled"];
+    "legend_edge_0" [label="derives", shape=plaintext];
+    "legend_edge_1" [label="attack", shape=plaintext];
+    "legend_edge_2" [label="applies", shape=plaintext];
+    "legend_status_0" [label="ACCEPTED", shape=plaintext];
+  }
+}

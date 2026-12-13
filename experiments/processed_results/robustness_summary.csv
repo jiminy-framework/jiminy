@@ -1,0 +1,12 @@
+abstention_changes,applicable,count,detected,errors,perturbation,selection_changes
+0,9,10,9,0,certificate_tamper,0
+3,0,10,0,0,contradictory_norm,8
+7,0,10,0,0,exogenous_change,7
+0,0,10,0,0,incorrect_mechanism,0
+7,0,10,0,0,intervention_change,7
+0,0,10,0,10,missing_observation,0
+3,0,10,0,0,norm_removal,9
+2,0,10,0,0,policy_change,2
+1,0,10,0,0,preference_shift,6
+0,8,10,8,0,provenance_tamper,0
+2,0,10,0,0,uncertain_observation,6

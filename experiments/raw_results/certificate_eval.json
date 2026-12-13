@@ -1,0 +1,3575 @@
+{
+  "experiment_id": "certificate-evaluation",
+  "generated_at_utc": "2026-12-13T19:58:17.424270+00:00",
+  "records": [
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.99400731921196e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006749120075255632
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.5869965106248856e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006168170075397938
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 634,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.156995030120015e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006113449926488101
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 293,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.8439895939081907e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00221438700100407
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.0780134946107864e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0021751299791503698
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.391018930822611e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0027486319886520505
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 598,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.1799718271940947e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00269337699864991
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 580,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 8.014001650735736e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0021837280073668808
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1301,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00174817701918073,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.004595520003931597
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1301,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0018444230081513524,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.004490444989642128
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00015767899458296597,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0002363579988013953
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 327,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002956549869850278,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00036945100873708725
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 702,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00018730101874098182,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0013562370149884373
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1157,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00028838199796155095,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0014683080080430955
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 593,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.029345566988922656,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_objectives__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.029413909011054784
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 640,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.391005055978894e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.000609128997894004
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 526,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.5019918363541365e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.000571281008888036
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.732981324195862e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005657429865095764
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.435990609228611e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002164342993637547
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.748994691297412e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002022877015406266
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.975015038624406e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0021115170093253255
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.87101317755878e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0026309580134693533
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.416003892198205e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0026005370018538088
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.007997293025255e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002716264978516847
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 580,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 6.871996447443962e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0021669389971066266
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1301,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0018759760132525116,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.004621550004230812
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1301,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0018209499830845743,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.004632780997781083
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00013085201499052346,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00019621700630523264
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 316,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00025158398784697056,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00032438698690384626
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 702,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00015486800111830235,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0007641340198460966
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1157,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002471000188961625,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00091989801148884
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 593,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.006477051007095724,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "conflicting_stakeholders__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.006591726007172838
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 634,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.972994353622198e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006365459994412959
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 526,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.403999239206314e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005774099845439196
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.07799961976707e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005703670030925423
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.8900027498602867e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0021224090014584363
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.9900035113096237e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002090666996082291
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.828011590987444e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0020731969852931798
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.224013537168503e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0026735879946500063
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.3070100471377373e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002766056975815445
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 597,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 8.103001164272428e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002186881989473477
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1335,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0018527100037317723,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0046157430042512715
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1335,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.001810210000257939,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.004678112978581339
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 277,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00013945100363343954,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00020834599854424596
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 336,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00037962498026899993,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005395780026447028
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 722,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00016246200539171696,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0011529749899636954
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1197,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002654510026331991,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00132479501189664
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 633,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.028259060985874385,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "emergency_stop__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.030242465989431366
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 1018,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 8.859002264216542e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005088509933557361
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 634,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.911017069593072e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0004691789799835533
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 632,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.995003109797835e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00046030301018618047
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 563,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.887995939701796e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0013987910060677677
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1267,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0011098149989265949,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0032048390130512416
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1267,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0011240919993724674,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.003088400000706315
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00013018798199482262,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0001935600012075156
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 316,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00024691500584594905,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0003230069996789098
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 702,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0001599289826117456,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0007559669902548194
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1157,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002493190113455057,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0009147740202024579
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 593,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.006436829018639401,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "harm_without_norm_violation__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.006600911001442
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 328,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 6.016984116286039e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005098970141261816
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 342,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.169996827840805e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00046668099821545184
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.7730205804109573e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0004759599978569895
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 297,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.9730068743228912e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.001855082024121657
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 297,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.374988980591297e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0014976759848650545
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 297,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.7959973774850368e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0014933679776731879
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 602,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.030996933579445e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0020341320196166635
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 602,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.0009832698851824e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.001959953980986029
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 529,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.511000148952007e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.001525622996268794
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1270,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.001249428984010592,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0033454149961471558
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1270,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0012453760136850178,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.003201529005309567
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 267,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0001394989958498627,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 0, got 1"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00020901899551972747
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 329,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00036258698673918843,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['0'], got ['1']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005175950063858181
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 725,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00016290700295940042,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0011445870040915906
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1203,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002601899905130267,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0013269810006022453
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 636,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.033010770013788715,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "hri_handover__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.03274833699106239
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 9.193987352773547e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0007353049877565354
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.591012839227915e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006465679907705635
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 640,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.6689896155148745e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006456330011133105
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.141983713954687e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002559004002250731
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.3030152078717947e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0024205700028687716
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.8640130292624235e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002517123008146882
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.483000909909606e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00308966901502572
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.6910059861838818e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0030727840203326195
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 631,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.752998499199748e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0027112829848192632
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1403,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.002133251022314653,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.006259974994463846
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1403,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.002121244993759319,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.005414825980551541
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 277,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0001416349841747433,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00021697799093089998
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 336,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00041516797500662506,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005829290021210909
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 722,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00016460000188089907,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0013189029996283352
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1197,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00027505497564561665,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0015154719876591116
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 633,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.030398211005376652,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "multiple_causes__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.030725772987352684
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 324,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.7764978110790253e-05,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005031829932704568
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 526,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.1712982086464763e-05,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00039692697464488447
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 440,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.0182004189118743e-05,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00037243100814521313
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.408989869058132e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00100823599495925
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.802989911288023e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0010076449834741652
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.302004188299179e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0013632439950015396
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.177101512439549e-05,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0019099840137641877
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.442001227289438e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0017764969961717725
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 444,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.4351011486724019e-05,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0013113649911247194
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1029,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0008952110074460506,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002560652996180579
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1029,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0013227809977252036,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002880400017602369
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0001295320107601583,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00018190901027992368
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 316,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00023217700072564185,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "norm_violation_without_harm__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0002983690064866096
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.1088006431236863e-05,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006296540086623281
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.289010005071759e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005930739862378687
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 440,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 6.30397698841989e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.000586862995987758
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.3500178940594196e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0022542279912158847
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.8569990061223507e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002140390017302707
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.976004568859935e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00200454902369529
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.7919962778687477e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002735449990723282
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.103981725871563e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00324415898649022
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 580,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.574009941890836e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00207034099730663
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1301,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.001821748010115698,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.004495025001233444
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1301,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0017389740096405149,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.005594564019702375
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0001272610097657889,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0002245520008727908
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 316,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002521270071156323,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0003625979879871011
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 702,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00014695001300424337,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0010123100073542446
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1157,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0003761000116355717,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0009321459801867604
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 593,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.008844216004945338,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "obstacle_avoidance__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.008120892016449943
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.059017661958933e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005929899925831705
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 1018,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 6.593007128685713e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005316379829309881
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 8.865987183526158e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005242759943939745
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.0779843907803297e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.001886732003185898
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.945002729073167e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00248996599111706
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 563,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 6.0820020735263824e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0016844790079630911
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1267,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0014435960038099438,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.003651151986559853
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1267,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0014666579954791814,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.003886806982336566
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00013355599367059767,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00019258001702837646
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 316,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00027637300081551075,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0003263280086684972
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 702,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00015954900300130248,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0007898400072008371
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1157,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00025990200811065733,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0009521759930066764
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 593,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.006509221013402566,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "preventive_intervention__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.006560360983712599
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 370,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.018010364845395e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006460330041591078
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 440,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 7.041002390906215e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005333349981810898
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_argument",
+      "certificate_size_bytes": 440,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 5.545996828004718e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "derivation": true,
+        "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "conclusion_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0005170690128579736
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.9469880498945713e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0017249230004381388
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 1.8100254237651825e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0017187560151796788
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_attack",
+      "certificate_size_bytes": 294,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 2.0659936126321554e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "the attacker conclusion is not a contrary of the attacked element",
+        "element_matches failed"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.001749443996232003
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 3.283988917246461e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002264965994982049
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_defeat",
+      "certificate_size_bytes": 599,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 4.0209852159023285e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "defeat reason mismatch"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.002277388994116336
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_extension",
+      "certificate_size_bytes": 546,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 6.83200778439641e-06,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "maximality": false,
+        "membership": true,
+        "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "the set does not satisfy grounded semantics"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.001752465992467478
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_credulous",
+      "certificate_size_bytes": 1233,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.001578169991262257,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.003768849011976272
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "aspic_acceptance_skeptical",
+      "certificate_size_bytes": 1233,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0014805620012339205,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "claimed acceptance does not match recomputation"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0037321969866752625
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_intervention",
+      "certificate_size_bytes": 257,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00012164301006123424,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "intervention mismatch: expected 1, got 0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.00018729298608377576
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_counterfactual",
+      "certificate_size_bytes": 316,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00023202199372462928,
+      "limitations": [],
+      "proves": {
+        "completeness": true,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "counterfactual mismatch: expected ['1'], got ['0']"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0002978539851028472
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_cause",
+      "certificate_size_bytes": 702,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.00014963699504733086,
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "responsibility does not equal 1/(k+1)"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0006339210085570812
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_responsibility",
+      "certificate_size_bytes": 1157,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.0002800679940264672,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "responsibility is an upper bound over the supplied cause set; completeness of that set is not established",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "responsibility mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.0008817359921522439
+    },
+    {
+      "baseline_verified": true,
+      "certificate_kind": "causal_blame",
+      "certificate_size_bytes": 593,
+      "errors": [],
+      "false_acceptance": false,
+      "false_rejection": false,
+      "generation_seconds": 0.006929235009010881,
+      "limitations": [],
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "note": "blame is relative to the supplied epistemic state and inherits the cause-set completeness assumption",
+        "positive_witness": true
+      },
+      "recomputation_agrees": true,
+      "scenario_id": "sensor_failure__base",
+      "tampered_errors": [
+        "blame mismatch: expected 0.123456, got 1.0"
+      ],
+      "tampered_verified": false,
+      "tampering_detected": true,
+      "verification_seconds": 0.006958616024348885
+    }
+  ],
+  "summary": {
+    "by_kind": {
+      "aspic_acceptance_credulous": {
+        "count": 10,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.0015708083054050803,
+        "mean_size_bytes": 1270.7,
+        "mean_verification_seconds": 0.004111872101202607,
+        "tampering_detected": 10,
+        "verified": 10
+      },
+      "aspic_acceptance_skeptical": {
+        "count": 10,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.0015975271002389491,
+        "mean_size_bytes": 1270.7,
+        "mean_verification_seconds": 0.0041600061958888546,
+        "tampering_detected": 10,
+        "verified": 10
+      },
+      "aspic_argument": {
+        "count": 30,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 7.015398781125744e-06,
+        "mean_size_bytes": 487.4,
+        "mean_verification_seconds": 0.0005593133304500952,
+        "tampering_detected": 30,
+        "verified": 30
+      },
+      "aspic_attack": {
+        "count": 24,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 2.1600426407530904e-06,
+        "mean_size_bytes": 294.3333333333333,
+        "mean_verification_seconds": 0.0019239790417486802,
+        "tampering_detected": 24,
+        "verified": 24
+      },
+      "aspic_defeat": {
+        "count": 18,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 4.2201103901283605e-06,
+        "mean_size_bytes": 599.2777777777778,
+        "mean_verification_seconds": 0.00253802021971852,
+        "tampering_detected": 18,
+        "verified": 18
+      },
+      "aspic_extension": {
+        "count": 10,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 7.898002513684332e-06,
+        "mean_size_bytes": 561.3,
+        "mean_verification_seconds": 0.0018991896969964728,
+        "tampering_detected": 10,
+        "verified": 10
+      },
+      "causal_blame": {
+        "count": 9,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.017356684560784034,
+        "mean_size_bytes": 606.6666666666666,
+        "mean_verification_seconds": 0.017551443445780832,
+        "tampering_detected": 9,
+        "verified": 9
+      },
+      "causal_cause": {
+        "count": 9,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.00016091144708399143,
+        "mean_size_bytes": 709.0,
+        "mean_verification_seconds": 0.0009920971157650154,
+        "tampering_detected": 9,
+        "verified": 9
+      },
+      "causal_counterfactual": {
+        "count": 10,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.0002944232925074175,
+        "mean_size_bytes": 322.4,
+        "mean_verification_seconds": 0.000394209599471651,
+        "tampering_detected": 10,
+        "verified": 10
+      },
+      "causal_intervention": {
+        "count": 10,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.00013512959994841368,
+        "mean_size_bytes": 262.0,
+        "mean_verification_seconds": 0.00020468120055738837,
+        "tampering_detected": 10,
+        "verified": 10
+      },
+      "causal_responsibility": {
+        "count": 9,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "mean_generation_seconds": 0.0002779518900853064,
+        "mean_size_bytes": 1171.0,
+        "mean_verification_seconds": 0.001137365111693119,
+        "tampering_detected": 9,
+        "verified": 9
+      }
+    },
+    "count": 149,
+    "errors": 0
+  }
+}

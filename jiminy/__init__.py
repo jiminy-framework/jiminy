@@ -10,8 +10,9 @@ from .aspic import (
     Rule,
     StrictRule,
 )
+from .version import PACKAGE_VERSION, RELEASE_LABEL, VERSION_POLICY, version_info
 
-__version__ = "0.1.0"
+__version__ = PACKAGE_VERSION
 
 __all__ = [
     "Jiminy",
@@ -24,5 +25,9 @@ __all__ = [
     "Literal",
     "Rule",
     "StrictRule",
+    "PACKAGE_VERSION",
+    "RELEASE_LABEL",
+    "VERSION_POLICY",
+    "version_info",
     "__version__",
 ]

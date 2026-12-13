@@ -201,3 +201,77 @@ The verifier never trusts the record's own `verification_status`. Migration
 from legacy dictionaries sets `UNVERIFIED` until an independent verifier runs.
 The schema round-trip, validation, migration and tamper-detection are tested in
 `tests/test_explanation_schema.py`.
+
+## 8. Phase VI-B verification taxonomy
+
+`verify_explanation_record` now returns a `taxonomy` object that reports each
+dimension independently:
+
+| Dimension | Meaning |
+|---|---|
+| `structural_validity` | schema/envelope validity |
+| `content_integrity` | deterministic identifier and answer-hash consistency |
+| `semantic_correctness` | kind-specific semantic verification |
+| `certificate_validity` | certificate checks (reported separately by certificate verifiers) |
+| `search_completeness` | explicit completeness status, never inferred from the record |
+| `empirical_validity` | `NOT_ASSESSED` unless real-world data exists |
+| `policy_conformance` | for decision explanations: the recorded selection follows the declared policy |
+| `verification_methods` | the methods actually used |
+
+Verification methods are distinguished:
+
+- `structural_validation`;
+- `content_integrity`;
+- `independent_positive_witness` (causal certificate checks);
+- `production_recomputation`;
+- `policy_reapplication`;
+- `caller_supplied_semantic_verifier`.
+
+A decision policy being present does not establish that the decision follows the
+policy. A unique counterfactual does not establish completeness of counterfactual
+alternatives. The presence of all arguments does not automatically establish
+completeness of an argumentative explanation.
+
+## 9. Decision verification
+
+`jiminy/decision/verification.py` verifies a decision against its declared policy
+identifier and version, criteria recomputation, frontier recomputation,
+admissibility, policy conformance and optimality. It distinguishes:
+
+- **admissible**: the selected action is feasible;
+- **optimal under the declared policy**: the policy re-selection matches the
+  record and all required alternatives were evaluated.
+
+Optimality is `UNKNOWN` when the candidate evaluations are missing; it is not
+claimed from policy presence.
+
+## 10. Claim-specific completeness obligations
+
+| Claim | Completeness obligation |
+|---|---|
+| Causal cause set | bounded exhaustive recomputation over the finite model |
+| Counterfactual alternatives | all abducted exogenous assignments; uniqueness alone is insufficient |
+| Argumentative explanation | claimed argument ids compared with the full argument set; attacks and defeats recomputed |
+| Decision optimality | all feasible alternatives evaluated and policy re-applied |
+| Certificate | positive witness only; completeness/minimality are separate |
+
+## 11. Phase VI-B certificate robustness
+
+New regressions (`tests/test_phase_vib_certificate_robustness.py`) cover removed
+evidence, added unsupported evidence, wrong model fingerprints, wrong intervention
+and counterfactual contexts, wrong uniqueness/minimality claims, wrong ASPIC+
+attack kinds, wrong extension claims, acceptance-mode tampering, and semantic
+tampering followed by recomputed content hashes.
+
+A content hash detects content changes but is **not** authentication. Semantic
+verification still rejects a tampered record whose hash was recomputed. False
+acceptances and false rejections are recorded where observed; the Phase VI-B
+sample had none.
+
+## 12. Non-claims (Phase VI-B)
+
+- No general theorem for arbitrary theories/models.
+- No proof-complexity certificates or cryptographic authentication.
+- No empirical validation of causal models (requires external data).
+- No universal safety guarantee from decision verification.
+- No claim that a passing visualization or policy presence proves correctness.

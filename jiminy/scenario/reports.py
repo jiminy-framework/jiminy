@@ -15,6 +15,17 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Mapping, Optional, Union
 
+from ..aspic.certificates import (
+    build_acceptance_certificate,
+    build_argument_certificate,
+    build_attack_certificate,
+    build_defeat_certificate,
+    verify_acceptance_certificate,
+    verify_argument_certificate,
+    verify_attack_certificate,
+    verify_defeat_certificate,
+)
+from ..aspic.explanations import theory_hash
 from ..aspic.integration import from_jiminy
 from ..causal.aspic_bridge import (
     claims_from_model,
@@ -25,6 +36,8 @@ from ..causal.model import CausalModel
 from ..decision import DecisionEngine
 from ..engine import Jiminy
 from ..explanation import (
+    apply_verification,
+    assess_completeness,
     build_accountability_explanation,
     build_argumentative_explanation,
     build_causal_explanation,
@@ -147,32 +160,44 @@ def _build_graphs(
         "structural_causal": views.causal_graph(scenario.model),
         "decision_justification": views.decision_justification_graph(decision),
     }
-    if selected_interventions:
-        graphs["intervention"] = views.intervention_graph(
-            scenario.model,
-            selected_interventions,
-            exogenous=scenario.exogenous,
+    graphs["intervention"] = views.intervention_graph(
+        scenario.model,
+        selected_interventions,
+        exogenous=scenario.exogenous,
+        query=scenario.outcome_variable,
+    )
+    counterfactual = record.get("counterfactual_analysis", {}).get(
+        decision.selected.action_id if decision.selected else ""
+    )
+    if counterfactual is None:
+        counterfactual = scenario.model.counterfactual(
+            observations=dict(world),
+            interventions=dict(selected_interventions),
             query=scenario.outcome_variable,
         )
-        counterfactual = record.get("counterfactual_analysis", {}).get(
-            decision.selected.action_id if decision.selected else ""
+    graphs["counterfactual_comparison"] = (
+        views.counterfactual_comparison_graph(
+            scenario.model,
+            observations=world,
+            interventions=selected_interventions,
+            query=scenario.outcome_variable,
+            values=counterfactual.get("values", []),
+            observed_value=world.get(scenario.outcome_variable),
         )
-        if counterfactual:
-            graphs["counterfactual_comparison"] = (
-                views.counterfactual_comparison_graph(
-                    scenario.model,
-                    observations=world,
-                    interventions=selected_interventions,
-                    query=scenario.outcome_variable,
-                    values=counterfactual.get("values", []),
-                    observed_value=world.get(scenario.outcome_variable),
-                )
-            )
+    )
     accountability_record = record.get("accountability_record")
-    if accountability_record:
-        graphs["accountability_provenance"] = views.accountability_graph(
-            accountability_record
-        )
+    if not accountability_record:
+        accountability_record = {
+            "decision_id": f"{scenario.scenario_id}:decision",
+            "event_id": f"{scenario.scenario_id}:event",
+            "agent_id": f"{scenario.scenario_id}:agent",
+            "action": {},
+            "world": dict(world),
+            "norm_statuses": [],
+        }
+    graphs["accountability_provenance"] = views.accountability_graph(
+        accountability_record
+    )
     integrated_input: Dict[str, Any] = dict(record)
     integrated_input["model"] = scenario.model
     integrated_input["graph"] = [list(edge) for edge in scenario.model.graph()]
@@ -304,6 +329,12 @@ def _render_markdown(
         f"`{(record.get('separated_counterfactual') or {}).get('composition_claimed')}`"
     )
     lines.append("")
+    lines.append("| Explanation | Verification | Completeness |")
+    lines.append("|---|---|---|")
+    for kind, status in sorted(verification.get("explanation_statuses", {}).items()):
+        completeness = verification.get("completeness_statuses", {}).get(kind)
+        lines.append(f"| {kind} | `{status}` | `{completeness}` |")
+    lines.append("")
     lines.append("## Accountability")
     lines.append("")
     accountability = record.get("accountability_record")
@@ -347,8 +378,14 @@ def generate_scenario_report(
         stakeholder_authority=dict(scenario.stakeholder_authority),
         risk=dict(scenario.risk),
     )
+    baseline_world = scenario.model.evaluate(
+        exogenous=dict(scenario.exogenous)
+    )
     decision = decision_engine.decide(
-        list(scenario.candidate_actions), policy=scenario.policy
+        list(scenario.candidate_actions),
+        policy=scenario.policy,
+        baseline_outcome=baseline_world[scenario.outcome_variable],
+        outcome_variable=scenario.outcome_variable,
     )
     selected_interventions = _selected_interventions(decision)
 
@@ -490,6 +527,7 @@ def generate_scenario_report(
         defeats=record["aspic"]["defeats"],
         acceptance=record["aspic"]["acceptance"],
         semantics="grounded",
+        provenance={"theory_hash": theory_hash(merged_theory)},
     )
     if record.get("accountability_record"):
         explanations["accountability"] = build_accountability_explanation(
@@ -497,11 +535,45 @@ def generate_scenario_report(
             verification=record.get("verification"),
         )
 
-    causal_verification = verify_explanation_record(
-        explanations["causal"], model=scenario.model
-    )
+    verification_reports: Dict[str, Any] = {}
+    completeness_reports: Dict[str, Any] = {}
+    for kind, explanation in explanations.items():
+        if kind in {"causal", "counterfactual"}:
+            report = verify_explanation_record(explanation, model=scenario.model)
+            completeness = assess_completeness(
+                explanation, model=scenario.model
+            )
+        elif kind == "argumentative":
+            report = verify_explanation_record(
+                explanation, theory=merged_theory
+            )
+            completeness = assess_completeness(
+                explanation, theory=merged_theory
+            )
+        else:
+            report = verify_explanation_record(explanation)
+            completeness = assess_completeness(explanation)
+        verification_reports[kind] = report
+        completeness_reports[kind] = completeness
+        apply_verification(explanation, report)
+        apply_verification(explanation, completeness)
+
     verification = {
-        "causal_explanation": causal_verification,
+        "causal_explanation": verification_reports.get("causal"),
+        "argumentative_explanation": verification_reports.get("argumentative"),
+        "counterfactual_explanation": verification_reports.get("counterfactual"),
+        "decision_explanation": verification_reports.get("decision"),
+        "accountability_explanation": verification_reports.get("accountability"),
+        "explanations": verification_reports,
+        "completeness": completeness_reports,
+        "explanation_statuses": {
+            kind: explanation.verification_status
+            for kind, explanation in explanations.items()
+        },
+        "completeness_statuses": {
+            kind: explanation.completeness_status
+            for kind, explanation in explanations.items()
+        },
         "record_all_verified": bool(record.get("verification", {}).get("all_verified")),
         "causal_engine_verified": bool(
             (record.get("causal_explanation_verification") or {}).get("verified")
@@ -541,9 +613,61 @@ def generate_scenario_report(
         ),
         encoding="utf-8",
     )
+    aspic_certificates: Dict[str, Any] = {
+        "arguments": [],
+        "attacks": [],
+        "defeats": [],
+        "acceptance": None,
+    }
+    for argument in aspic_arguments:
+        certificate = build_argument_certificate(argument)
+        certificate["verification"] = verify_argument_certificate(
+            merged_theory, certificate
+        )
+        aspic_certificates["arguments"].append(certificate)
+    for attack in aspic_attacks:
+        certificate = build_attack_certificate(
+            merged_theory, attack, rebut="restricted"
+        )
+        certificate["verification"] = verify_attack_certificate(
+            merged_theory, certificate
+        )
+        aspic_certificates["attacks"].append(certificate)
+    for defeat in aspic_defeats:
+        certificate = build_defeat_certificate(
+            merged_theory, defeat, rebut="restricted"
+        )
+        certificate["verification"] = verify_defeat_certificate(
+            merged_theory, certificate
+        )
+        aspic_certificates["defeats"].append(certificate)
+    acceptance_conclusion = None
+    if aspic_acceptance.skeptical_conclusions:
+        acceptance_conclusion = sorted(
+            str(conclusion) for conclusion in aspic_acceptance.skeptical_conclusions
+        )[0]
+    elif aspic_arguments:
+        acceptance_conclusion = str(aspic_arguments[0].conclusion)
+    if acceptance_conclusion is not None:
+        try:
+            certificate = build_acceptance_certificate(
+                merged_theory,
+                acceptance_conclusion,
+                "grounded",
+                mode="skeptical",
+            )
+            certificate["verification"] = verify_acceptance_certificate(
+                merged_theory, certificate
+            )
+            aspic_certificates["acceptance"] = certificate
+        except Exception as exc:  # noqa: BLE001 - record, do not hide
+            aspic_certificates["acceptance"] = {
+                "error": f"{type(exc).__name__}: {exc}"
+            }
     certificates = {
         "causal": explanations["causal"].certificates,
         "causal_verification": explanations["causal"].payload.get("causes", []),
+        "aspic": aspic_certificates,
     }
     (output / "certificates.json").write_text(
         json.dumps(certificates, indent=2, sort_keys=True, default=str),

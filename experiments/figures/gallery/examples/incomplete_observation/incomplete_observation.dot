@@ -1,0 +1,24 @@
+digraph "incomplete_observation_example" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "obs:obstacle" [label="Obs: obstacle=UNKNOWN\n[INCOMPLETE]", shape=ellipse, color="#1f77b4", style="filled,dashed"];
+  "norm:n_stop" [label="Norm: n_stop: danger=1 -> brake=1\n[UNDECIDED]", shape=note, color="#9467bd", style="filled,dotted"];
+  "action:stop" [label="Act: stop\n[UNDECIDED]", shape=box, color="#7f7f7f", style="rounded,filled,dotted"];
+  "outcome:harm" [label="Outcome: harm=UNKNOWN\n[INCOMPLETE]", shape=diamond, color="#bcbd22", style="filled,dashed"];
+  "obs:obstacle" -> "norm:n_stop" [label="applies", color="#8c564b", style="solid"];
+  "action:stop" -> "outcome:harm" [label="causes", color="#17becf", style="solid"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Obs: observation", shape=ellipse, color="#1f77b4", style="filled"];
+    "legend_node_1" [label="Norm: norm", shape=note, color="#9467bd", style="filled"];
+    "legend_node_2" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_3" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_edge_0" [label="applies", shape=plaintext];
+    "legend_edge_1" [label="causes", shape=plaintext];
+    "legend_status_0" [label="UNDECIDED", shape=plaintext];
+    "legend_status_1" [label="INCOMPLETE", shape=plaintext];
+  }
+}

@@ -1,0 +1,25 @@
+digraph "accountability_provenance" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "outcome:brake" [label="Outcome: brake=0", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:collision" [label="Outcome: collision=1", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:obstacle" [label="Outcome: obstacle=1", shape=diamond, color="#bcbd22", style="filled"];
+  "agent_id:harm_without_norm_violation:agent" [label="Evid: harm_without_norm_violation:agent", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:harm_without_norm_violation:decision" [label="Evid: decision harm_without_norm_violation:decision\n[VERIFIED]", shape=parallelogram, color="#aec7e8", style="filled,bold", penwidth="3"];
+  "event_id:harm_without_norm_violation:event" [label="Evid: harm_without_norm_violation:event", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:harm_without_norm_violation:decision" -> "agent_id:harm_without_norm_violation:agent" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:harm_without_norm_violation:decision" -> "event_id:harm_without_norm_violation:event" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:harm_without_norm_violation:decision" -> "outcome:brake" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:harm_without_norm_violation:decision" -> "outcome:collision" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:harm_without_norm_violation:decision" -> "outcome:obstacle" [label="provenance", color="#7f7f7f", style="dotted"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_node_1" [label="Evid: evidence", shape=parallelogram, color="#aec7e8", style="filled"];
+    "legend_edge_0" [label="provenance", shape=plaintext];
+    "legend_status_0" [label="VERIFIED", shape=plaintext];
+  }
+}

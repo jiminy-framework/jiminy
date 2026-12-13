@@ -1,0 +1,153 @@
+{
+  "edges": [],
+  "graph_id": "argument_acceptance",
+  "metadata": {
+    "semantics": "grounded"
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cbd274db17beb"
+        ]
+      },
+      "label": "causal_evidence:Cbd274db17beb",
+      "node_id": "aspic:arg:A26c84879fba8",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cbd274db17beb"
+        ]
+      },
+      "label": "causal:intervention:collision=1@do%3Adict%257B%257D",
+      "node_id": "aspic:arg:A402ceed7fd51",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C9494fe6a9d4a"
+        ]
+      },
+      "label": "causal_evidence:C9494fe6a9d4a",
+      "node_id": "aspic:arg:A48e09cd128d4",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "obstacle=1"
+        ]
+      },
+      "label": "obstacle=1",
+      "node_id": "aspic:arg:A64bc707a026b",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C9da9af927115"
+        ]
+      },
+      "label": "causal_evidence:C9da9af927115",
+      "node_id": "aspic:arg:A74942d51a4c1",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C7027ec62434a"
+        ]
+      },
+      "label": "causal_evidence:C7027ec62434a",
+      "node_id": "aspic:arg:A77807f210d46",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "brake=0"
+        ]
+      },
+      "label": "brake=0",
+      "node_id": "aspic:arg:A79c777771670",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cecce995717f7"
+        ]
+      },
+      "label": "causal_evidence:Cecce995717f7",
+      "node_id": "aspic:arg:A7ac926eaa87b",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cecce995717f7"
+        ]
+      },
+      "label": "causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D",
+      "node_id": "aspic:arg:A88e46c2afe3b",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C7027ec62434a"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+      "node_id": "aspic:arg:Ace19bd3c9a99",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C9da9af927115"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:Add79a43d95f0",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C9494fe6a9d4a"
+        ]
+      },
+      "label": "causal:observed:collision=1",
+      "node_id": "aspic:arg:Ae4d32feb281b",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "collision=1"
+        ]
+      },
+      "label": "collision=1",
+      "node_id": "aspic:arg:Affd5ef8f6979",
+      "node_type": "argument",
+      "status": "accepted"
+    }
+  ],
+  "view": "argument_acceptance"
+}

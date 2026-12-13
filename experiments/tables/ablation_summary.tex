@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{C0-C5 ablation summary on the parameterised benchmark.}
+\label{tab:ablation}
+\begin{tabular}{llllllll}
+\toprule
+Config & Stages & Runs & Errors & Mean duration (s) & Mean norm compliance & Expected match & Explanation kinds \\
+\midrule
+C0 & ['normative'] & 90 & 0 & 0.000 & 0.817 & -- & logical,normative \\
+C1 & ['aspic'] & 90 & 0 & 0.001 & -- & -- & argumentative \\
+C2 & ['causal'] & 90 & 0 & 4.046 & -- & -- & causal,counterfactual \\
+C3 & ['aspic', 'normative'] & 90 & 0 & 0.002 & 0.817 & -- & argumentative,logical,normative \\
+C4 & ['causal', 'normative'] & 90 & 0 & 4.153 & 0.484 & -- & causal,counterfactual,logical,normative \\
+C5 & ['aspic', 'causal', 'decision', 'normative'] & 90 & 0 & 4.043 & 0.484 & 1.000 & accountability,argumentative,causal,contrastive,counterfactual,decision,logical,normative \\
+\bottomrule
+\end{tabular}
+\end{table}

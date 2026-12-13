@@ -1,0 +1,79 @@
+flowchart LR
+  n0["Norm: causal_rule_0"]
+  class n0 norm
+  n1["Norm: causal_rule_1"]
+  class n1 norm
+  n2["Norm: causal_rule_2"]
+  class n2 norm
+  n3["Norm: causal_rule_3"]
+  class n3 norm
+  n4["Norm: causal_rule_4"]
+  class n4 norm
+  n5["Arg: causal_evidence:Cbd274db17beb"]
+  class n5 argument
+  n6["Arg: causal:intervention:collision=1@do%3Adict%257B%257D"]
+  class n6 argument
+  n7["Arg: causal_evidence:C9494fe6a9d4a"]
+  class n7 argument
+  n8["Arg: obstacle=1"]
+  class n8 argument
+  n9["Arg: causal_evidence:C9da9af927115"]
+  class n9 argument
+  n10["Arg: causal_evidence:C7027ec62434a"]
+  class n10 argument
+  n11["Arg: brake=0"]
+  class n11 argument
+  n12["Arg: causal_evidence:Cecce995717f7"]
+  class n12 argument
+  n13["Arg: causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D"]
+  class n13 argument
+  n14["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1"]
+  class n14 argument
+  n15["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1"]
+  class n15 argument
+  n16["Arg: causal:observed:collision=1"]
+  class n16 argument
+  n17["Arg: collision=1"]
+  class n17 argument
+  n18["Evid: brake=0"]
+  class n18 evidence
+  n19["Evid: causal_evidence:C7027ec62434a"]
+  class n19 evidence
+  n20["Evid: causal_evidence:C9494fe6a9d4a"]
+  class n20 evidence
+  n21["Evid: causal_evidence:C9da9af927115"]
+  class n21 evidence
+  n22["Evid: causal_evidence:Cbd274db17beb"]
+  class n22 evidence
+  n23["Evid: causal_evidence:Cecce995717f7"]
+  class n23 evidence
+  n24["Evid: collision=1"]
+  class n24 evidence
+  n25["Evid: obstacle=1"]
+  class n25 evidence
+  n5 -->|"supports"| n6
+  n7 -->|"supports"| n16
+  n9 -->|"supports"| n15
+  n10 -->|"supports"| n14
+  n12 -->|"supports"| n13
+  n18 -->|"supports"| n11
+  n19 -->|"supports"| n10
+  n19 -->|"supports"| n14
+  n20 -->|"supports"| n7
+  n20 -->|"supports"| n16
+  n21 -->|"supports"| n9
+  n21 -->|"supports"| n15
+  n22 -->|"supports"| n5
+  n22 -->|"supports"| n6
+  n23 -->|"supports"| n12
+  n23 -->|"supports"| n13
+  n24 -->|"supports"| n17
+  n25 -->|"supports"| n8
+  n0 -->|"applies"| n16
+  n1 -->|"applies"| n6
+  n2 -->|"applies"| n13
+  n3 -->|"applies"| n14
+  n4 -->|"applies"| n15
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef argument fill:#ff7f0e,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

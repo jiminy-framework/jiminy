@@ -1,0 +1,17 @@
+digraph "failed_reasoning_example" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "model:scm" [label="Var: SCM evaluation\n[FAILED]", shape=ellipse, color="#17becf", style="filled,dashed"];
+  "certificate:cause" [label="Cert: cause certificate unavailable\n[FAILED]", shape=note, color="#ffbb78", style="filled,dashed"];
+  "model:scm" -> "certificate:cause" [label="failed", color="#7f7f7f", style="dotted"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Var: causal_variable", shape=ellipse, color="#17becf", style="filled"];
+    "legend_node_1" [label="Cert: certificate", shape=note, color="#ffbb78", style="filled"];
+    "legend_edge_0" [label="provenance", shape=plaintext];
+    "legend_status_0" [label="FAILED", shape=plaintext];
+  }
+}

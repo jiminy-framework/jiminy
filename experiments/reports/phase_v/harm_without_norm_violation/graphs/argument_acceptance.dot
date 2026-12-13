@@ -1,0 +1,25 @@
+digraph "argument_acceptance" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "aspic:arg:A26c84879fba8" [label="Arg: causal_evidence:Cbd274db17beb\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A402ceed7fd51" [label="Arg: causal:intervention:collision=1@do%3Adict%257B%257D\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A48e09cd128d4" [label="Arg: causal_evidence:C9494fe6a9d4a\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A64bc707a026b" [label="Arg: obstacle=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A74942d51a4c1" [label="Arg: causal_evidence:C9da9af927115\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A77807f210d46" [label="Arg: causal_evidence:C7027ec62434a\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A79c777771670" [label="Arg: brake=0\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A7ac926eaa87b" [label="Arg: causal_evidence:Cecce995717f7\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A88e46c2afe3b" [label="Arg: causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Ace19bd3c9a99" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Add79a43d95f0" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Ae4d32feb281b" [label="Arg: causal:observed:collision=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Affd5ef8f6979" [label="Arg: collision=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Arg: argument", shape=box, color="#ff7f0e", style="rounded,filled"];
+    "legend_status_0" [label="ACCEPTED", shape=plaintext];
+  }
+}

@@ -1,0 +1,2465 @@
+{
+  "authoritative_format": "json",
+  "examples": {
+    "abstention_decision": {
+      "dot": "experiments/figures/gallery/examples/abstention_decision/abstention_decision.dot",
+      "graph_id": "decision_justification",
+      "json": "experiments/figures/gallery/examples/abstention_decision/abstention_decision.json",
+      "png": "experiments/figures/gallery/examples/abstention_decision/abstention_decision.png",
+      "svg": "experiments/figures/gallery/examples/abstention_decision/abstention_decision.svg",
+      "view": "decision_justification"
+    },
+    "failed_reasoning": {
+      "dot": "experiments/figures/gallery/examples/failed_reasoning/failed_reasoning.dot",
+      "graph_id": "failed_reasoning_example",
+      "json": "experiments/figures/gallery/examples/failed_reasoning/failed_reasoning.json",
+      "png": "experiments/figures/gallery/examples/failed_reasoning/failed_reasoning.png",
+      "svg": "experiments/figures/gallery/examples/failed_reasoning/failed_reasoning.svg",
+      "view": "failed_reasoning"
+    },
+    "incomplete_observation": {
+      "dot": "experiments/figures/gallery/examples/incomplete_observation/incomplete_observation.dot",
+      "graph_id": "incomplete_observation_example",
+      "json": "experiments/figures/gallery/examples/incomplete_observation/incomplete_observation.json",
+      "png": "experiments/figures/gallery/examples/incomplete_observation/incomplete_observation.png",
+      "svg": "experiments/figures/gallery/examples/incomplete_observation/incomplete_observation.svg",
+      "view": "incomplete_observation"
+    },
+    "inconclusive_decision": {
+      "dot": "experiments/figures/gallery/examples/inconclusive_decision/inconclusive_decision.dot",
+      "graph_id": "inconclusive_decision_example",
+      "json": "experiments/figures/gallery/examples/inconclusive_decision/inconclusive_decision.json",
+      "png": "experiments/figures/gallery/examples/inconclusive_decision/inconclusive_decision.png",
+      "svg": "experiments/figures/gallery/examples/inconclusive_decision/inconclusive_decision.svg",
+      "view": "inconclusive_decision"
+    }
+  },
+  "gallery": "JIMINY Phase VI-B visualization gallery",
+  "graphical_semantics": "node type, explicit status and label; edge type and label. Colour/shape are redundant, never the sole carrier of meaning.",
+  "views": {
+    "accountability_provenance": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/accountability_provenance/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "argument_acceptance": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/argument_acceptance/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "aspic_argument_construction": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/aspic_argument_construction/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "attack_graph": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/attack_graph/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "counterfactual_comparison": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/counterfactual_comparison/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "decision_justification": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/decision_justification/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "defeat_graph": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/defeat_graph/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "integrated_explanation": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/integrated_explanation/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "intervention": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/intervention/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "normative_reasoning": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/normative_reasoning/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "stakeholder_preference": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/stakeholder_preference/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ],
+    "structural_causal": [
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_objectives.dot",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_objectives.json",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_objectives.png",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_objectives.svg",
+        "scenario": "conflicting_objectives"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_stakeholders.dot",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_stakeholders.json",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_stakeholders.png",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/conflicting_stakeholders.svg",
+        "scenario": "conflicting_stakeholders"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/emergency_stop.dot",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/emergency_stop.json",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/emergency_stop.png",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/emergency_stop.svg",
+        "scenario": "emergency_stop"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/harm_without_norm_violation.dot",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/harm_without_norm_violation.json",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/harm_without_norm_violation.png",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/harm_without_norm_violation.svg",
+        "scenario": "harm_without_norm_violation"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/hri_handover.dot",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/hri_handover.json",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/hri_handover.png",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/hri_handover.svg",
+        "scenario": "hri_handover"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/multiple_causes.dot",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/multiple_causes.json",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/multiple_causes.png",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/multiple_causes.svg",
+        "scenario": "multiple_causes"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/norm_violation_without_harm.dot",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/norm_violation_without_harm.json",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/norm_violation_without_harm.png",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/norm_violation_without_harm.svg",
+        "scenario": "norm_violation_without_harm"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/obstacle_avoidance.dot",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/obstacle_avoidance.json",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/obstacle_avoidance.png",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/obstacle_avoidance.svg",
+        "scenario": "obstacle_avoidance"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/preventive_intervention.dot",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/preventive_intervention.json",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/preventive_intervention.png",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/preventive_intervention.svg",
+        "scenario": "preventive_intervention"
+      },
+      {
+        "format": "dot",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/sensor_failure.dot",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "json",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/sensor_failure.json",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "png",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/sensor_failure.png",
+        "scenario": "sensor_failure"
+      },
+      {
+        "format": "svg",
+        "path": "experiments/figures/gallery/phase_v_views/structural_causal/sensor_failure.svg",
+        "scenario": "sensor_failure"
+      }
+    ]
+  }
+}

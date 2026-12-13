@@ -1,0 +1,16 @@
+flowchart LR
+  n0["Fact: danger=1"]
+  class n0 fact
+  n1["Norm: n_stop"]
+  class n1 norm
+  n2["Obl: brake=1 [ACCEPTED]"]
+  class n2 obligation
+  n3["Arg: brake=1 [ACCEPTED]"]
+  class n3 argument
+  n3 -->|"derives"| n2
+  n0 -->|"derives"| n3
+  n1 -->|"applies"| n3
+  classDef fact fill:#2ca02c,stroke:#333;
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef obligation fill:#d62728,stroke:#333;
+  classDef argument fill:#ff7f0e,stroke:#333;

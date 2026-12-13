@@ -1,0 +1,39 @@
+digraph "accountability_provenance" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "norm:n_go" [label="Norm: n_go", shape=note, color="#9467bd", style="filled"];
+  "norm:n_stop" [label="Norm: n_stop", shape=note, color="#9467bd", style="filled"];
+  "action:recorded" [label="Act: brake=1", shape=box, color="#7f7f7f", style="rounded,filled"];
+  "outcome:brake" [label="Outcome: brake=1", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:collision" [label="Outcome: collision=0", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:danger" [label="Outcome: danger=1", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:obstacle" [label="Outcome: obstacle=1", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:sensor_ok" [label="Outcome: sensor_ok=1", shape=diamond, color="#bcbd22", style="filled"];
+  "agent_id:preventive_intervention:agent" [label="Evid: preventive_intervention:agent", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:preventive_intervention:decision" [label="Evid: decision preventive_intervention:decision\n[VERIFIED]", shape=parallelogram, color="#aec7e8", style="filled,bold", penwidth="3"];
+  "event_id:preventive_intervention:event" [label="Evid: preventive_intervention:event", shape=parallelogram, color="#aec7e8", style="filled"];
+  "norm:n_go" -> "decision:preventive_intervention:decision" [label="applies", color="#8c564b", style="solid"];
+  "norm:n_stop" -> "decision:preventive_intervention:decision" [label="applies", color="#8c564b", style="solid"];
+  "decision:preventive_intervention:decision" -> "action:recorded" [label="justifies", color="#2ca02c", style="bold"];
+  "action:recorded" -> "outcome:brake" [label="provenance", color="#7f7f7f", style="dotted"];
+  "action:recorded" -> "outcome:collision" [label="provenance", color="#7f7f7f", style="dotted"];
+  "action:recorded" -> "outcome:danger" [label="provenance", color="#7f7f7f", style="dotted"];
+  "action:recorded" -> "outcome:obstacle" [label="provenance", color="#7f7f7f", style="dotted"];
+  "action:recorded" -> "outcome:sensor_ok" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:preventive_intervention:decision" -> "agent_id:preventive_intervention:agent" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:preventive_intervention:decision" -> "event_id:preventive_intervention:event" [label="provenance", color="#7f7f7f", style="dotted"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Norm: norm", shape=note, color="#9467bd", style="filled"];
+    "legend_node_1" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_2" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_node_3" [label="Evid: evidence", shape=parallelogram, color="#aec7e8", style="filled"];
+    "legend_edge_0" [label="applies", shape=plaintext];
+    "legend_edge_1" [label="justifies", shape=plaintext];
+    "legend_edge_2" [label="provenance", shape=plaintext];
+    "legend_status_0" [label="VERIFIED", shape=plaintext];
+  }
+}

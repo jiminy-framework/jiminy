@@ -1,0 +1,37 @@
+flowchart LR
+  n0["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1"]
+  class n0 argument
+  n1["Arg: causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D"]
+  class n1 argument
+  n2["Arg: brake=1"]
+  class n2 argument
+  n3["Arg: causal_evidence:C0d0b7628cf9e"]
+  class n3 argument
+  n4["Arg: causal_evidence:C30ae81be9f3d"]
+  class n4 argument
+  n5["Arg: causal_evidence:C8980737ad432"]
+  class n5 argument
+  n6["Arg: brake=0"]
+  class n6 argument
+  n7["Arg: causal:observed:collision=1"]
+  class n7 argument
+  n8["Arg: causal_evidence:Cf2edb16e631a"]
+  class n8 argument
+  n9["Arg: causal_evidence:C345eb291e1cf"]
+  class n9 argument
+  n10["Arg: brake=0"]
+  class n10 argument
+  n11["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27danger%27%2C1%29%5D%22@1"]
+  class n11 argument
+  n12["Arg: causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527danger%2527%253A1%257D%257D"]
+  class n12 argument
+  n13["Arg: danger=1"]
+  class n13 argument
+  n14["Arg: collision=1"]
+  class n14 argument
+  n2 -->|"rebut"| n10
+  n6 -->|"rebut"| n2
+  n6 -->|"rebut"| n10
+  n10 -->|"rebut"| n2
+  n10 -->|"rebut"| n10
+  classDef argument fill:#ff7f0e,stroke:#333;

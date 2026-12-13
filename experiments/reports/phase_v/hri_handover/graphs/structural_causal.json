@@ -1,0 +1,86 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "approaching",
+      "target": "injury"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "consent",
+      "target": "injury"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "robot_action",
+      "target": "injury"
+    }
+  ],
+  "graph_id": "structural_causal",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "approaching",
+      "node_id": "approaching",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "consent",
+      "node_id": "consent",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "injury",
+      "node_id": "injury",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "robot_action",
+      "node_id": "robot_action",
+      "node_type": "causal_variable",
+      "status": null
+    }
+  ],
+  "view": "structural_causal"
+}

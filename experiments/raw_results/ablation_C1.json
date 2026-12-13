@@ -1,0 +1,3546 @@
+{
+  "configuration": "C1",
+  "experiment_id": "ablation-C1-seed20261213",
+  "generated_at_utc": "2026-12-13T19:31:29.888086+00:00",
+  "records": [
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0006498619914054871,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 47352,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__actions_6",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.880475+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 2,
+      "aspic_defeats": 2,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014380580105353147,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 31322,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__arguments_2",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.892779+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 11,
+      "aspic_defeats": 11,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0032525959832128137,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 32233,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__arguments_4",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.909046+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0005032129993196577,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 12049,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__base",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.920366+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0005016810027882457,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 12049,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__causal_vars_3",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.934416+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.001735320023726672,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 26289,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__chain_depth_2",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.947767+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "extra_0=1",
+        "extra_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0011331560090184212,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 21096,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__norms_2",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.959969+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002069019014015794,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 26115,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__norms_4",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.973704+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0005072029889561236,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 12049,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__stakeholders_2",
+      "scenario_source": "experiments/scenarios/conflicting_objectives__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.984931+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0007876689778640866,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16349,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__actions_6",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:30.995552+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 2,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0017466430144850165,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22811,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__arguments_2",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.007790+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 11,
+      "aspic_defeats": 11,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.003554269002052024,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 32835,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__arguments_4",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.023017+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008383050153497607,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15877,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__base",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.033734+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0013938969932496548,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16397,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__causal_vars_3",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.047737+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 2,
+      "aspic_skeptical_conclusions": [
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0021321979875210673,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 26414,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__chain_depth_2",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.061014+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0016428759845439345,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22252,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__norms_2",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.072750+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002204752992838621,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 27791,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__norms_4",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.085934+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.000820613990072161,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16107,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__stakeholders_2",
+      "scenario_source": "experiments/scenarios/conflicting_stakeholders__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.096564+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009442080045118928,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17843,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__actions_6",
+      "scenario_source": "experiments/scenarios/emergency_stop__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.108185+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_0=1",
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.001717194012599066,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 25641,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__arguments_2",
+      "scenario_source": "experiments/scenarios/emergency_stop__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.120781+00:00"
+    },
+    {
+      "aspic_arguments": 8,
+      "aspic_attacks": 11,
+      "aspic_defeats": 9,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.003495204000500962,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 33181,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__arguments_4",
+      "scenario_source": "experiments/scenarios/emergency_stop__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.136958+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009389930055476725,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17843,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__base",
+      "scenario_source": "experiments/scenarios/emergency_stop__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.148610+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009520780004095286,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 18363,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__causal_vars_3",
+      "scenario_source": "experiments/scenarios/emergency_stop__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.162292+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002255843981401995,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 28484,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__chain_depth_2",
+      "scenario_source": "experiments/scenarios/emergency_stop__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.176631+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.001605738012585789,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 24826,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__norms_2",
+      "scenario_source": "experiments/scenarios/emergency_stop__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.188979+00:00"
+    },
+    {
+      "aspic_arguments": 8,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0023835730098653585,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 29773,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__norms_4",
+      "scenario_source": "experiments/scenarios/emergency_stop__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.202873+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009186789975501597,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17867,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__stakeholders_2",
+      "scenario_source": "experiments/scenarios/emergency_stop__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.214051+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.00046107100206427276,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11224,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__actions_6",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.223104+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0013198399974498898,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 19636,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__arguments_2",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.233816+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 11,
+      "aspic_defeats": 7,
+      "aspic_skeptical_conclusions": [
+        "arg_head_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002636534016346559,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 28312,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__arguments_4",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.246905+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.00042649899842217565,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11224,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__base",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.255755+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0004336720157880336,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11224,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__causal_vars_3",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.266922+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.001449921983294189,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 23080,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__chain_depth_2",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.278643+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "extra_0=1",
+        "extra_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0010833950072992593,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 19495,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__norms_2",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.288463+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0018418969993945211,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 24978,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__norms_4",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.300073+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0004412420094013214,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11224,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__stakeholders_2",
+      "scenario_source": "experiments/scenarios/harm_without_norm_violation__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.308991+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0013461149937938899,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 21577,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__actions_6",
+      "scenario_source": "experiments/scenarios/hri_handover__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.320697+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014760569902136922,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22353,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__arguments_2",
+      "scenario_source": "experiments/scenarios/hri_handover__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.333158+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014927900047041476,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 23145,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__arguments_4",
+      "scenario_source": "experiments/scenarios/hri_handover__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.346864+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014008879952598363,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 21577,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__base",
+      "scenario_source": "experiments/scenarios/hri_handover__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.358659+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0013549900031648576,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 21601,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__causal_vars_3",
+      "scenario_source": "experiments/scenarios/hri_handover__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.372022+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0020268869993742555,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22580,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__chain_depth_2",
+      "scenario_source": "experiments/scenarios/hri_handover__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.385689+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "extra_1=1",
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0019661439873743802,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 25081,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__norms_2",
+      "scenario_source": "experiments/scenarios/hri_handover__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.398797+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "extra_1=1",
+        "extra_3=1",
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0021660679776687175,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 28176,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__norms_4",
+      "scenario_source": "experiments/scenarios/hri_handover__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.412722+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "handover=1",
+        "human_present=1",
+        "obstacle=0",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014383980014827102,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 21601,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__stakeholders_2",
+      "scenario_source": "experiments/scenarios/hri_handover__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.424908+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009059979929588735,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17819,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__actions_6",
+      "scenario_source": "experiments/scenarios/multiple_causes__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.436333+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_1=1",
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0017978239920921624,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 25601,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__arguments_2",
+      "scenario_source": "experiments/scenarios/multiple_causes__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.449084+00:00"
+    },
+    {
+      "aspic_arguments": 8,
+      "aspic_attacks": 11,
+      "aspic_defeats": 7,
+      "aspic_skeptical_conclusions": [
+        "arg_head_3=1",
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.003427604999160394,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 35223,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__arguments_4",
+      "scenario_source": "experiments/scenarios/multiple_causes__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.464640+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008849609876051545,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17843,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__base",
+      "scenario_source": "experiments/scenarios/multiple_causes__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.476065+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.000981851975666359,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17867,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__causal_vars_3",
+      "scenario_source": "experiments/scenarios/multiple_causes__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.489758+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0022013619891367853,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 28396,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__chain_depth_2",
+      "scenario_source": "experiments/scenarios/multiple_causes__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.503223+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0016461769992019981,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 24810,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__norms_2",
+      "scenario_source": "experiments/scenarios/multiple_causes__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.515702+00:00"
+    },
+    {
+      "aspic_arguments": 8,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0024018420081119984,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 29757,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__norms_4",
+      "scenario_source": "experiments/scenarios/multiple_causes__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.529541+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "human_present=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009789169998839498,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 17867,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__stakeholders_2",
+      "scenario_source": "experiments/scenarios/multiple_causes__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.541246+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008096540113911033,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15957,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__actions_6",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.551777+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_1=1",
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0018140400061383843,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22523,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__arguments_2",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.563668+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 11,
+      "aspic_defeats": 7,
+      "aspic_skeptical_conclusions": [
+        "arg_head_3=1",
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.003092998987995088,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 31665,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__arguments_4",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.578315+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0009991019906010479,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15981,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__base",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.588845+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0007754780235700309,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16005,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__causal_vars_3",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.601574+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.00223082400043495,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 26773,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__chain_depth_2",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.614065+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014934159989934415,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22356,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__norms_2",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.625543+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0021999079908709973,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 27895,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__norms_4",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.638490+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008655409910716116,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16005,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__stakeholders_2",
+      "scenario_source": "experiments/scenarios/norm_violation_without_harm__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.649099+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008236109861172736,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15957,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__actions_6",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.659927+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_1=1",
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0018701619992498308,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22523,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__arguments_2",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.672026+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 11,
+      "aspic_defeats": 7,
+      "aspic_skeptical_conclusions": [
+        "arg_head_3=1",
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0030579080048482865,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 31665,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__arguments_4",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.687108+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008646169735584408,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15981,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__base",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.697864+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0007861889898777008,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 18435,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__causal_vars_3",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.718895+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002306117006810382,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 29790,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__chain_depth_2",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.731394+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0014760300109628588,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 23844,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__norms_2",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.743137+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002407713996944949,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 28391,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__norms_4",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.756494+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008418060024268925,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16049,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__stakeholders_2",
+      "scenario_source": "experiments/scenarios/obstacle_avoidance__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.767230+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.00047748000361025333,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11797,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__actions_6",
+      "scenario_source": "experiments/scenarios/preventive_intervention__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.777212+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0012682660017162561,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 19973,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__arguments_2",
+      "scenario_source": "experiments/scenarios/preventive_intervention__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.788600+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 11,
+      "aspic_defeats": 7,
+      "aspic_skeptical_conclusions": [
+        "arg_head_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.002617621998069808,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 29401,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__arguments_4",
+      "scenario_source": "experiments/scenarios/preventive_intervention__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.802740+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0004674539959523827,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11753,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__base",
+      "scenario_source": "experiments/scenarios/preventive_intervention__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.812494+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0005192169919610023,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11753,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__causal_vars_3",
+      "scenario_source": "experiments/scenarios/preventive_intervention__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.824824+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0015733629988972098,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 23377,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__chain_depth_2",
+      "scenario_source": "experiments/scenarios/preventive_intervention__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.836782+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "extra_0=1",
+        "extra_1=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0011556989920791239,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 19808,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__norms_2",
+      "scenario_source": "experiments/scenarios/preventive_intervention__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.847867+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "extra_0=1",
+        "extra_1=1",
+        "extra_2=1",
+        "extra_3=1",
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.001825754006858915,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 25323,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__norms_4",
+      "scenario_source": "experiments/scenarios/preventive_intervention__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.860319+00:00"
+    },
+    {
+      "aspic_arguments": 2,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "obstacle=1",
+        "sensor_ok=1"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0005186019989196211,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 11753,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__stakeholders_2",
+      "scenario_source": "experiments/scenarios/preventive_intervention__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.870146+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008709270041435957,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15957,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__actions_6",
+      "scenario_source": "experiments/scenarios/sensor_failure__actions_6.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.881158+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "arg_head_1=1",
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0016569610161241144,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 22523,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__arguments_2",
+      "scenario_source": "experiments/scenarios/sensor_failure__arguments_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.893068+00:00"
+    },
+    {
+      "aspic_arguments": 7,
+      "aspic_attacks": 11,
+      "aspic_defeats": 7,
+      "aspic_skeptical_conclusions": [
+        "arg_head_3=1",
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0034439809969626367,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 31665,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__arguments_4",
+      "scenario_source": "experiments/scenarios/sensor_failure__arguments_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.908202+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0007974169857334346,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 15981,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__base",
+      "scenario_source": "experiments/scenarios/sensor_failure__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.918871+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.000977440009592101,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16005,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__causal_vars_3",
+      "scenario_source": "experiments/scenarios/sensor_failure__causal_vars_3.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.932277+00:00"
+    },
+    {
+      "aspic_arguments": 6,
+      "aspic_attacks": 2,
+      "aspic_defeats": 1,
+      "aspic_skeptical_conclusions": [
+        "brake=1",
+        "chain_0=1",
+        "chain_1=1",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0021639979968313128,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 26534,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__chain_depth_2",
+      "scenario_source": "experiments/scenarios/sensor_failure__chain_depth_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.945182+00:00"
+    },
+    {
+      "aspic_arguments": 4,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0011966899910476059,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 20217,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__norms_2",
+      "scenario_source": "experiments/scenarios/sensor_failure__norms_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.956622+00:00"
+    },
+    {
+      "aspic_arguments": 5,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "extra_0=1",
+        "extra_2=1",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0015117169823497534,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 23026,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__norms_4",
+      "scenario_source": "experiments/scenarios/sensor_failure__norms_4.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.969085+00:00"
+    },
+    {
+      "aspic_arguments": 3,
+      "aspic_attacks": 0,
+      "aspic_defeats": 0,
+      "aspic_skeptical_conclusions": [
+        "brake=0",
+        "obstacle=1",
+        "sensor_ok=0"
+      ],
+      "capabilities": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "config": "C1",
+      "configuration": "C1",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.0008049279858823866,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C1-seed20261213",
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "peak_memory_bytes": 16005,
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__stakeholders_2",
+      "scenario_source": "experiments/scenarios/sensor_failure__stakeholders_2.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "aspic"
+      ],
+      "timestamp_utc": "2026-12-13T19:31:31.979469+00:00"
+    }
+  ],
+  "repeat": 1,
+  "seed": 20261213,
+  "stages": [
+    "aspic"
+  ],
+  "summary": {
+    "applicable": {
+      "aspic": true,
+      "causal": false,
+      "decision": false,
+      "normative": false
+    },
+    "configuration": "C1",
+    "errors": 0,
+    "expected_match_rate": null,
+    "explanation_kinds_available": [
+      "argumentative"
+    ],
+    "explanation_verification_success_rate": null,
+    "max_duration_seconds": 0.003554269002052024,
+    "max_peak_memory_bytes": 47352.0,
+    "mean_decision_violations": null,
+    "mean_duration_seconds": 0.001496382465120405,
+    "mean_norm_compliance": null,
+    "median_duration_seconds": 0.0014380580105353147,
+    "runs": 90,
+    "scenarios": 90,
+    "stages": [
+      "aspic"
+    ],
+    "timeouts": 0
+  }
+}

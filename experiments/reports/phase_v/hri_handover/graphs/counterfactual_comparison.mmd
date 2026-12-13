@@ -1,0 +1,24 @@
+flowchart LR
+  n0["Var: approaching"]
+  class n0 causal_variable
+  n1["Var: consent"]
+  class n1 causal_variable
+  n2["Var: injury"]
+  class n2 causal_variable
+  n3["Var: robot_action"]
+  class n3 causal_variable
+  n4["Act: robot_action=1"]
+  class n4 candidate_action
+  n5["Outcome: injury=0 (counterfactual)"]
+  class n5 outcome
+  n6["Outcome: injury=1 (observed) [VERIFIED]"]
+  class n6 outcome
+  n0 -->|"causes"| n2
+  n1 -->|"causes"| n2
+  n3 -->|"causes"| n2
+  n4 -->|"do"| n5
+  n4 -->|"do"| n3
+  n6 -->|"compare"| n5
+  classDef causal_variable fill:#17becf,stroke:#333;
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef outcome fill:#bcbd22,stroke:#333;

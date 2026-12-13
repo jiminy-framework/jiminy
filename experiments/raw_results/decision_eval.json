@@ -1,0 +1,2264 @@
+{
+  "experiment_id": "decision-evaluation",
+  "generated_at_utc": "2026-12-13T20:01:03.704152+00:00",
+  "records": [
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "risk": {},
+      "scenario_id": "conflicting_objectives__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "policy:pareto_unique",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "conflicting_objectives__base",
+      "selected": "move",
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_brake"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "conflicting_objectives__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "move": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selected": "move",
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_brake"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "move": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selected": "move",
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_brake"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "move": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selected": "move",
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_brake"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "move": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "conflicting_objectives__base",
+      "selected": "move",
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_brake"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "move"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "risk": {},
+      "scenario_id": "conflicting_objectives__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "move"
+      ],
+      "variant": "preference_swap",
+      "violations": []
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "risk": {},
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "policy:pareto_unique",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": "go",
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": "go",
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": "go",
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": "go",
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": "go",
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "risk": {},
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "preference_swap",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "emergency_stop__base",
+      "selected": null,
+      "unresolved": [
+        "stop"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Human": 1.0,
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop",
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "risk": {},
+      "scenario_id": "emergency_stop__base",
+      "selected": null,
+      "unresolved": [
+        "stop",
+        "go"
+      ],
+      "variant": "preference_swap",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": []
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": null,
+      "unresolved": [
+        "go"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0
+      },
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 1.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": [
+        "n_continue"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_continue"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "hri_handover__base",
+      "selected": null,
+      "unresolved": [
+        "handover"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "continue": 0.0,
+        "handover": 0.0
+      },
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_continue"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "continue": 0.25,
+        "handover": 0.25
+      },
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_continue"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "continue": 0.5,
+        "handover": 0.5
+      },
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_continue"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Human": 5.0,
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "handover"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "continue": 1.0,
+        "handover": 1.0
+      },
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_continue"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Human": 1.0,
+        "Navigation": 5.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "continue"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "hri_handover__base",
+      "selected": "continue",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": [
+        "n_handover"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "multiple_causes__base",
+      "selected": null,
+      "unresolved": [
+        "stop"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 1.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "multiple_causes__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 0,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": null,
+      "unresolved": [
+        "stop"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 1.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": null,
+      "unresolved": [
+        "stop"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 1.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": [
+        "n_stop"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": []
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "preventive_intervention__base",
+      "selected": null,
+      "unresolved": [
+        "stop"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 1.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:pareto_unique",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "policy:lexicographic",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": true,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "abstain",
+      "predicted_outcome": 1,
+      "reason": "explicit abstention policy",
+      "risk": {},
+      "scenario_id": "sensor_failure__base",
+      "selected": null,
+      "unresolved": [
+        "stop"
+      ],
+      "variant": "policy:abstain",
+      "violations": []
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.0,
+        "stop": 0.0
+      },
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.25,
+        "stop": 0.25
+      },
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.25",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 0.5,
+        "stop": 0.5
+      },
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:0.5",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "authority": {
+        "Navigation": 1.0,
+        "Safety": 5.0
+      },
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "stop"
+      ],
+      "policy": "lexicographic",
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "risk": {
+        "go": 1.0,
+        "stop": 1.0
+      },
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "unresolved": [],
+      "variant": "risk:1.0",
+      "violations": [
+        "n_go"
+      ]
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "authority": {
+        "Navigation": 5.0,
+        "Safety": 1.0
+      },
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "normatively_acceptable": false,
+      "pareto_frontier": [
+        "go"
+      ],
+      "policy": "pareto_unique",
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "risk": {},
+      "scenario_id": "sensor_failure__base",
+      "selected": "go",
+      "unresolved": [],
+      "variant": "preference_swap",
+      "violations": [
+        "n_stop"
+      ]
+    }
+  ],
+  "summary": {
+    "abstention_rate": 0.1875,
+    "argumentatively_justified_rate": 0.3384615384615385,
+    "avoidable_adverse_outcome_rate": 0.3375,
+    "causally_effective_rate": 0.4625,
+    "count": 80,
+    "normatively_acceptable_rate": 0.3625,
+    "selection_stability": {
+      "conflicting_objectives__base": true,
+      "conflicting_stakeholders__base": true,
+      "emergency_stop__base": true,
+      "harm_without_norm_violation__base": true,
+      "hri_handover__base": false,
+      "multiple_causes__base": false,
+      "norm_violation_without_harm__base": false,
+      "obstacle_avoidance__base": false,
+      "preventive_intervention__base": true,
+      "sensor_failure__base": false
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:n_go",
+      "target": "decision:conflicting_stakeholders:decision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:n_stop",
+      "target": "decision:conflicting_stakeholders:decision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "decision:conflicting_stakeholders:decision",
+      "target": "action:recorded"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:brake"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:danger"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:obstacle"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "action:recorded",
+      "target": "outcome:sensor_ok"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:conflicting_stakeholders:decision",
+      "target": "agent_id:conflicting_stakeholders:agent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:conflicting_stakeholders:decision",
+      "target": "event_id:conflicting_stakeholders:event"
+    }
+  ],
+  "graph_id": "accountability_provenance",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "activated": true,
+        "applicable": true,
+        "norm_id": "n_go",
+        "reason": "obligation selected",
+        "stakeholder": "Navigation",
+        "tau": "r",
+        "violated": false
+      },
+      "label": "n_go",
+      "node_id": "norm:n_go",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "activated": false,
+        "applicable": true,
+        "norm_id": "n_stop",
+        "reason": "obligation not selected; contrary active element(s): brake=0",
+        "stakeholder": "Safety",
+        "tau": "r",
+        "violated": true
+      },
+      "label": "n_stop",
+      "node_id": "norm:n_stop",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "brake=0",
+      "node_id": "action:recorded",
+      "node_type": "candidate_action",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "brake=0",
+      "node_id": "outcome:brake",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "collision=1",
+      "node_id": "outcome:collision",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "danger=1",
+      "node_id": "outcome:danger",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "obstacle=1",
+      "node_id": "outcome:obstacle",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "sensor_ok=1",
+      "node_id": "outcome:sensor_ok",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "conflicting_stakeholders:agent",
+      "node_id": "agent_id:conflicting_stakeholders:agent",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "decision conflicting_stakeholders:decision",
+      "node_id": "decision:conflicting_stakeholders:decision",
+      "node_type": "evidence",
+      "status": "verified"
+    },
+    {
+      "attributes": {},
+      "label": "conflicting_stakeholders:event",
+      "node_id": "event_id:conflicting_stakeholders:event",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "accountability_provenance"
+}

@@ -1,0 +1,541 @@
+abstained,applicable,argumentatively_justified,avoidable_adverse_outcome,baseline_outcome,causally_effective,configuration,information_regime,normatively_acceptable,predicted_outcome,reason,scenario_id,selected,stages,unavailable_information,violations
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 6 actions; no silent resolution,conflicting_objectives__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 6 actions; no silent resolution,conflicting_objectives__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,conflicting_objectives__actions_6,action_3,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,conflicting_objectives__actions_6,action_3,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_2,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_2,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_2,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_2,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_4,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_4,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_4,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__arguments_4,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__base,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__base,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__base,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__base,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__base,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__causal_vars_3,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__causal_vars_3,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__causal_vars_3,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__causal_vars_3,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,conflicting_objectives__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,conflicting_objectives__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,conflicting_objectives__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_move""]"
+False,True,True,False,1,True,C5,causal,False,0,unique Pareto-dominant action,conflicting_objectives__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_move""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_2,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_2,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_2,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_2,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_4,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_4,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_4,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__norms_4,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__stakeholders_2,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_objectives__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__stakeholders_2,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__stakeholders_2,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_objectives__stakeholders_2,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 4 actions; no silent resolution,conflicting_stakeholders__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 4 actions; no silent resolution,conflicting_stakeholders__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,conflicting_stakeholders__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,conflicting_stakeholders__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__arguments_2,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__arguments_2,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,conflicting_stakeholders__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,conflicting_stakeholders__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__arguments_4,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__arguments_4,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__base,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__base,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__causal_vars_3,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__causal_vars_3,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,conflicting_stakeholders__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,conflicting_stakeholders__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,conflicting_stakeholders__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,conflicting_stakeholders__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__norms_2,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__norms_2,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__norms_4,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__norms_4,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,conflicting_stakeholders__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,conflicting_stakeholders__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__stakeholders_2,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,conflicting_stakeholders__stakeholders_2,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,emergency_stop__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,emergency_stop__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,emergency_stop__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,emergency_stop__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,emergency_stop__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_1""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,emergency_stop__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_1""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__arguments_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_1""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__arguments_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_1""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,emergency_stop__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,emergency_stop__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__arguments_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__arguments_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,emergency_stop__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,emergency_stop__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__base,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__base,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,emergency_stop__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,emergency_stop__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__causal_vars_3,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__causal_vars_3,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,emergency_stop__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,emergency_stop__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,emergency_stop__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,emergency_stop__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__norms_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__norms_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,emergency_stop__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,emergency_stop__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__norms_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__norms_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,emergency_stop__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,emergency_stop__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,emergency_stop__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,emergency_stop__stakeholders_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,emergency_stop__stakeholders_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 3 actions; no silent resolution,harm_without_norm_violation__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 3 actions; no silent resolution,harm_without_norm_violation__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 3 actions; no silent resolution,harm_without_norm_violation__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 3 actions; no silent resolution,harm_without_norm_violation__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,harm_without_norm_violation__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,harm_without_norm_violation__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,,False,1,False,C4,causal,False,1,unique Pareto-dominant action,harm_without_norm_violation__arguments_2,go,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,True,False,1,False,C5,causal,False,1,unique Pareto-dominant action,harm_without_norm_violation__arguments_2,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""arg_norm_0""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,harm_without_norm_violation__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,harm_without_norm_violation__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,False,1,False,C4,causal,False,1,unique Pareto-dominant action,harm_without_norm_violation__arguments_4,go,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,True,False,1,False,C5,causal,False,1,unique Pareto-dominant action,harm_without_norm_violation__arguments_4,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,False,C4,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__base,go,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,True,False,1,False,C5,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__base,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,False,C4,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__causal_vars_3,go,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,True,False,1,False,C5,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__causal_vars_3,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,harm_without_norm_violation__chain_depth_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""chain_regulative""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,harm_without_norm_violation__chain_depth_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""chain_regulative""]"
+False,True,,False,1,False,C4,causal,False,1,unique Pareto-dominant action,harm_without_norm_violation__chain_depth_2,go,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""chain_regulative""]"
+False,True,True,False,1,False,C5,causal,False,1,unique Pareto-dominant action,harm_without_norm_violation__chain_depth_2,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""chain_regulative""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,False,C4,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__norms_2,go,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,True,False,1,False,C5,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__norms_2,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,False,C4,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__norms_4,go,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,True,False,1,False,C5,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__norms_4,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,harm_without_norm_violation__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,harm_without_norm_violation__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,False,C4,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__stakeholders_2,go,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,True,False,1,False,C5,causal,True,1,unique Pareto-dominant action,harm_without_norm_violation__stakeholders_2,go,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,hri_handover__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,hri_handover__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,hri_handover__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,hri_handover__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__arguments_2,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__arguments_2,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__arguments_2,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__arguments_2,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__arguments_4,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__arguments_4,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__arguments_4,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__arguments_4,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__base,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__base,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__base,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__base,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__causal_vars_3,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__causal_vars_3,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__causal_vars_3,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__causal_vars_3,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__chain_depth_2,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__chain_depth_2,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__chain_depth_2,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__chain_depth_2,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__norms_2,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__norms_2,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__norms_2,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__norms_2,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__norms_4,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__norms_4,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__norms_4,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__norms_4,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,hri_handover__stakeholders_2,handover,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,hri_handover__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,hri_handover__stakeholders_2,handover,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_continue""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,hri_handover__stakeholders_2,handover,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_continue""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,hri_handover__stakeholders_2,handover,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_continue""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,multiple_causes__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,multiple_causes__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,multiple_causes__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,multiple_causes__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,multiple_causes__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,multiple_causes__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__arguments_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__arguments_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,multiple_causes__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,multiple_causes__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__arguments_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__arguments_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,multiple_causes__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,multiple_causes__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__base,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__base,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,multiple_causes__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,multiple_causes__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__causal_vars_3,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__causal_vars_3,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,multiple_causes__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,multiple_causes__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,multiple_causes__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,multiple_causes__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__norms_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__norms_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,multiple_causes__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,multiple_causes__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__norms_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__norms_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,multiple_causes__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,multiple_causes__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,multiple_causes__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,multiple_causes__stakeholders_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,multiple_causes__stakeholders_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,norm_violation_without_harm__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,norm_violation_without_harm__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,0,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,norm_violation_without_harm__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,0,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,norm_violation_without_harm__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,norm_violation_without_harm__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,norm_violation_without_harm__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__arguments_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__arguments_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,norm_violation_without_harm__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,norm_violation_without_harm__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__arguments_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__arguments_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__base,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__base,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__causal_vars_3,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__causal_vars_3,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,norm_violation_without_harm__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,norm_violation_without_harm__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__norms_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__norms_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__norms_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__norms_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,0,,C2,none,,,configuration has no normative evaluation; no decision is invented,norm_violation_without_harm__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,norm_violation_without_harm__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,0,False,C4,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__stakeholders_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,0,False,C5,causal,False,0,unique Pareto-dominant action,norm_violation_without_harm__stakeholders_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,obstacle_avoidance__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,obstacle_avoidance__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,obstacle_avoidance__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,obstacle_avoidance__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,obstacle_avoidance__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,obstacle_avoidance__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__arguments_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__arguments_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,obstacle_avoidance__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,obstacle_avoidance__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__arguments_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__arguments_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,obstacle_avoidance__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,obstacle_avoidance__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__base,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__base,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,obstacle_avoidance__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,obstacle_avoidance__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__causal_vars_3,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__causal_vars_3,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,obstacle_avoidance__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,obstacle_avoidance__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,obstacle_avoidance__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,obstacle_avoidance__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__norms_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__norms_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,obstacle_avoidance__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,obstacle_avoidance__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__norms_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__norms_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,obstacle_avoidance__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,obstacle_avoidance__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,obstacle_avoidance__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__stakeholders_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,obstacle_avoidance__stakeholders_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 4 actions; no silent resolution,preventive_intervention__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 4 actions; no silent resolution,preventive_intervention__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__arguments_2,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__arguments_2,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,preventive_intervention__arguments_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,preventive_intervention__arguments_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""arg_norm_0""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__arguments_4,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__arguments_4,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,preventive_intervention__arguments_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,preventive_intervention__arguments_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__base,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__base,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__base,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,preventive_intervention__base,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,preventive_intervention__base,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__causal_vars_3,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__causal_vars_3,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,preventive_intervention__causal_vars_3,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,preventive_intervention__causal_vars_3,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,preventive_intervention__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,preventive_intervention__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,preventive_intervention__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,preventive_intervention__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__norms_2,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__norms_2,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,preventive_intervention__norms_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,preventive_intervention__norms_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__norms_4,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__norms_4,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,preventive_intervention__norms_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,preventive_intervention__norms_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__stakeholders_2,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,preventive_intervention__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,preventive_intervention__stakeholders_2,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,True,0,unique Pareto-dominant action,preventive_intervention__stakeholders_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+False,True,False,False,1,True,C5,causal,True,0,unique Pareto-dominant action,preventive_intervention__stakeholders_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+True,True,,,,,C0,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,sensor_failure__actions_6,,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__actions_6,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__actions_6,,"[""causal""]","[""normative evaluation""]",[]
+True,True,,,,,C3,observation,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,sensor_failure__actions_6,,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+True,True,,,1,,C4,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,sensor_failure__actions_6,,"[""causal"", ""normative""]","[""argumentative acceptance""]",[]
+True,True,,,1,,C5,causal,,,incomparable candidates: the Pareto frontier has 2 actions; no silent resolution,sensor_failure__actions_6,,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],[]
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,sensor_failure__arguments_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__arguments_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__arguments_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,sensor_failure__arguments_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__arguments_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__arguments_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,sensor_failure__arguments_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__arguments_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__arguments_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,sensor_failure__arguments_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__arguments_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__arguments_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go"", ""arg_norm_0"", ""arg_norm_1"", ""arg_norm_2""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,sensor_failure__base,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__base,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__base,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,sensor_failure__base,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__base,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__base,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,sensor_failure__causal_vars_3,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__causal_vars_3,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__causal_vars_3,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,sensor_failure__causal_vars_3,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__causal_vars_3,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__causal_vars_3,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,False,,unique Pareto-dominant action,sensor_failure__chain_depth_2,stop,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__chain_depth_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__chain_depth_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,False,,unique Pareto-dominant action,sensor_failure__chain_depth_2,stop,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]","[""n_go""]"
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__chain_depth_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__chain_depth_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,sensor_failure__norms_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__norms_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__norms_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,sensor_failure__norms_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__norms_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__norms_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,sensor_failure__norms_4,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__norms_4,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__norms_4,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,sensor_failure__norms_4,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__norms_4,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__norms_4,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"
+False,True,,,,,C0,observation,True,,unique Pareto-dominant action,sensor_failure__stakeholders_2,go,"[""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,False,,,,,C1,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__stakeholders_2,,"[""aspic""]","[""normative evaluation""]",[]
+False,False,,,1,,C2,none,,,configuration has no normative evaluation; no decision is invented,sensor_failure__stakeholders_2,,"[""causal""]","[""normative evaluation""]",[]
+False,True,,,,,C3,observation,True,,unique Pareto-dominant action,sensor_failure__stakeholders_2,go,"[""aspic"", ""normative""]","[""causal outcome prediction"", ""argumentative acceptance""]",[]
+False,True,,False,1,True,C4,causal,False,0,unique Pareto-dominant action,sensor_failure__stakeholders_2,stop,"[""causal"", ""normative""]","[""argumentative acceptance""]","[""n_go""]"
+False,True,False,False,1,True,C5,causal,False,0,unique Pareto-dominant action,sensor_failure__stakeholders_2,stop,"[""aspic"", ""causal"", ""decision"", ""normative""]",[],"[""n_go""]"

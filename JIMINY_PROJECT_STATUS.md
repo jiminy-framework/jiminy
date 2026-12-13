@@ -1,29 +1,36 @@
 # JIMINY Project Status — Consolidated Source of Truth
 
-> Phase V (unified architecture, explainability and visualization).
+> Phase VI-B (scientific hardening, decision architecture and runtime readiness).
 > This document is the **consolidated source of truth** for the current state of
 > the repository. Previous reports are preserved as historical engineering
 > records (see §7). They are *claims*, not ground truth, and several of their
 > numbers are stale; this document supersedes them for status purposes.
+>
+> Phase VI-B adds corrected decision metrics, an explicit candidate-evaluation and
+> versioned-policy architecture, decision verification, an observation-quality
+> model, a budgeted fast/deep reasoning coordinator, causal caching, a verification
+> taxonomy, expanded certificate robustness, a controlled ablation, runtime
+> evaluation, a visualization gallery and a single versioning policy. Phase VI
+> results are preserved unchanged. The baseline was verified, not assumed.
 
 ## 1. Snapshot metadata
 
 | Field | Value |
 |---|---|
-| Repository | `/home/odiseo/Projects/jiminyFramework/src/jiminy` |
-| Git revision (base) | `c746c76a6d7e06850789e692f174588ee3dc2dc4` |
-| Executed-code SHA-256 | `8f137a8dc1d8513f89d0e36612aa65e71ac5c2ba52155c547034077f9d058585` (169 files) |
-| Source-tree SHA-256 | `35b19428fbcb68a1d56e595608605f618e363b784b52ac9e719291148ad5416d` (175 files) |
-| Release | `v0.2.0-phase-v` (annotated tag); manifest `docs/JIMINY_RELEASE_MANIFEST.json` |
-| Release commit | recorded in the annotated tag `v0.2.0-phase-v` |
+| Repository | `<repository root>` (local path intentionally not recorded) |
+| Git revision (HEAD) | `3f6a759ad59c85a7a76e25b08087ec1970bab09e` |
+| Executed-code SHA-256 | `2d89a92fea403716c4049c4691e41c60ce9d36e8566fe25d6820db3cc52609d0` (185 files) |
+| Source-tree SHA-256 | `927f3ac794408faf159b594de0507a6f1f6797b492128fb72b42f7f5f9e209d9` (191 files) |
+| Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
+| Release | `v0.3.0-rc.1` **candidate**; not tagged or released |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Working tree | Dirty: Phase IV/IV-B deliverables, Phase V deliverables, and pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`). No commit or push was performed. |
+| Working tree | Dirty: Phase VI deliverables plus pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`), all preserved. No commit, tag, release or push was performed. |
 | Python | 3.10.12 |
 | pytest | 9.0.2 |
-| Platform | Linux `odiseoBot` 6.8.0-149-generic, x86_64 (Ubuntu 22.04 base) |
-| Package | `jiminy-engine` 0.1.0 (`pyproject.toml`, authoritative) |
-| Install | editable (`jiminy_engine.egg-info/` present) |
-| Optional deps installed for verification | `python-sat` 1.9.dev27, `causalgraphicalmodels` 0.0.4, `numpy` 2.2.6, `graphviz`, `matplotlib` |
+| Platform | Linux `odiseoBot` 6.8.0-149-generic, x86_64 (Ubuntu 22.04 base), 12 cores, 31 GiB RAM |
+| Package | `jiminy-engine` **0.3.0** (`pyproject.toml` and `jiminy.version.PACKAGE_VERSION`, authoritative) |
+| Install | editable for development; wheel built and clean-install verified |
+| Optional deps installed for verification | `python-sat` 1.9.dev27, `causalgraphicalmodels` 0.0.4 (Python 3.10 shim), `numpy` 2.2.6, `graphviz` 0.21, `matplotlib` 3.10.8, Graphviz `dot` 2.43.0 |
 | Assessment date | 2026-12-13 |
 
 ## 2. Exact test results
@@ -31,13 +38,22 @@
 Command: `.venv/bin/python -m pytest -q`
 
 ```
-496 passed in ~61 s
+551 passed in ~47 s
 ```
+
+Phase VI-B adds 43 regression tests on top of the Phase VI 508: 28 for decision
+policies/evaluation/verification, observation quality, reasoning coordinator,
+budgets and version consistency; 12 for certificate robustness; 3 for the common
+decision adapter.
 
 There are **no skipped tests** in the current environment because the optional
 dependencies used by the previously skipped tests are installed. In an
 environment without them, the optional tests skip explicitly (they do not fail
 silently).
+
+Phase VI added 12 regression tests (`tests/test_phase_vi.py`) on top of the
+Phase V 496. The baseline of 496 passed, 0 skipped was confirmed by execution
+before Phase VI changes.
 
 Phase V added 89 tests on top of the Phase IV-B 407:
 
@@ -118,7 +134,7 @@ roadmap evidence columns are stale and must not be quoted as current counts.
 | `jiminy/norms.py` | `Norm(body, head, tau, stakeholder, id)`, `tau ∈ {c,r,p}` | Stable |
 | `jiminy/arguments.py` | `Argument(premises, conclusion, origin_norm)` | Stable |
 | `jiminy/yaml_loader.py` | Scenario loading | Stable |
-| `jiminy/__init__.py` | Public exports; `__version__ = "0.1.0"` | Stable |
+| `jiminy/__init__.py` | Public exports; `__version__ = "0.3.0"` | Stable |
 
 ### 3.2 ASPIC+ subsystem (`jiminy/aspic/`)
 
@@ -166,7 +182,7 @@ claimed. `C33` (HRI study) remains BLOCKED.
 
 | Path | Purpose | Status |
 |---|---|---|
-| `cli/jiminy_cli.py` | Main scenario CLI | Present, **not** a `[project.scripts]` entry; executes at import (technical debt) |
+| `cli/jiminy_cli.py` | Legacy scenario CLI | Present, import-safe (`main(argv=None)`); not a `[project.scripts]` entry (legacy path) |
 | `cli/aspic_cli.py`, `cli/causal_cli.py` | ASPIC+/causal CLIs | Entry points declared |
 | `jiminy/decision/` | Optional decision engine | Implemented, 13 tests |
 | `jiminy/end_to_end.py` | End-to-end scenario harness (now includes ASPIC+ analysis and explanation verification) | Implemented, 17 tests |
@@ -258,8 +274,9 @@ Phase V persistent deliverables: `JIMINY_PHASE_V_REPORT.md`,
 - `C33` empirical HRI study: BLOCKED (no human-subject data).
 - Unified explanation serializer across paradigms: **implemented** in
   `jiminy/explanation/` (Phase V).
-- Automated evaluation harness (C0–C5 ablations): **implemented** in
-  `jiminy/evaluation/`; no scientific results are reported or interpreted.
+- Automated evaluation harness (C0–C5 ablations): **implemented and executed**
+  in Phase VI (`jiminy/evaluation/`, `experiments/`); results are reported in
+  `JIMINY_EXPERIMENTAL_RESULTS.md` and classified as simulated/exploratory.
 - Packaged ROS 2 `colcon`/`ament` node: adapter and simulated demo implemented;
   packaged node pending.
 - Systematic literature review: positioning documented; review pending.
@@ -352,7 +369,7 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
 - ASPIC+ and causal cores are independently audited.
 - Phase IV-B resolved H01–H04, H07 and H08; H05 is substantially improved; H06
   is addressed by updated persistent documents.
-- The suite is **green** (496 passed, 0 skipped with optional deps).
+- The suite is **green** (508 passed, 0 skipped with optional deps).
 - Phase IV-B added: certificate generation/verification for causal and ASPIC+
   results, independent witness checks in the causal explanation verifier,
   exhaustive A23 checks (R/R′ 3–4 heads; general case refuted), a separated
@@ -365,17 +382,29 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
   versioned scenario files with loader/validator/runner; automated scenario
   reports; a consolidated import-safe CLI; a C0–C5 evaluation harness; and
   Phase V CI jobs.
+- Phase VI added: a Phase V consolidation audit with built-in ASPIC+ semantic
+  verification, status propagation, completeness indicators and counterfactual
+  verification; scenario reports that verify every explanation and emit all
+  twelve views; a packaging defect fix; a frozen protocol; 150 parameterised
+  scenarios; C0–C5 ablation (540 runs, 0 errors); independent reference
+  validation (3584/3584 semantics, 12/12 causation, 10/10 expectations);
+  robustness (110 records), scalability (34/36 ok, 2 explicit failures),
+  certificate evaluation (149 certificates, all tampering detected),
+  explainability and decision evaluations; figures/tables; and a clean-install
+  reproducibility package.
 - Remaining gaps are **design-only or blocked**: composed C32 semantics,
   packaged ROS 2 node, arbitrary-size A23 proof, systematic literature review,
-  HRI study, and remote CI verification.
+  HRI study, remote CI verification, proof-complexity certificates and
+  cryptographic authentication.
 
 ## 9. Next actions (P0/P1)
 
 1. Keep this document, `JIMINY_MASTER_ROADMAP.md` and
    `docs/JIMINY_REQUIREMENTS_MATRIX.csv` updated after every work block.
-2. Run the Phase V CI workflow remotely and record the observed result.
-3. Run the C0–C5 ablation study and report raw results; do not interpret
-   simulated results as empirical human-subject evidence.
+2. Run the CI workflow remotely and record the observed result.
+3. Extend the benchmark with real-world or trace-derived scenarios; the Phase VI
+   C0–C5 ablation is complete, but simulated results are not empirical
+   human-subject evidence.
 4. Implement the packaged ROS 2 node (lifecycle, diagnostics, rosbag2/MCAP),
    keeping actuation advisory.
 5. Prove or refute the authority-respecting restricted correspondence for
@@ -384,3 +413,175 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
    claim premise removal ≡ structural intervention.
 7. Conduct a systematic literature review before any novelty claim.
 8. Run the HRI study only with ethics approval (C33, blocked).
+
+## 10. Phase VI — scientific evaluation, reproducibility and validation
+
+### 10.1 Baseline and audit corrections
+
+- Baseline confirmed: 496 passed, 0 skipped; current suite: **508 passed, 0 skipped**.
+- **ASPIC+ semantic verification wiring:** `verify_explanation_record` now has a
+  built-in ASPIC+ verifier (theory hash, arguments, attacks, defeats, extensions,
+  skeptical conclusions). No external callback is required.
+- **Status propagation:** `apply_verification` copies verifier/completeness
+  statuses onto records; scenario reports and the CLI use it.
+- **Completeness indicators:** `assess_completeness` distinguishes
+  `COMPLETE`/`PARTIAL`/`UNKNOWN` with explicit methods and bounded limits.
+- **Counterfactual semantic verification:** recomputed against the model.
+- **Scenario reports:** every explanation is verified; ASPIC+ certificates are
+  generated and verified; all twelve views are emitted for every persisted
+  scenario (including abstaining scenarios).
+- **Visualization audit:** consolidated CLI and scenario reports use the unified
+  engine; legacy CLI, TUI and notebooks retain the legacy renderers for
+  backwards compatibility and publication reproduction. The unified engine is
+  exposed through the public API.
+- **Packaging defect fixed:** the core engine imported `matplotlib` although the
+  wheel declares only `pyyaml`; the unused import was removed. Clean-install
+  evidence is recorded.
+- **Optional dependency behaviour verified:** minimal install works; SVG/PNG
+  require Graphviz `dot` and fail with exit code 3 otherwise.
+
+### 10.2 Experiments executed
+
+- Reference validation: 3584/3584 Dung-semantics cases, 12/12 Halpern–Pearl
+  cases, 10/10 manually justified base decisions.
+- Ablation: C0–C5 over 90 scenarios each, 540 deterministic runs, 0 errors.
+- Timing subset: C0/C2/C5 over ten base scenarios, three repetitions.
+- Robustness: 110 records; missing observations fail explicitly; tampering
+  detected.
+- Scalability: 36 measurements, 34 ok, 2 explicit failures, 0 timeouts.
+- Certificates: 149 certificates, all verified, all tampering detected, zero
+  false acceptance/rejection.
+- Explainability: mean availability 0.9, fidelity 1.0, verification 1.0; no
+  human-subject claim.
+- Decision evaluation: 80 runs; separate normative/causal/argumentative/selected
+  categories.
+- Scenario reports: ten persisted Phase V scenarios × twelve views.
+
+### 10.3 Persistent deliverables
+
+`JIMINY_PHASE_VI_REPORT.md`, `JIMINY_EXPERIMENTAL_RESULTS.md`,
+`JIMINY_REPRODUCIBILITY_REPORT.md`, `JIMINY_RELEASE_CANDIDATE_CHECKLIST.md`,
+`docs/JIMINY_THREATS_TO_VALIDITY.md`, `docs/JIMINY_MANUSCRIPT_OUTLINE.md`,
+`docs/JIMINY_EXPERIMENTAL_PROTOCOL.md` (updated),
+`docs/JIMINY_REQUIREMENTS_MATRIX.csv` (updated), `experiments/README.md`,
+`experiments/protocols/phase_vi_protocol.md`,
+`experiments/protocols/experimental_task_matrix.csv`, and the full
+`experiments/` artifact tree.
+
+### 10.4 Remaining gaps
+
+Remote CI was not observed; the protocol was not externally pre-registered; no
+human-subject or real-world robot evaluation was performed; no general
+JIMINY–ASPIC+ equivalence is claimed (the general case is refuted); composed C32
+semantics, proof-complexity certificates, cryptographic authentication and the
+packaged ROS 2 node remain open.
+
+## 11. Phase VI-B (current)
+
+### 11.1 Methodological audit
+
+The Phase VI decision figures contained metric defects. Corrected from the same
+preserved raw records (no rerun, no modification of Phase VI):
+
+| Metric | Phase VI | Corrected | Denominator |
+|---|---:|---:|---|
+| Normatively acceptable | 0.3625 | 0.2154 | selected (65) |
+| Causally effective | 0.4625 | 0.5692 | selected (65) |
+| Argumentatively justified | 0.3385 | 0.3385 | selected (65) |
+| Abstention | 0.1875 | 0.1875 | all (80) |
+| Avoidable adverse outcome | 0.3375 | 0.2154 | selected (65) |
+
+Abstentions were counted as normatively acceptable and as avoidable adverse
+outcomes in Phase VI. The `abstain` policy variant forced 12.5% of abstentions;
+excluding it, abstention is 7.1%. See `JIMINY_EXPERIMENTAL_METHOD_AUDIT.md`.
+
+### 11.2 Decision architecture
+
+- Explicit `CandidateEvaluation` separates evaluation from selection.
+- Versioned common policy interface; historical `pareto_unique`,
+  `lexicographic`, `abstain` preserved (version 1); additive `norm_first`,
+  `safety_first`, `causal_effectiveness_first`, `argumentation_first`,
+  `risk_aware`, `conservative`.
+- Decisions record policy identifier/version, rationale, rejected alternatives
+  and unavailable information.
+- Decision verification checks criteria, frontier, admissibility, policy
+  conformance and optimality separately.
+- Common decision adapter for controlled ablation; C1/C2 `NOT_APPLICABLE`.
+
+See `JIMINY_DECISION_AUDIT.md` and `docs/JIMINY_DECISION_MODEL.md`.
+
+### 11.3 Incomplete information, coordination and budgets
+
+- Observation qualities `KNOWN/UNKNOWN/UNCERTAIN/CONFLICTING/STALE/UNAVAILABLE/
+  INVALID`; unknown is never false; invalid inputs are rejected.
+- Finite possible-world enumeration; explicit `INCONCLUSIVE`/`RESOURCE_LIMIT`.
+- Conservative decisions only under an explicit external policy.
+- Fast prospective and deep retrospective reasoning paths; expensive stages
+  independently requestable.
+- Explicit wall-clock, argument, state, world, intervention, extension and memory
+  budgets; statuses `COMPLETE/PARTIAL/TIMEOUT/RESOURCE_LIMIT/INCONCLUSIVE/FAILED`.
+- Causal model caches topological order, hash and bounded evaluations.
+
+See `docs/JIMINY_INCOMPLETE_INFORMATION.md`,
+`docs/JIMINY_REASONING_COORDINATOR.md`, `docs/JIMINY_REASONING_BUDGETS.md`.
+
+### 11.4 Verification and certificates
+
+- Verification taxonomy: structural, content integrity, semantic, certificate,
+  search completeness, empirical, policy conformance.
+- Decision explanations verified by policy re-application, not presence.
+- 12 new certificate-robustness regressions; semantic tampering with recomputed
+  content hashes is detected.
+- Content hashes are not authentication.
+
+See `docs/JIMINY_VERIFICATION_ARCHITECTURE.md`.
+
+### 11.5 Experiments and runtime
+
+- Corrected decision metrics: `experiments/raw_results/phase_vib/decision_eval_vib.json`.
+- Controlled ablation: `controlled_ablation.json` (C0/C3 observation regime;
+  C4/C5 causal regime; C1/C2 not applicable).
+- Runtime: `runtime_eval.json`; fast decision median ~1.4 ms, deep retrospective
+  median ~32 ms on base scenarios; no hard real-time claim.
+- Gallery: `experiments/figures/gallery/index.json` (12 views × 10 scenarios plus
+  abstention/incomplete/failed/inconclusive examples).
+- Clean install: wheel `jiminy_engine-0.3.0-py3-none-any.whl` in an isolated venv.
+
+See `JIMINY_PHASE_VIB_EXPERIMENTAL_RESULTS.md` and
+`JIMINY_RUNTIME_READINESS_REPORT.md`.
+
+### 11.6 Versioning
+
+Package version `0.3.0` (PEP 440) in `pyproject.toml` and
+`jiminy.version.PACKAGE_VERSION`; release label `v0.3.0-rc.1`. Phase suffixes
+belong to the release label only. No self-referential fingerprint problem.
+
+### 11.7 Phase VI-B remaining gaps
+
+- Only Python 3.10.12 was available; other versions untested.
+- Remote CI not observed.
+- Expanded independent validation on larger/seeded instances was deferred.
+- Process isolation for expensive operations not implemented (cooperative
+  cancellation only).
+- No human-subject, real-world robot, novelty, proof-complexity or cryptographic
+  authentication claim.
+- No ROS 2 integration in this phase.
+
+## 12. Release candidate preparation (v0.3.0-rc.1)
+
+- Package version `0.3.0`; release candidate label/tag `v0.3.0-rc.1`.
+- Full suite: **551 passed, 0 skipped** (fresh run).
+- Wheel `jiminy_engine-0.3.0-py3-none-any.whl` built; clean install verified in an
+  isolated venv with only `pyyaml`; CLI smoke passed.
+- `.gitignore` tightened for local caches, builds, agent data and credentials;
+  scientific figures under `experiments/` and `docs/` are preserved.
+- Pre-release audit: `JIMINY_PRE_RELEASE_AUDIT.md`.
+- Changelog and release notes: `CHANGELOG.md`, `JIMINY_RELEASE_NOTES.md`.
+- Pre-existing user files preserved and excluded from the proposed staging plan:
+  `Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`.
+- No commit, tag, push or release was performed; these require explicit user
+  authorization.
+- Open release items: large generated artifact distribution decision (track/LFS/
+  Release assets), absolute-path review in historical documents/manifests,
+  remote CI observation, additional Python versions, sdist build (`build` module
+  unavailable).

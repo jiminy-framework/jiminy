@@ -1,0 +1,30 @@
+digraph "defeat_graph" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "aspic:arg:A10cde0f7ac4f" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A1873e38d6c74" [label="Arg: causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A3b3c246d9d32" [label="Arg: brake=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A4770f7f0aa25" [label="Arg: causal_evidence:C0d0b7628cf9e", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A5a5030b971b7" [label="Arg: causal_evidence:C30ae81be9f3d", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A69305b57b317" [label="Arg: causal_evidence:C8980737ad432", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A79c777771670" [label="Arg: brake=0", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A7adf2600aef6" [label="Arg: causal:observed:collision=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A8c1e918aa45f" [label="Arg: causal_evidence:Cf2edb16e631a", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A988688852468" [label="Arg: causal_evidence:C345eb291e1cf", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A9e9330d21300" [label="Arg: brake=0", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Ab315b9951c9c" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27danger%27%2C1%29%5D%22@1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Ad8abf12a7f6c" [label="Arg: causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527danger%2527%253A1%257D%257D", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Afd6147a05c54" [label="Arg: danger=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Affd5ef8f6979" [label="Arg: collision=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A3b3c246d9d32" -> "aspic:arg:A9e9330d21300" [label="attacker is not weaker than the attacked subargument", color="#d62728", style="solid", penwidth="2.5"];
+  "aspic:arg:A79c777771670" -> "aspic:arg:A3b3c246d9d32" [label="attacker is not weaker than the attacked subargument", color="#d62728", style="solid", penwidth="2.5"];
+  "aspic:arg:A79c777771670" -> "aspic:arg:A9e9330d21300" [label="attacker is not weaker than the attacked subargument", color="#d62728", style="solid", penwidth="2.5"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Arg: argument", shape=box, color="#ff7f0e", style="rounded,filled"];
+    "legend_edge_0" [label="defeat", shape=plaintext];
+  }
+}

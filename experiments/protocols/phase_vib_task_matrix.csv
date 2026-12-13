@@ -1,0 +1,21 @@
+identifier,priority,requirement,status,evidence,tests,limitations,next_action
+VIB-01,P0,Baseline verification,COMPLETE,"508 baseline and 551 Phase VI-B tests passed, 0 skipped","tests/test_phase_vib_*.py; full suite",environment-specific counts,keep updated
+VIB-02,P0,Experimental methodology audit,COMPLETE,"JIMINY_EXPERIMENTAL_METHOD_AUDIT.md; corrected metrics from preserved raw records",run_decision_eval_vib.py,descriptive proportions; framework-internal argumentation,extend benchmark
+VIB-03,P0,Decision-engine audit,COMPLETE,"JIMINY_DECISION_AUDIT.md; candidate evaluation/policy/verification implemented",test_phase_vib_decision.py,no universal safety guarantee,add calibrated risk models
+VIB-04,P0,Common decision-policy interface,COMPLETE,jiminy/decision/policies.py; versioned metadata; historical policies preserved,test_phase_vib_decision.py,new policies are engineering orderings,multi-step planning
+VIB-05,P0,Explicit candidate evaluation,COMPLETE,jiminy/decision/evaluation.py; missing information explicit,test_phase_vib_decision.py,evidence quality caller-supplied,integrate observation quality in all paths
+VIB-06,P0,Decision verification,COMPLETE,jiminy/decision/verification.py; admissibility vs optimality separated,test_phase_vib_decision.py; test_phase_vib_certificate_robustness.py,optimality only with all alternatives,independent witness for decisions
+VIB-07,P0,Incomplete-information model,COMPLETE,jiminy/causal/observation.py; seven qualities; possible worlds,test_phase_vib_observation.py,exponential enumeration,add temporal update model
+VIB-08,P0,Reasoning coordinator,COMPLETE,jiminy/reasoning/coordinator.py; fast/deep paths; independent stages,test_phase_vib_reasoning.py,cooperative cancellation,process isolation
+VIB-09,P0,Reasoning budgets,COMPLETE,jiminy/reasoning/budgets.py; explicit statuses,test_phase_vib_reasoning.py,no hard real-time guarantee,cancellation/process isolation
+VIB-10,P1,Causal performance,COMPLETE,"topological/hash/evaluation caches; differential tests pass",test_causal_model.py; test_causal_causes.py; test_causal_certificates.py,exponential worst case remains,relevant-variable reduction
+VIB-11,P0,Verification taxonomy,COMPLETE,"docs/JIMINY_VERIFICATION_ARCHITECTURE.md; taxonomy in verify_explanation_record",test_phase_vib_certificate_robustness.py; test_phase_vi.py,certificate validity separate,proof-complexity certificates
+VIB-12,P0,Certificate robustness,COMPLETE,12 new tampering regressions,test_phase_vib_certificate_robustness.py,positive witnesses only,cryptographic authentication
+VIB-13,P1,Controlled ablation,EXECUTED,"controlled_ablation.json; 90 non-perturbation scenarios; C1/C2 NOT_APPLICABLE; shared adapter",run_controlled_ablation.py,information-regime confound; perturbation variants excluded by design,extend with perturbation-aware adapter
+VIB-14,P1,Runtime evaluation,EXECUTED,runtime_eval.json; median/mean/stdev/p95/max; 3 repetitions,run_runtime_eval_vib.py,single machine; no hard real-time claim,repeat on more hardware
+VIB-15,P1,Visualization gallery,COMPLETE,"12 views x 10 scenarios; abstention/incomplete/failed/inconclusive examples",make_visualization_gallery.py; test_visualization_graph.py,no image-snapshot parity,notebook integration
+VIB-16,P0,Release consistency,COMPLETE,"version policy 0.3.0 + v0.3.0-rc.1; isolated clean install",test_phase_vib_version.py,only Python 3.10.12,test additional Python versions
+VIB-17,P1,Persistent deliverables,COMPLETE,Phase VI-B reports/docs/task matrix present,documentation review,some items open,keep updated
+VIB-18,P2,Expanded independent validation,DEFERRED,Phase VI reference results preserved; no new large instances this pass,reference_semantics.py; reference_causation.py,bounded to small instances,add seeded larger instances
+VIB-19,P2,Process isolation for expensive operations,NOT IMPLEMENTED,cooperative cancellation only,test_phase_vib_reasoning.py,no isolation,add worker-process option
+VIB-20,P2,Additional Python versions,NOT TESTED,only Python 3.10.12 available,test_phase_vib_version.py,untested,test 3.9/3.11/3.12

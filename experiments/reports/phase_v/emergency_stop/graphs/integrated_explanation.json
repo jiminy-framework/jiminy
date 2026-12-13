@@ -1,0 +1,471 @@
+{
+  "edges": [
+    {
+      "attributes": {
+        "attacker": "A217ec31cf714",
+        "element": "brake=0",
+        "id": "X7e39392c55bc",
+        "kind": "rebut",
+        "preference_independent": false,
+        "target": "Ae33791649aaa"
+      },
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A217ec31cf714",
+      "target": "aspic:arg:Ae33791649aaa"
+    },
+    {
+      "attributes": {
+        "attacker": "A79c777771670",
+        "element": "brake=1",
+        "id": "X1b386b311661",
+        "kind": "rebut",
+        "preference_independent": false,
+        "target": "A217ec31cf714"
+      },
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A79c777771670",
+      "target": "aspic:arg:A217ec31cf714"
+    },
+    {
+      "attributes": {
+        "attacker": "Ae33791649aaa",
+        "element": "brake=1",
+        "id": "Xba00aeb9df55",
+        "kind": "rebut",
+        "preference_independent": false,
+        "target": "A217ec31cf714"
+      },
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:Ae33791649aaa",
+      "target": "aspic:arg:A217ec31cf714"
+    },
+    {
+      "attributes": {
+        "attacker": "A217ec31cf714",
+        "id": "Deb53d35e56fc",
+        "kind": "rebut",
+        "preference": "last_link/elitist/not-weaker",
+        "reason": "attacker is not weaker than the attacked subargument",
+        "target": "Ae33791649aaa"
+      },
+      "edge_type": "defeat",
+      "label": "attacker is not weaker than the attacked subargument",
+      "source": "aspic:arg:A217ec31cf714",
+      "target": "aspic:arg:Ae33791649aaa"
+    },
+    {
+      "attributes": {
+        "attacker": "A79c777771670",
+        "id": "D38e4f5a73cbb",
+        "kind": "rebut",
+        "preference": "last_link/elitist/not-weaker",
+        "reason": "attacker is not weaker than the attacked subargument",
+        "target": "A217ec31cf714"
+      },
+      "edge_type": "defeat",
+      "label": "attacker is not weaker than the attacked subargument",
+      "source": "aspic:arg:A79c777771670",
+      "target": "aspic:arg:A217ec31cf714"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "brake",
+      "target": "collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "emergency",
+      "target": "collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "accountability:decision:emergency_stop:decision",
+      "target": "accountability:agent_id:emergency_stop:agent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "accountability:decision:emergency_stop:decision",
+      "target": "accountability:event_id:emergency_stop:event"
+    }
+  ],
+  "graph_id": "integrated_explanation",
+  "metadata": {
+    "scenario_id": "emergency_stop",
+    "selected_action": "brake"
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "conclusion": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_3"
+        ],
+        "id": "A1725c8bc503c",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cac1147bc84a7"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+      "node_id": "aspic:arg:A1725c8bc503c",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal_evidence:C3e0c4ba966a3",
+        "defeasible_rules": [],
+        "id": "A19f3a1915d93",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C3e0c4ba966a3"
+        ]
+      },
+      "label": "causal_evidence:C3e0c4ba966a3",
+      "node_id": "aspic:arg:A19f3a1915d93",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "brake=1",
+        "defeasible_rules": [
+          "n_stop"
+        ],
+        "id": "A217ec31cf714",
+        "ordinary_premises": [],
+        "premises": [
+          "emergency=1"
+        ]
+      },
+      "label": "brake=1",
+      "node_id": "aspic:arg:A217ec31cf714",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D",
+        "defeasible_rules": [
+          "causal_rule_1"
+        ],
+        "id": "A226de432e85e",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cef614dc4af7d"
+        ]
+      },
+      "label": "causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D",
+      "node_id": "aspic:arg:A226de432e85e",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal_evidence:Cef614dc4af7d",
+        "defeasible_rules": [],
+        "id": "A2c47248e756f",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cef614dc4af7d"
+        ]
+      },
+      "label": "causal_evidence:Cef614dc4af7d",
+      "node_id": "aspic:arg:A2c47248e756f",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27emergency%27%2C1%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_4"
+        ],
+        "id": "A4a72545fd715",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C3e0c4ba966a3"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27emergency%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:A4a72545fd715",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "brake=0",
+        "defeasible_rules": [],
+        "id": "A79c777771670",
+        "ordinary_premises": [],
+        "premises": [
+          "brake=0"
+        ]
+      },
+      "label": "brake=0",
+      "node_id": "aspic:arg:A79c777771670",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal:observed:collision=1",
+        "defeasible_rules": [
+          "causal_rule_0"
+        ],
+        "id": "A87aa9e8ae54d",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cf292fd5cc4ac"
+        ]
+      },
+      "label": "causal:observed:collision=1",
+      "node_id": "aspic:arg:A87aa9e8ae54d",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal_evidence:Cac1147bc84a7",
+        "defeasible_rules": [],
+        "id": "A9724333ef9f7",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cac1147bc84a7"
+        ]
+      },
+      "label": "causal_evidence:Cac1147bc84a7",
+      "node_id": "aspic:arg:A9724333ef9f7",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "emergency=1",
+        "defeasible_rules": [],
+        "id": "A9fee1cf25206",
+        "ordinary_premises": [],
+        "premises": [
+          "emergency=1"
+        ]
+      },
+      "label": "emergency=1",
+      "node_id": "aspic:arg:A9fee1cf25206",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527emergency%2527%253A1%257D%257D",
+        "defeasible_rules": [
+          "causal_rule_2"
+        ],
+        "id": "Acd316c95e19a",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9dcaa76fc48d"
+        ]
+      },
+      "label": "causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527emergency%2527%253A1%257D%257D",
+      "node_id": "aspic:arg:Acd316c95e19a",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal_evidence:Cf292fd5cc4ac",
+        "defeasible_rules": [],
+        "id": "Ad60d83a3393e",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cf292fd5cc4ac"
+        ]
+      },
+      "label": "causal_evidence:Cf292fd5cc4ac",
+      "node_id": "aspic:arg:Ad60d83a3393e",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "causal_evidence:C9dcaa76fc48d",
+        "defeasible_rules": [],
+        "id": "Ae2087cc6e3f5",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9dcaa76fc48d"
+        ]
+      },
+      "label": "causal_evidence:C9dcaa76fc48d",
+      "node_id": "aspic:arg:Ae2087cc6e3f5",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "brake=0",
+        "defeasible_rules": [
+          "n_go"
+        ],
+        "id": "Ae33791649aaa",
+        "ordinary_premises": [],
+        "premises": [
+          "emergency=1"
+        ]
+      },
+      "label": "brake=0",
+      "node_id": "aspic:arg:Ae33791649aaa",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "conclusion": "collision=1",
+        "defeasible_rules": [],
+        "id": "Affd5ef8f6979",
+        "ordinary_premises": [],
+        "premises": [
+          "collision=1"
+        ]
+      },
+      "label": "collision=1",
+      "node_id": "aspic:arg:Affd5ef8f6979",
+      "node_type": "argument",
+      "status": null
+    },
+    {
+      "attributes": {
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "brake",
+      "node_id": "brake",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "collision",
+      "node_id": "collision",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "emergency",
+      "node_id": "emergency",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "action": {
+          "brake": 0
+        },
+        "action_id": "continue",
+        "activated": [
+          "n_go"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 1.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "violations": [
+          "n_stop"
+        ]
+      },
+      "label": "continue",
+      "node_id": "decision:action:continue",
+      "node_type": "candidate_action",
+      "status": "rejected"
+    },
+    {
+      "attributes": {
+        "action": {
+          "brake": 1
+        },
+        "action_id": "brake",
+        "activated": [
+          "n_stop"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 5.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "violations": [
+          "n_go"
+        ]
+      },
+      "label": "brake",
+      "node_id": "decision:action:brake",
+      "node_type": "selected_action",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "emergency_stop:agent",
+      "node_id": "accountability:agent_id:emergency_stop:agent",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "decision emergency_stop:decision",
+      "node_id": "accountability:decision:emergency_stop:decision",
+      "node_type": "evidence",
+      "status": "verified"
+    },
+    {
+      "attributes": {},
+      "label": "emergency_stop:event",
+      "node_id": "accountability:event_id:emergency_stop:event",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "brake",
+      "node_id": "cause:brake",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "emergency",
+      "node_id": "cause:emergency",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "integrated_explanation"
+}

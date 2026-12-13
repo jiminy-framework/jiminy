@@ -1,0 +1,38 @@
+digraph "integrated_explanation" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "aspic:arg:A26c84879fba8" [label="Arg: causal_evidence:Cbd274db17beb", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A402ceed7fd51" [label="Arg: causal:intervention:collision=1@do%3Adict%257B%257D", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A48e09cd128d4" [label="Arg: causal_evidence:C9494fe6a9d4a", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A64bc707a026b" [label="Arg: obstacle=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A74942d51a4c1" [label="Arg: causal_evidence:C9da9af927115", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A77807f210d46" [label="Arg: causal_evidence:C7027ec62434a", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A79c777771670" [label="Arg: brake=0", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A7ac926eaa87b" [label="Arg: causal_evidence:Cecce995717f7", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:A88e46c2afe3b" [label="Arg: causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527obstacle%2527%253A1%257D%257D", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Ace19bd3c9a99" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Add79a43d95f0" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Ae4d32feb281b" [label="Arg: causal:observed:collision=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "aspic:arg:Affd5ef8f6979" [label="Arg: collision=1", shape=box, color="#ff7f0e", style="rounded,filled"];
+  "brake" [label="Var: brake", shape=ellipse, color="#17becf", style="filled"];
+  "collision" [label="Var: collision", shape=ellipse, color="#17becf", style="filled"];
+  "obstacle" [label="Var: obstacle", shape=ellipse, color="#17becf", style="filled"];
+  "decision:action:brake" [label="Act: brake\n[REJECTED]", shape=box, color="#7f7f7f", style="rounded,filled,dashed"];
+  "decision:action:go" [label="Act: go\n[REJECTED]", shape=box, color="#7f7f7f", style="rounded,filled,dashed"];
+  "cause:brake" [label="Evid: brake", shape=parallelogram, color="#aec7e8", style="filled"];
+  "cause:obstacle" [label="Evid: obstacle", shape=parallelogram, color="#aec7e8", style="filled"];
+  "brake" -> "collision" [label="causes", color="#17becf", style="solid"];
+  "obstacle" -> "collision" [label="causes", color="#17becf", style="solid"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Arg: argument", shape=box, color="#ff7f0e", style="rounded,filled"];
+    "legend_node_1" [label="Var: causal_variable", shape=ellipse, color="#17becf", style="filled"];
+    "legend_node_2" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_3" [label="Evid: evidence", shape=parallelogram, color="#aec7e8", style="filled"];
+    "legend_edge_0" [label="causes", shape=plaintext];
+    "legend_status_0" [label="REJECTED", shape=plaintext];
+  }
+}

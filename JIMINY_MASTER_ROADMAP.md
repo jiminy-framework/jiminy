@@ -1,9 +1,10 @@
 # JIMINY Master Roadmap and Requirements Matrix
 
-> Phase IV consolidated roadmap. This is the single ordered plan for the
+> Phase VI-B consolidated roadmap. This is the single ordered plan for the
 > repository. It supersedes the per-phase roadmaps for *status*; the historical
 > roadmaps (`ASPIC_PLUS_ROADMAP.md`, `CAUSAL_REASONING_ROADMAP.md`) remain the
-> detailed records of A01–A25 and C01–C33.
+> detailed records of A01–A25 and C01–C33. Phase VI results are preserved; Phase
+> VI-B adds VIB-01..VIB-20.
 >
 > States: TODO, IN_PROGRESS, IMPLEMENTED, VERIFIED, EXPERIMENTAL, BLOCKED,
 > DEFERRED. Implementation and independent verification are distinguished.
@@ -12,12 +13,15 @@
 
 | Field | Value |
 |---|---|
-| Git revision (base) | `c746c76a6d7e06850789e692f174588ee3dc2dc4` |
-| Executed-code SHA-256 | `8f137a8dc1d8513f89d0e36612aa65e71ac5c2ba52155c547034077f9d058585` |
-| Release | `v0.2.0-phase-v` (annotated tag; `docs/JIMINY_RELEASE_MANIFEST.json`) |
+| Git revision (HEAD) | `3f6a759ad59c85a7a76e25b08087ec1970bab09e` |
+| Executed-code SHA-256 | `2d89a92fea403716c4049c4691e41c60ce9d36e8566fe25d6820db3cc52609d0` |
+| Source-tree SHA-256 | `927f3ac794408faf159b594de0507a6f1f6797b492128fb72b42f7f5f9e209d9` |
+| Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
+| Release | `v0.3.0-rc.1` candidate; not tagged or released |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Test suite | 496 passed, 0 skipped (Phase V; optional deps installed) |
-| Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels`, `numpy`, `graphviz`, `matplotlib` installed for verification |
+| Test suite | 551 passed, 0 skipped (Phase VI-B) |
+| Package | `jiminy-engine` 0.3.0 (PEP 440) |
+| Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels` (Python 3.10 shim), `numpy`, `graphviz`, `matplotlib`, Graphviz `dot` 2.43.0 |
 
 ## 2. Inherited subsystems (summary)
 
@@ -66,7 +70,7 @@
 | P4-04 | Formal integration | Phase IV §6 | `docs/JIMINY_FORMAL_INTEGRATION.md` | VERIFIED (restricted) | bridges + counterexamples; R′ 3/4-head exhaustive | `test_aspic_integration_policies.py` | no general equivalence | P4-02 | prove R′ for arbitrary n |
 | P4-05 | Counterfactual composition | Phase IV §7; C32 | `jiminy/causal/coordination.py` | IMPLEMENTED | two-step workflow; no equivalence | `test_counterfactual_coordination.py` | coordinated queries, not a composed semantics | P4-04 | formalise restricted soundness |
 | P4-06 | Decision engine | Phase IV §8 | `jiminy/decision/` | VERIFIED | pareto/abstain/lexicographic; provenance | `test_decision.py` (9) | deterministic, caller-supplied risk | P4-04 | add risk models; multi-step planning |
-| P4-07 | Unified explanation | Phase IV §9 | `docs/JIMINY_EXPLANATION_MODEL.md` | IMPLEMENTED (partial) | kinds, questions, generation vs verification | existing verifiers | no single enforced schema | P4-03 | implement unified serializer |
+| P4-07 | Unified explanation | Phase IV §9 | `docs/JIMINY_EXPLANATION_MODEL.md`; `jiminy/explanation/` | VERIFIED | schema 1.0; eight kinds; generation vs verification | `test_explanation_schema.py`; `test_phase_vi.py` | envelope plus typed payloads, not one semantics | P4-03 | maintain |
 | P4-08 | Accountability & replay | Phase IV §10 | `causal/normative.py` (`decision_provenance`, `replay_decision`, `AuditTrail.replay`) | VERIFIED | ids/versions/replay/tamper | `test_decision_replay.py`, `test_causal_integration.py` | hash chain ≠ authenticity | P4-06 | external anchoring/signing |
 | P4-09 | End-to-end scenarios | Phase IV §11 | `jiminy/end_to_end.py`, `tests/test_end_to_end_scenarios.py` | IMPLEMENTED | 10 scenarios (obstacle, handover, sensor failure, conflicting stakeholders, emergency stop, conflicting objectives, multiple causes, preventive, violation-without-harm, harm-without-violation) | `test_end_to_end_scenarios.py` (16) | scenario files not yet persisted | P4-06/P4-08 | persist scenario files |
 | P4-10 | Scientific evaluation | Phase IV §12 | `docs/JIMINY_EXPERIMENTAL_PROTOCOL.md`; `scripts/benchmark_aspic.py` | IMPLEMENTED (protocol) | C0–C5, metrics, ablations | differential + benchmark | automated harness pending | P4-06 | build harness, export raw JSON/CSV |
@@ -93,7 +97,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | P5-01 | Versioned unified explanation schema | Phase V §4 | `jiminy/explanation/schema.py` | VERIFIED | schema `1.0`; eight kinds; typed payloads | `test_explanation_schema.py` | envelope + payloads, not one semantics | P4-07 | keep versioned |
 | P5-02 | Explanation generation for all kinds | Phase V §4 | `jiminy/explanation/builders.py` | VERIFIED | adapters from each engine | `test_explanation_schema.py` | no paradigm translation | P5-01 | extend adapters |
-| P5-03 | Explanation verification | Phase V §4 | `jiminy/explanation/verification.py` | VERIFIED | structural, id/answer-hash integrity, causal delegation | `test_explanation_schema.py` | recomputation for non-causal kinds | P5-01 | add ASPIC+ verifier callback wiring |
+| P5-03 | Explanation verification | Phase V §4 | `jiminy/explanation/verification.py` | VERIFIED | structural, integrity, causal/counterfactual/ASPIC+ semantics, completeness | `test_explanation_schema.py`; `test_phase_vi.py` | positive witness is not completeness | P5-01 | maintain built-in verifier |
 | P5-04 | Explanation rendering | Phase V §4 | `jiminy/explanation/rendering.py` | VERIFIED | Markdown + text | `test_explanation_schema.py` | not independently verified | P5-01 | — |
 | P5-05 | Legacy explanation migration | Phase V §4 | `jiminy/explanation/migration.py` | VERIFIED | non-destructive wrapping | `test_explanation_schema.py` | migrated records are UNVERIFIED | P5-01 | — |
 | P5-06 | Shared intermediate graph | Phase V §5 | `jiminy/visualization/graph.py` | VERIFIED | typed nodes/edges; deterministic serialization | `test_visualization_graph.py` | backend-independent | P4-03 | — |
@@ -104,11 +108,34 @@
 | P5-11 | Persisted scenario files | Phase V §8 | `scenarios/phase_v/`; `jiminy/scenario/schema.py` | VERIFIED | ten versioned files; loader/validator/runner | `test_scenario_schema.py` | simulated | P4-09 | — |
 | P5-12 | Scenario reports | Phase V §9 | `jiminy/scenario/reports.py` | VERIFIED | JSON, Markdown, graphs, certificates, verification, accountability | `test_scenario_reports.py` | SVG/PNG optional | P5-11 | — |
 | P5-13 | Consolidated CLI | Phase V §10 | `cli/main.py` | VERIFIED | `main()`; subcommands; exit codes; JSON | `test_cli_main.py` | legacy CLIs preserved | P5-11 | — |
-| P5-14 | Packaging and CI | Phase V §11 | `pyproject.toml`; `.github/workflows/phase_v.yml` | PARTIAL | packages declared; CI jobs defined | CI workflow | remote run not observed | P5-13 | observe remote CI |
-| P5-15 | Evaluation harness (C0–C5) | Phase V §12 | `jiminy/evaluation/` | VERIFIED (infrastructure) | seeds, environment, timing, memory, metrics, JSON/CSV | `test_evaluation_harness.py` | no scientific results claimed | P5-11 | run ablations |
+| P5-14 | Packaging and CI | Phase V §11 | `pyproject.toml`; `.github/workflows/phase_v.yml`; wheel | VERIFIED (wheel/clean install); CI remote not observed | packages declared; wheel built; clean install verified | CI workflow; `test_phase_vi.py` | remote run not observed | P5-13 | observe remote CI |
+| P5-15 | Evaluation harness (C0–C5) | Phase V §12 | `jiminy/evaluation/`; `experiments/` | VERIFIED (infrastructure + execution) | seeds, environment, timing, memory, metrics, JSON/CSV; ablations executed | `test_evaluation_harness.py`; Phase VI experiments | simulated; deterministic single runs | P5-11 | see `JIMINY_EXPERIMENTAL_RESULTS.md` |
 | P5-16 | Persistent deliverables | Phase V §13 | root reports + docs | VERIFIED (present) | Phase V report; schema/visualization/scenario/CLI docs; matrix | — | some docs design-only | P5-01…P5-15 | keep updated |
 | P5-17 | Legacy CLI import safety | Phase V §10 | `cli/jiminy_cli.py` | VERIFIED | `main(argv=None)`; no import-time execution | `test_cli_main.py` | not a console entry point | P5-13 | — |
-| P5-18 | Stable release manifest with executed-code hash | Phase V release | `scripts/release_code_hash.py`; `docs/JIMINY_RELEASE_MANIFEST.json` | VERIFIED (reproducible) | executed-code hash `8f137a...`; source-tree hash `35b194...`; 496 passed | `scripts/release_code_hash.py` | hash covers source tree, not runtime binary | P5-16 | publish annotated tag and GitHub release |
+| P5-18 | Stable release manifest with executed-code hash | Phase VI release candidate | `scripts/release_code_hash.py`; `experiments/reproducibility/final_manifest.json` | VERIFIED (reproducible) | executed-code hash `ddb304...`; source-tree hash `c4fcf9...`; 508 passed | `scripts/release_code_hash.py` | hash covers source tree, not runtime binary | P5-16 | publish annotated tag and GitHub release only with authorization |
+
+## 3.2 Phase VI requirements matrix
+
+| ID | Requirement | Implementation | Verification | Evidence | Limitations | Next action |
+|---|---|---|---|---|---|---|
+| P6-01 | Phase V consolidation audit | `jiminy/explanation/verification.py`, `jiminy/scenario/reports.py`, `cli/main.py`, `jiminy/engine.py` | VERIFIED | built-in ASPIC+ verifier; status propagation; completeness; report verification; packaging fix; `tests/test_phase_vi.py` | legacy visualization paths preserved | maintain regression tests |
+| P6-02 | Unified verification | explanation + certificate layers | VERIFIED (positive witness + bounded completeness) | structural/integrity/semantic/certificate/completeness separated | no proof-complexity certificates | add cryptographic authentication |
+| P6-03 | Visualization integration | unified engine in CLI/reports/public API | VERIFIED (graph-data) | all twelve views per persisted scenario | no image-snapshot parity claim | add notebook integration |
+| P6-04 | Experimental protocol | `experiments/protocols/phase_vi_protocol.md` | FROZEN | RQ1–RQ7, controls, metrics, limits | not externally pre-registered | external pre-registration in future |
+| P6-05 | C0–C5 ablation | `experiments/scripts/run_ablation.py` | EXECUTED | 540 runs, 0 errors; capabilities not_applicable | simulated; C0/C4 information difference | extend to real-world traces |
+| P6-06 | Scenario benchmark | `experiments/generators/scenario_families.py` | EXECUTED | 150 scenarios; 140 runnable; 10 explicit failures | simulated | add trace-derived scenarios |
+| P6-07 | Ground truth | reference implementations | INDEPENDENTLY VERIFIED (finite) | 3584/3584 semantics; 12/12 causation; 10/10 expectations | bounded to small instances | extend exhaustive checks |
+| P6-08 | Decision evaluation | `run_decision_eval.py` | EXECUTED | 80 runs; separate category rates | categories not equivalent | add calibrated risk models |
+| P6-09 | Explainability evaluation | `run_explainability.py` | EXECUTED | availability 0.9; fidelity 1.0; verification 1.0 | no human-subject evidence | ethics-approved HRI study |
+| P6-10 | Certificate evaluation | `run_certificate_eval.py` | EXECUTED | 149 certificates; all tampering detected | positive witness not completeness | proof-complexity certificates |
+| P6-11 | Robustness evaluation | `run_robustness.py` | EXECUTED | 110 records; failures retained | synthetic perturbations | add imputation |
+| P6-12 | Scalability evaluation | `run_scalability.py` | EXECUTED (2 explicit failures) | 34/36 ok; 0 timeouts | single machine | compare backends |
+| P6-13 | Experimental artifacts | `experiments/` | VERIFIED (fingerprinted) | raw/processed/figures/tables/reports | generated not curated | keep reproducible |
+| P6-14 | Scientific figures | `make_figures.py` | REPRODUCIBLE | 13 figures in SVG/PDF | descriptive only | add uncertainty bands |
+| P6-15 | Reproducibility package | `experiments/reproducibility/` | VERIFIED (clean install) | wheel + clean install with pyyaml only | remote CI not observed | repeat on more Python versions |
+| P6-16 | Scientific interpretation | `JIMINY_EXPERIMENTAL_RESULTS.md` | DOCUMENTED | established/verified/bounded/simulated/exploratory classification | no novelty or real-world claim | systematic review |
+| P6-17 | Manuscript outline | `docs/JIMINY_MANUSCRIPT_OUTLINE.md` | DOCUMENTED | 17 sections + contribution map | missing evidence identified | literature review |
+| P6-18 | Persistent deliverables | reports + task matrix | VERIFIED (present) | task matrix with statuses and raw locations | some items open | keep updated |
 
 ## 4. Priority ordering
 
@@ -117,7 +144,7 @@
 - P4-02 causal audit ✅
 - P4-03 conceptual model ✅
 - P4-04 formal integration ✅ (restricted)
-- P4-07 explanation verification (partial; unified serializer next)
+- P4-07 explanation verification ✅ (unified schema; built-in ASPIC+ verifier; completeness indicators)
 
 ### P1
 - P4-06 decision engine ✅ (minimal; extend)
@@ -142,10 +169,11 @@ Do not prioritize P3 over unresolved P0/P1.
 
 ## 5. Remaining work (ordered)
 
-1. **Observe the Phase V CI workflow remotely** (P5-14). The jobs are defined;
-   remote success has not been observed and must not be claimed until it is.
-2. **Run the C0–C5 ablation study** (P5-15) and record raw JSON/CSV results.
-   Do not interpret simulated results as empirical human-subject evidence.
+1. **Observe the CI workflow remotely** (P5-14). The jobs are defined; remote
+   success has not been observed and must not be claimed until it is.
+2. **Extend the benchmark with real-world or trace-derived scenarios** (P6-05/
+   P6-06). The Phase VI ablation is complete; simulated results are not
+   empirical human-subject evidence.
 3. **Packaged ROS 2 node** (P4-11): lifecycle, diagnostics, rosbag2/MCAP,
    simulated demo. Keep actuation advisory. (The pure-Python adapter is done.)
 4. **Prove/refute R′** for arbitrary head counts (P4-04 / A23). The general case
@@ -155,11 +183,25 @@ Do not prioritize P3 over unresolved P0/P1.
    separated query interface exists; no composed semantics is claimed.
 6. **Systematic literature review** (P4-12) before any novelty claim.
 7. **HRI study** (C33) with ethics approval (external, blocked).
+8. **Proof-complexity certificates and cryptographic authentication** (P6-02/
+   P6-10); positive witnesses do not establish completeness.
 
 Completed in Phase V: unified explanation serializer (P4-07 / P5-01–P5-05),
 persisted scenarios (P4-09 / P5-11), evaluation harness infrastructure
 (P4-10 / P5-15), consolidated CLI (P5-13), legacy CLI import safety (P5-17),
 and CI optional-dependency jobs (P5-14, remote observation pending).
+
+Completed in Phase VI: Phase V consolidation audit (P6-01), built-in ASPIC+
+semantic verification and status propagation (P6-02), visualization integration
+audit (P6-03), frozen protocol (P6-04), C0–C5 ablation (P6-05), parameterised
+benchmark (P6-06), independent reference validation (P6-07), decision (P6-08),
+explainability (P6-09), certificate (P6-10), robustness (P6-11) and scalability
+(P6-12) experiments, artifacts (P6-13), figures (P6-14), reproducibility package
+with clean install (P6-15), scientific interpretation (P6-16), manuscript
+outline (P6-17) and persistent deliverables (P6-18). Remote CI observation,
+systematic literature review, HRI study, packaged ROS 2 node, arbitrary-size A23
+proof, composed C32 semantics, proof-complexity certificates and cryptographic
+authentication remain open.
 
 ## 6. Requirements matrix for inherited items (pointer)
 
@@ -177,3 +219,63 @@ and added the causal audit corrections (see
 Update this roadmap and `JIMINY_PROJECT_STATUS.md` after every significant work
 block and before context compaction. Do not commit or push unless explicitly
 requested.
+
+## 8. Phase VI-B roadmap (VIB-01–VIB-20)
+
+Full task matrix: `experiments/protocols/phase_vib_task_matrix.csv`.
+Frozen protocol: `experiments/protocols/phase_vib_protocol.md`.
+
+| ID | Priority | Item | Status | Evidence |
+|---|---|---|---|---|
+| VIB-01 | P0 | Baseline verification | COMPLETE | 508 baseline; 551 Phase VI-B tests, 0 skipped |
+| VIB-02 | P0 | Experimental methodology audit | COMPLETE | `JIMINY_EXPERIMENTAL_METHOD_AUDIT.md`; corrected metrics from preserved raw records |
+| VIB-03 | P0 | Decision-engine audit | COMPLETE | `JIMINY_DECISION_AUDIT.md` |
+| VIB-04 | P0 | Versioned decision-policy interface | COMPLETE | `jiminy/decision/policies.py`; historical policies preserved |
+| VIB-05 | P0 | Explicit candidate evaluation | COMPLETE | `jiminy/decision/evaluation.py` |
+| VIB-06 | P0 | Decision verification | COMPLETE | `jiminy/decision/verification.py`; admissibility vs optimality |
+| VIB-07 | P0 | Incomplete-information model | COMPLETE | `jiminy/causal/observation.py` |
+| VIB-08 | P0 | Reasoning coordinator | COMPLETE | `jiminy/reasoning/coordinator.py` |
+| VIB-09 | P0 | Reasoning budgets | COMPLETE | `jiminy/reasoning/budgets.py` |
+| VIB-10 | P1 | Causal performance | COMPLETE | Caches in `jiminy/causal/model.py`; differential tests |
+| VIB-11 | P0 | Verification taxonomy | COMPLETE | `docs/JIMINY_VERIFICATION_ARCHITECTURE.md` |
+| VIB-12 | P0 | Certificate robustness | COMPLETE | 12 new tampering regressions |
+| VIB-13 | P1 | Controlled ablation | EXECUTED | `controlled_ablation.json`; C1/C2 `NOT_APPLICABLE` |
+| VIB-14 | P1 | Runtime evaluation | EXECUTED | `runtime_eval.json`; 3 repetitions; no hard real-time claim |
+| VIB-15 | P1 | Visualization gallery | COMPLETE | 12 views × 10 scenarios + 4 explicit examples |
+| VIB-16 | P0 | Release consistency | COMPLETE | Package 0.3.0; label `v0.3.0-rc.1`; isolated clean install |
+| VIB-17 | P1 | Persistent deliverables | COMPLETE | Phase VI-B reports/docs/task matrix |
+| VIB-18 | P2 | Expanded independent validation | DEFERRED | Phase VI reference results preserved; larger/seeded instances not run |
+| VIB-19 | P2 | Process isolation for expensive operations | NOT IMPLEMENTED | Cooperative cancellation only |
+| VIB-20 | P2 | Additional Python versions | NOT TESTED | Only Python 3.10.12 available |
+
+### 8.1 Next actions
+
+1. Extend the controlled ablation to the 90 non-perturbation scenarios and add
+   seeded larger independent-validation instances (VIB-18).
+2. Add a worker-process option for expensive causal searches (VIB-19).
+3. Test clean install on Python 3.9/3.11/3.12 when available (VIB-20).
+4. Observe remote CI; do not claim success until observed.
+5. Add proof-complexity certificates and cryptographic authentication.
+6. Conduct the systematic literature review before any novelty claim.
+7. Keep Phase VI and Phase VI-B artifacts separate and immutable.
+8. Do not commit, tag, release or push without explicit user authorization.
+
+## 9. Release candidate preparation (v0.3.0-rc.1)
+
+| Item | Status | Evidence |
+|---|---|---|
+| Package version `0.3.0` | VERIFIED | `pyproject.toml`, `jiminy.version`, `jiminy.__version__` |
+| Release label/tag `v0.3.0-rc.1` | PREPARED | tag does not exist yet |
+| Full regression suite | VERIFIED | 551 passed, 0 skipped |
+| Wheel build | VERIFIED | `jiminy_engine-0.3.0-py3-none-any.whl` |
+| Clean install | VERIFIED | isolated venv, only `pyyaml`; CLI smoke |
+| Repository hygiene | IMPLEMENTED | `.gitignore` updated; scientific artifacts preserved |
+| Security/privacy audit | PERFORMED | no credentials/internal addresses in candidate contents |
+| OpenCode/Superpowers audit | PERFORMED | external plugins not vendored; plans tracked; local caches ignored |
+| Pre-release audit | DOCUMENTED | `JIMINY_PRE_RELEASE_AUDIT.md` |
+| Commit/tag/push | PENDING AUTHORIZATION | proposed plan in the audit |
+| Large artifact distribution | REVIEW_REQUIRED | figures/reports 19 MB + 20 MB; stale wheel ignored |
+| Absolute-path review | REVIEW_REQUIRED | historical docs/manifests; preserve history |
+| sdist build | NOT PERFORMED | `build` module unavailable |
+| Additional Python versions | NOT TESTED | only 3.10.12 available |
+| Remote CI | NOT OBSERVED | not claimed |

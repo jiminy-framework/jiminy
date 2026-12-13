@@ -1,0 +1,10 @@
+flowchart LR
+  n0["Var: brake"]
+  class n0 causal_variable
+  n1["Var: collision"]
+  class n1 causal_variable
+  n2["Var: obstacle"]
+  class n2 causal_variable
+  n0 -->|"causes"| n1
+  n2 -->|"causes"| n1
+  classDef causal_variable fill:#17becf,stroke:#333;

@@ -1,0 +1,20 @@
+flowchart LR
+  n0["Outcome: F=1"]
+  class n0 outcome
+  n1["Outcome: L=1"]
+  class n1 outcome
+  n2["Outcome: M=1"]
+  class n2 outcome
+  n3["Evid: multiple_causes:agent"]
+  class n3 evidence
+  n4["Evid: decision multiple_causes:decision [VERIFIED]"]
+  class n4 evidence
+  n5["Evid: multiple_causes:event"]
+  class n5 evidence
+  n4 -->|"provenance"| n3
+  n4 -->|"provenance"| n5
+  n4 -->|"provenance"| n0
+  n4 -->|"provenance"| n1
+  n4 -->|"provenance"| n2
+  classDef outcome fill:#bcbd22,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

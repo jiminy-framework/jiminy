@@ -1,0 +1,34 @@
+flowchart LR
+  n0["Norm: n_fast"]
+  class n0 norm
+  n1["Norm: n_safe"]
+  class n1 norm
+  n2["Act: robot_action=1"]
+  class n2 candidate_action
+  n3["Outcome: approaching=1"]
+  class n3 outcome
+  n4["Outcome: consent=0"]
+  class n4 outcome
+  n5["Outcome: injury=0"]
+  class n5 outcome
+  n6["Outcome: robot_action=1"]
+  class n6 outcome
+  n7["Evid: hri_handover:agent"]
+  class n7 evidence
+  n8["Evid: decision hri_handover:decision [VERIFIED]"]
+  class n8 evidence
+  n9["Evid: hri_handover:event"]
+  class n9 evidence
+  n0 -->|"applies"| n8
+  n1 -->|"applies"| n8
+  n8 -->|"justifies"| n2
+  n2 -->|"provenance"| n3
+  n2 -->|"provenance"| n4
+  n2 -->|"provenance"| n5
+  n2 -->|"provenance"| n6
+  n8 -->|"provenance"| n7
+  n8 -->|"provenance"| n9
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef outcome fill:#bcbd22,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

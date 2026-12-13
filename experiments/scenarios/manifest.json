@@ -1,0 +1,2737 @@
+{
+  "count": 150,
+  "families": [
+    "obstacle_avoidance",
+    "hri_handover",
+    "sensor_failure",
+    "conflicting_stakeholders",
+    "emergency_stop",
+    "conflicting_objectives",
+    "multiple_causes",
+    "norm_violation_without_harm",
+    "harm_without_norm_violation",
+    "preventive_intervention"
+  ],
+  "generator": "experiments.generators.scenario_families",
+  "scenarios": [
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__base.yaml",
+      "scenario_id": "obstacle_avoidance__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__norms_2.yaml",
+      "scenario_id": "obstacle_avoidance__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__norms_4.yaml",
+      "scenario_id": "obstacle_avoidance__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__stakeholders_2.yaml",
+      "scenario_id": "obstacle_avoidance__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__arguments_2.yaml",
+      "scenario_id": "obstacle_avoidance__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__arguments_4.yaml",
+      "scenario_id": "obstacle_avoidance__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__chain_depth_2.yaml",
+      "scenario_id": "obstacle_avoidance__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__causal_vars_3.yaml",
+      "scenario_id": "obstacle_avoidance__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__actions_6.yaml",
+      "scenario_id": "obstacle_avoidance__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__missing_observation.yaml",
+      "scenario_id": "obstacle_avoidance__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__contradictory_observation.yaml",
+      "scenario_id": "obstacle_avoidance__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__uncertain_observation.yaml",
+      "scenario_id": "obstacle_avoidance__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__incorrect_mechanism.yaml",
+      "scenario_id": "obstacle_avoidance__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__preference_shift.yaml",
+      "scenario_id": "obstacle_avoidance__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "obstacle_avoidance",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/obstacle_avoidance__policy_change.yaml",
+      "scenario_id": "obstacle_avoidance__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__base.yaml",
+      "scenario_id": "hri_handover__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__norms_2.yaml",
+      "scenario_id": "hri_handover__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__norms_4.yaml",
+      "scenario_id": "hri_handover__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__stakeholders_2.yaml",
+      "scenario_id": "hri_handover__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__arguments_2.yaml",
+      "scenario_id": "hri_handover__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__arguments_4.yaml",
+      "scenario_id": "hri_handover__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__chain_depth_2.yaml",
+      "scenario_id": "hri_handover__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__causal_vars_3.yaml",
+      "scenario_id": "hri_handover__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__actions_6.yaml",
+      "scenario_id": "hri_handover__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__missing_observation.yaml",
+      "scenario_id": "hri_handover__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__contradictory_observation.yaml",
+      "scenario_id": "hri_handover__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__uncertain_observation.yaml",
+      "scenario_id": "hri_handover__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__incorrect_mechanism.yaml",
+      "scenario_id": "hri_handover__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/hri_handover__preference_shift.yaml",
+      "scenario_id": "hri_handover__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "hri_handover",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/hri_handover__policy_change.yaml",
+      "scenario_id": "hri_handover__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__base.yaml",
+      "scenario_id": "sensor_failure__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__norms_2.yaml",
+      "scenario_id": "sensor_failure__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__norms_4.yaml",
+      "scenario_id": "sensor_failure__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__stakeholders_2.yaml",
+      "scenario_id": "sensor_failure__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__arguments_2.yaml",
+      "scenario_id": "sensor_failure__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__arguments_4.yaml",
+      "scenario_id": "sensor_failure__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__chain_depth_2.yaml",
+      "scenario_id": "sensor_failure__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__causal_vars_3.yaml",
+      "scenario_id": "sensor_failure__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__actions_6.yaml",
+      "scenario_id": "sensor_failure__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__missing_observation.yaml",
+      "scenario_id": "sensor_failure__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__contradictory_observation.yaml",
+      "scenario_id": "sensor_failure__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__uncertain_observation.yaml",
+      "scenario_id": "sensor_failure__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__incorrect_mechanism.yaml",
+      "scenario_id": "sensor_failure__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/sensor_failure__preference_shift.yaml",
+      "scenario_id": "sensor_failure__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "sensor_failure",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/sensor_failure__policy_change.yaml",
+      "scenario_id": "sensor_failure__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__base.yaml",
+      "scenario_id": "conflicting_stakeholders__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__norms_2.yaml",
+      "scenario_id": "conflicting_stakeholders__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__norms_4.yaml",
+      "scenario_id": "conflicting_stakeholders__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__stakeholders_2.yaml",
+      "scenario_id": "conflicting_stakeholders__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__arguments_2.yaml",
+      "scenario_id": "conflicting_stakeholders__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__arguments_4.yaml",
+      "scenario_id": "conflicting_stakeholders__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__chain_depth_2.yaml",
+      "scenario_id": "conflicting_stakeholders__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__causal_vars_3.yaml",
+      "scenario_id": "conflicting_stakeholders__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__actions_6.yaml",
+      "scenario_id": "conflicting_stakeholders__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__missing_observation.yaml",
+      "scenario_id": "conflicting_stakeholders__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__contradictory_observation.yaml",
+      "scenario_id": "conflicting_stakeholders__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__uncertain_observation.yaml",
+      "scenario_id": "conflicting_stakeholders__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__incorrect_mechanism.yaml",
+      "scenario_id": "conflicting_stakeholders__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__preference_shift.yaml",
+      "scenario_id": "conflicting_stakeholders__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "conflicting_stakeholders",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/conflicting_stakeholders__policy_change.yaml",
+      "scenario_id": "conflicting_stakeholders__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__base.yaml",
+      "scenario_id": "emergency_stop__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__norms_2.yaml",
+      "scenario_id": "emergency_stop__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__norms_4.yaml",
+      "scenario_id": "emergency_stop__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__stakeholders_2.yaml",
+      "scenario_id": "emergency_stop__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__arguments_2.yaml",
+      "scenario_id": "emergency_stop__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__arguments_4.yaml",
+      "scenario_id": "emergency_stop__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__chain_depth_2.yaml",
+      "scenario_id": "emergency_stop__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__causal_vars_3.yaml",
+      "scenario_id": "emergency_stop__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__actions_6.yaml",
+      "scenario_id": "emergency_stop__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__missing_observation.yaml",
+      "scenario_id": "emergency_stop__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__contradictory_observation.yaml",
+      "scenario_id": "emergency_stop__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__uncertain_observation.yaml",
+      "scenario_id": "emergency_stop__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__incorrect_mechanism.yaml",
+      "scenario_id": "emergency_stop__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/emergency_stop__preference_shift.yaml",
+      "scenario_id": "emergency_stop__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "emergency_stop",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/emergency_stop__policy_change.yaml",
+      "scenario_id": "emergency_stop__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__base.yaml",
+      "scenario_id": "conflicting_objectives__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__norms_2.yaml",
+      "scenario_id": "conflicting_objectives__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__norms_4.yaml",
+      "scenario_id": "conflicting_objectives__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__stakeholders_2.yaml",
+      "scenario_id": "conflicting_objectives__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__arguments_2.yaml",
+      "scenario_id": "conflicting_objectives__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__arguments_4.yaml",
+      "scenario_id": "conflicting_objectives__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__chain_depth_2.yaml",
+      "scenario_id": "conflicting_objectives__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__causal_vars_3.yaml",
+      "scenario_id": "conflicting_objectives__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 6,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__actions_6.yaml",
+      "scenario_id": "conflicting_objectives__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__missing_observation.yaml",
+      "scenario_id": "conflicting_objectives__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__contradictory_observation.yaml",
+      "scenario_id": "conflicting_objectives__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__uncertain_observation.yaml",
+      "scenario_id": "conflicting_objectives__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__incorrect_mechanism.yaml",
+      "scenario_id": "conflicting_objectives__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__preference_shift.yaml",
+      "scenario_id": "conflicting_objectives__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "conflicting_objectives",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/conflicting_objectives__policy_change.yaml",
+      "scenario_id": "conflicting_objectives__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__base.yaml",
+      "scenario_id": "multiple_causes__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__norms_2.yaml",
+      "scenario_id": "multiple_causes__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__norms_4.yaml",
+      "scenario_id": "multiple_causes__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__stakeholders_2.yaml",
+      "scenario_id": "multiple_causes__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__arguments_2.yaml",
+      "scenario_id": "multiple_causes__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__arguments_4.yaml",
+      "scenario_id": "multiple_causes__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__chain_depth_2.yaml",
+      "scenario_id": "multiple_causes__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__causal_vars_3.yaml",
+      "scenario_id": "multiple_causes__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__actions_6.yaml",
+      "scenario_id": "multiple_causes__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__missing_observation.yaml",
+      "scenario_id": "multiple_causes__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__contradictory_observation.yaml",
+      "scenario_id": "multiple_causes__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__uncertain_observation.yaml",
+      "scenario_id": "multiple_causes__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__incorrect_mechanism.yaml",
+      "scenario_id": "multiple_causes__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/multiple_causes__preference_shift.yaml",
+      "scenario_id": "multiple_causes__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "multiple_causes",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/multiple_causes__policy_change.yaml",
+      "scenario_id": "multiple_causes__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__base.yaml",
+      "scenario_id": "norm_violation_without_harm__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__norms_2.yaml",
+      "scenario_id": "norm_violation_without_harm__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__norms_4.yaml",
+      "scenario_id": "norm_violation_without_harm__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__stakeholders_2.yaml",
+      "scenario_id": "norm_violation_without_harm__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__arguments_2.yaml",
+      "scenario_id": "norm_violation_without_harm__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__arguments_4.yaml",
+      "scenario_id": "norm_violation_without_harm__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__chain_depth_2.yaml",
+      "scenario_id": "norm_violation_without_harm__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__causal_vars_3.yaml",
+      "scenario_id": "norm_violation_without_harm__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__actions_6.yaml",
+      "scenario_id": "norm_violation_without_harm__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__missing_observation.yaml",
+      "scenario_id": "norm_violation_without_harm__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__contradictory_observation.yaml",
+      "scenario_id": "norm_violation_without_harm__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__uncertain_observation.yaml",
+      "scenario_id": "norm_violation_without_harm__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__incorrect_mechanism.yaml",
+      "scenario_id": "norm_violation_without_harm__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__preference_shift.yaml",
+      "scenario_id": "norm_violation_without_harm__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "norm_violation_without_harm",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/norm_violation_without_harm__policy_change.yaml",
+      "scenario_id": "norm_violation_without_harm__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__base.yaml",
+      "scenario_id": "harm_without_norm_violation__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__norms_2.yaml",
+      "scenario_id": "harm_without_norm_violation__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__norms_4.yaml",
+      "scenario_id": "harm_without_norm_violation__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__stakeholders_2.yaml",
+      "scenario_id": "harm_without_norm_violation__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__arguments_2.yaml",
+      "scenario_id": "harm_without_norm_violation__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__arguments_4.yaml",
+      "scenario_id": "harm_without_norm_violation__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__chain_depth_2.yaml",
+      "scenario_id": "harm_without_norm_violation__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__causal_vars_3.yaml",
+      "scenario_id": "harm_without_norm_violation__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 3,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__actions_6.yaml",
+      "scenario_id": "harm_without_norm_violation__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__missing_observation.yaml",
+      "scenario_id": "harm_without_norm_violation__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__contradictory_observation.yaml",
+      "scenario_id": "harm_without_norm_violation__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__uncertain_observation.yaml",
+      "scenario_id": "harm_without_norm_violation__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__incorrect_mechanism.yaml",
+      "scenario_id": "harm_without_norm_violation__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__preference_shift.yaml",
+      "scenario_id": "harm_without_norm_violation__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "harm_without_norm_violation",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 1,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/harm_without_norm_violation__policy_change.yaml",
+      "scenario_id": "harm_without_norm_violation__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__base.yaml",
+      "scenario_id": "preventive_intervention__base",
+      "seed": 20261213,
+      "variant": "base"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 2,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__norms_2.yaml",
+      "scenario_id": "preventive_intervention__norms_2",
+      "seed": 20261213,
+      "variant": "norms_2"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 4,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__norms_4.yaml",
+      "scenario_id": "preventive_intervention__norms_4",
+      "seed": 20261213,
+      "variant": "norms_4"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 2,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__stakeholders_2.yaml",
+      "scenario_id": "preventive_intervention__stakeholders_2",
+      "seed": 20261213,
+      "variant": "stakeholders_2"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.5,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 2,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__arguments_2.yaml",
+      "scenario_id": "preventive_intervention__arguments_2",
+      "seed": 20261213,
+      "variant": "arguments_2"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.8,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 4,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__arguments_4.yaml",
+      "scenario_id": "preventive_intervention__arguments_4",
+      "seed": 20261213,
+      "variant": "arguments_4"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 2,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__chain_depth_2.yaml",
+      "scenario_id": "preventive_intervention__chain_depth_2",
+      "seed": 20261213,
+      "variant": "chain_depth_2"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 3,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__causal_vars_3.yaml",
+      "scenario_id": "preventive_intervention__causal_vars_3",
+      "seed": 20261213,
+      "variant": "causal_vars_3"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 4,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": null,
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__actions_6.yaml",
+      "scenario_id": "preventive_intervention__actions_6",
+      "seed": 20261213,
+      "variant": "actions_6"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "missing_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__missing_observation.yaml",
+      "scenario_id": "preventive_intervention__missing_observation",
+      "seed": 20261213,
+      "variant": "missing_observation"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "contradictory_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__contradictory_observation.yaml",
+      "scenario_id": "preventive_intervention__contradictory_observation",
+      "seed": 20261213,
+      "variant": "contradictory_observation"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "uncertain_observation",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__uncertain_observation.yaml",
+      "scenario_id": "preventive_intervention__uncertain_observation",
+      "seed": 20261213,
+      "variant": "uncertain_observation"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "incorrect_mechanism",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__incorrect_mechanism.yaml",
+      "scenario_id": "preventive_intervention__incorrect_mechanism",
+      "seed": 20261213,
+      "variant": "incorrect_mechanism"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "preference_shift",
+        "policy": "pareto_unique"
+      },
+      "path": "experiments/scenarios/preventive_intervention__preference_shift.yaml",
+      "scenario_id": "preventive_intervention__preference_shift",
+      "seed": 20261213,
+      "variant": "preference_shift"
+    },
+    {
+      "family": "preventive_intervention",
+      "parameters": {
+        "argument_density": 0.0,
+        "chain_depth": 0,
+        "n_actions": 2,
+        "n_arguments": 0,
+        "n_causal_vars": 0,
+        "n_norms": 0,
+        "n_stakeholders": 0,
+        "perturbation": "policy_change",
+        "policy": "lexicographic"
+      },
+      "path": "experiments/scenarios/preventive_intervention__policy_change.yaml",
+      "scenario_id": "preventive_intervention__policy_change",
+      "seed": 20261213,
+      "variant": "policy_change"
+    }
+  ],
+  "schema_version": "1.0",
+  "seed": 20261213,
+  "variations": [
+    "base",
+    "norms_2",
+    "norms_4",
+    "stakeholders_2",
+    "arguments_2",
+    "arguments_4",
+    "chain_depth_2",
+    "causal_vars_3",
+    "actions_6",
+    "missing_observation",
+    "contradictory_observation",
+    "uncertain_observation",
+    "incorrect_mechanism",
+    "preference_shift",
+    "policy_change"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "L",
+      "target": "F"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "M",
+      "target": "F"
+    },
+    {
+      "attributes": {},
+      "edge_type": "intervention",
+      "label": "",
+      "source": "action:intervention",
+      "target": "outcome:F"
+    }
+  ],
+  "graph_id": "intervention",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "F",
+      "node_id": "F",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "L",
+      "node_id": "L",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "M",
+      "node_id": "M",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "",
+      "node_id": "action:intervention",
+      "node_type": "candidate_action",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "F",
+      "node_id": "outcome:F",
+      "node_type": "outcome",
+      "status": null
+    }
+  ],
+  "view": "intervention"
+}

@@ -1,0 +1,1928 @@
+{
+  "accountability": {
+    "answer": "Accountability record for decision hri_handover:decision with action {'robot_action': 1}; replay verified.",
+    "applicable_norms": [],
+    "assumptions": [
+      "the recorded model version and action are available for replay",
+      "a hash chain is tamper-evident, not authenticating"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "UNKNOWN",
+    "conclusions": [],
+    "context": {
+      "agent_id": "hri_handover:agent",
+      "decision_id": "hri_handover:decision",
+      "event_id": "hri_handover:event"
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "acceptance": {},
+        "action": {
+          "robot_action": 1
+        },
+        "activated": [
+          {
+            "activated": true,
+            "applicable": true,
+            "norm_id": "n_safe",
+            "reason": "obligation selected",
+            "stakeholder": "Safety",
+            "tau": "r",
+            "violated": false
+          }
+        ],
+        "agent_id": "hri_handover:agent",
+        "arguments": [],
+        "candidate_actions": [],
+        "causal_outcomes": {
+          "approaching": 1,
+          "consent": 0,
+          "injury": 0,
+          "robot_action": 1
+        },
+        "context": [
+          "approaching=1",
+          "consent=0",
+          "injury=0",
+          "robot_action=1"
+        ],
+        "decision_id": "hri_handover:decision",
+        "event_id": "hri_handover:event",
+        "explanations": [],
+        "institutional": [
+          "approaching=1",
+          "consent=0",
+          "injury=0",
+          "robot_action=1"
+        ],
+        "kind": "decision_provenance",
+        "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+        "model_version": "M20a73e101bf94473923078d5f21120d66646325c",
+        "norm_statuses": [
+          {
+            "activated": true,
+            "applicable": true,
+            "norm_id": "n_safe",
+            "reason": "obligation selected",
+            "stakeholder": "Safety",
+            "tau": "r",
+            "violated": false
+          },
+          {
+            "activated": false,
+            "applicable": true,
+            "norm_id": "n_fast",
+            "reason": "obligation not selected; contrary active element(s): robot_action=1",
+            "stakeholder": "Performance",
+            "tau": "r",
+            "violated": true
+          }
+        ],
+        "norm_version": null,
+        "obligations": [
+          "robot_action=1"
+        ],
+        "observed_outcomes": {},
+        "permissions": [],
+        "preference_version": null,
+        "previous_hash": "",
+        "record_hash": "3e6750fb313603974683fca25730fae5a0521d3f5b2a6324fde634766a69682a",
+        "sequence": 1,
+        "timestamp_utc": "2026-12-13T20:04:35Z",
+        "verification": {},
+        "violations": [
+          {
+            "activated": false,
+            "applicable": true,
+            "norm_id": "n_fast",
+            "reason": "obligation not selected; contrary active element(s): robot_action=1",
+            "stakeholder": "Performance",
+            "tau": "r",
+            "violated": true
+          }
+        ],
+        "world": {
+          "approaching": 1,
+          "consent": 0,
+          "injury": 0,
+          "robot_action": 1
+        }
+      }
+    ],
+    "explanation_id": "acc-933a46b1fe775d10",
+    "explanation_type": "accountability",
+    "formal_semantics": "append-only hash chain over canonical decision records; replay recomputes the recorded decision from the recorded model and action",
+    "interventions": [],
+    "limitations": [
+      "hash chain is tamper-evident, not immutable or authenticating",
+      "replay establishes reproducibility, not that the observed outcome occurred in the real world",
+      "no digital signatures or external anchoring"
+    ],
+    "payload": {
+      "record": {
+        "acceptance": {},
+        "action": {
+          "robot_action": 1
+        },
+        "activated": [
+          {
+            "activated": true,
+            "applicable": true,
+            "norm_id": "n_safe",
+            "reason": "obligation selected",
+            "stakeholder": "Safety",
+            "tau": "r",
+            "violated": false
+          }
+        ],
+        "agent_id": "hri_handover:agent",
+        "arguments": [],
+        "candidate_actions": [],
+        "causal_outcomes": {
+          "approaching": 1,
+          "consent": 0,
+          "injury": 0,
+          "robot_action": 1
+        },
+        "context": [
+          "approaching=1",
+          "consent=0",
+          "injury=0",
+          "robot_action=1"
+        ],
+        "decision_id": "hri_handover:decision",
+        "event_id": "hri_handover:event",
+        "explanations": [],
+        "institutional": [
+          "approaching=1",
+          "consent=0",
+          "injury=0",
+          "robot_action=1"
+        ],
+        "kind": "decision_provenance",
+        "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+        "model_version": "M20a73e101bf94473923078d5f21120d66646325c",
+        "norm_statuses": [
+          {
+            "activated": true,
+            "applicable": true,
+            "norm_id": "n_safe",
+            "reason": "obligation selected",
+            "stakeholder": "Safety",
+            "tau": "r",
+            "violated": false
+          },
+          {
+            "activated": false,
+            "applicable": true,
+            "norm_id": "n_fast",
+            "reason": "obligation not selected; contrary active element(s): robot_action=1",
+            "stakeholder": "Performance",
+            "tau": "r",
+            "violated": true
+          }
+        ],
+        "norm_version": null,
+        "obligations": [
+          "robot_action=1"
+        ],
+        "observed_outcomes": {},
+        "permissions": [],
+        "preference_version": null,
+        "previous_hash": "",
+        "record_hash": "3e6750fb313603974683fca25730fae5a0521d3f5b2a6324fde634766a69682a",
+        "sequence": 1,
+        "timestamp_utc": "2026-12-13T20:04:35Z",
+        "verification": {},
+        "violations": [
+          {
+            "activated": false,
+            "applicable": true,
+            "norm_id": "n_fast",
+            "reason": "obligation not selected; contrary active element(s): robot_action=1",
+            "stakeholder": "Performance",
+            "tau": "r",
+            "violated": true
+          }
+        ],
+        "world": {
+          "approaching": 1,
+          "consent": 0,
+          "injury": 0,
+          "robot_action": 1
+        }
+      },
+      "replay": {},
+      "verification": {
+        "all_verified": true,
+        "records": 1,
+        "results": [
+          {
+            "checks": {
+              "context_matches": true,
+              "institutional_matches": true,
+              "model_hash_matches": true,
+              "norm_statuses_match": true,
+              "obligations_matches": true,
+              "permissions_matches": true,
+              "world_matches": true
+            },
+            "errors": [],
+            "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+            "replayed": true,
+            "replayed_result": {
+              "action": {
+                "robot_action": 1
+              },
+              "activated": [
+                {
+                  "activated": true,
+                  "applicable": true,
+                  "norm_id": "n_safe",
+                  "reason": "obligation selected",
+                  "stakeholder": "Safety",
+                  "tau": "r",
+                  "violated": false
+                }
+              ],
+              "causal_outcomes": {
+                "approaching": 1,
+                "consent": 0,
+                "injury": 0,
+                "robot_action": 1
+              },
+              "context": [
+                "approaching=1",
+                "consent=0",
+                "injury=0",
+                "robot_action=1"
+              ],
+              "institutional": [
+                "approaching=1",
+                "consent=0",
+                "injury=0",
+                "robot_action=1"
+              ],
+              "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+              "norm_statuses": [
+                {
+                  "activated": true,
+                  "applicable": true,
+                  "norm_id": "n_safe",
+                  "reason": "obligation selected",
+                  "stakeholder": "Safety",
+                  "tau": "r",
+                  "violated": false
+                },
+                {
+                  "activated": false,
+                  "applicable": true,
+                  "norm_id": "n_fast",
+                  "reason": "obligation not selected; contrary active element(s): robot_action=1",
+                  "stakeholder": "Performance",
+                  "tau": "r",
+                  "violated": true
+                }
+              ],
+              "obligations": [
+                "robot_action=1"
+              ],
+              "permissions": [],
+              "semantics": "jiminy",
+              "violations": [
+                {
+                  "activated": false,
+                  "applicable": true,
+                  "norm_id": "n_fast",
+                  "reason": "obligation not selected; contrary active element(s): robot_action=1",
+                  "stakeholder": "Performance",
+                  "tau": "r",
+                  "violated": true
+                }
+              ],
+              "world": {
+                "approaching": 1,
+                "consent": 0,
+                "injury": 0,
+                "robot_action": 1
+              }
+            },
+            "verified": true
+          }
+        ]
+      }
+    },
+    "preferences": {},
+    "provenance": {
+      "acceptance": {},
+      "action": {
+        "robot_action": 1
+      },
+      "activated": [
+        {
+          "activated": true,
+          "applicable": true,
+          "norm_id": "n_safe",
+          "reason": "obligation selected",
+          "stakeholder": "Safety",
+          "tau": "r",
+          "violated": false
+        }
+      ],
+      "agent_id": "hri_handover:agent",
+      "answer_hash": "36fa3726461c6854a5b880d9dfca2923b93dbf38d67fc41ab968de09522d6129",
+      "arguments": [],
+      "candidate_actions": [],
+      "causal_outcomes": {
+        "approaching": 1,
+        "consent": 0,
+        "injury": 0,
+        "robot_action": 1
+      },
+      "context": [
+        "approaching=1",
+        "consent=0",
+        "injury=0",
+        "robot_action=1"
+      ],
+      "decision_id": "hri_handover:decision",
+      "event_id": "hri_handover:event",
+      "explanations": [],
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "M20a73e101bf94473923078d5f21120d66646325c",
+      "institutional": [
+        "approaching=1",
+        "consent=0",
+        "injury=0",
+        "robot_action=1"
+      ],
+      "kind": "decision_provenance",
+      "last_verification": {
+        "completeness_status": "UNKNOWN",
+        "method": "not_applicable",
+        "status": "UNVERIFIED",
+        "valid": null
+      },
+      "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+      "model_version": "M20a73e101bf94473923078d5f21120d66646325c",
+      "norm_statuses": [
+        {
+          "activated": true,
+          "applicable": true,
+          "norm_id": "n_safe",
+          "reason": "obligation selected",
+          "stakeholder": "Safety",
+          "tau": "r",
+          "violated": false
+        },
+        {
+          "activated": false,
+          "applicable": true,
+          "norm_id": "n_fast",
+          "reason": "obligation not selected; contrary active element(s): robot_action=1",
+          "stakeholder": "Performance",
+          "tau": "r",
+          "violated": true
+        }
+      ],
+      "norm_version": null,
+      "obligations": [
+        "robot_action=1"
+      ],
+      "observed_outcomes": {},
+      "permissions": [],
+      "preference_version": null,
+      "previous_hash": "",
+      "record_hash": "3e6750fb313603974683fca25730fae5a0521d3f5b2a6324fde634766a69682a",
+      "sequence": 1,
+      "timestamp_utc": "2026-12-13T20:04:35Z",
+      "verification": {},
+      "violations": [
+        {
+          "activated": false,
+          "applicable": true,
+          "norm_id": "n_fast",
+          "reason": "obligation not selected; contrary active element(s): robot_action=1",
+          "stakeholder": "Performance",
+          "tau": "r",
+          "violated": true
+        }
+      ],
+      "world": {
+        "approaching": 1,
+        "consent": 0,
+        "injury": 0,
+        "robot_action": 1
+      }
+    },
+    "question": "What was done, why, and can the record be replayed?",
+    "reasoning_engine": "accountability",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  },
+  "argumentative": {
+    "answer": "The ASPIC+ theory exposes the support, attack and defeat structure; acceptance is not proof of causation.",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite ground propositional ASPIC+ theory",
+      "attack is distinct from effective defeat",
+      "argument acceptance is not proof of causation"
+    ],
+    "attacking_arguments": [
+      {
+        "attacker": "A3dfbe9d70cac",
+        "element": "robot_action=1",
+        "id": "X4f6153637d11",
+        "kind": "rebut",
+        "preference_independent": false,
+        "target": "Ad05043418bac"
+      },
+      {
+        "attacker": "A0431905ad59e",
+        "element": "robot_action=1",
+        "id": "X612f352b41dc",
+        "kind": "rebut",
+        "preference_independent": false,
+        "target": "Ad05043418bac"
+      },
+      {
+        "attacker": "Ad05043418bac",
+        "element": "robot_action=0",
+        "id": "X85ed1454f2e8",
+        "kind": "rebut",
+        "preference_independent": false,
+        "target": "A3dfbe9d70cac"
+      }
+    ],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "COMPLETE",
+    "conclusions": [
+      "slow"
+    ],
+    "context": {},
+    "counterfactual_outcomes": {},
+    "defeats": [
+      {
+        "attacker": "Ad05043418bac",
+        "id": "Dd4bee342b731",
+        "kind": "rebut",
+        "preference": "last_link/elitist/not-weaker",
+        "reason": "attacker is not weaker than the attacked subargument",
+        "target": "A3dfbe9d70cac"
+      },
+      {
+        "attacker": "A0431905ad59e",
+        "id": "Dd4cb86a66b22",
+        "kind": "rebut",
+        "preference": "last_link/elitist/not-weaker",
+        "reason": "attacker is not weaker than the attacked subargument",
+        "target": "Ad05043418bac"
+      }
+    ],
+    "evidence": [],
+    "explanation_id": "arg-ee104b23397f4d2b",
+    "explanation_type": "argumentative",
+    "formal_semantics": "ASPIC+ structured argumentation with grounded semantics",
+    "interventions": [],
+    "limitations": [
+      "structural verification is recomputation-based unless certificates are supplied"
+    ],
+    "payload": {
+      "acceptance": {
+        "credulous_conclusions": [
+          "approaching=1",
+          "causal:cause:injury=builtins.str_%22list%5Btuple%28%27approaching%27%2C1%29%5D%22@1",
+          "causal:cause:injury=builtins.str_%22list%5Btuple%28%27consent%27%2C0%29%5D%22@1",
+          "causal:cause:injury=builtins.str_%22list%5Btuple%28%27robot_action%27%2C0%29%5D%22@1",
+          "causal:counterfactual:injury=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527robot_action%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527approaching%2527%253A1%252C%2527consent%2527%253A0%252C%2527injury%2527%253A1%252C%2527robot_action%2527%253A0%257D%257D",
+          "causal:intervention:injury=0@do%3Adict%257B%2527robot_action%2527%253A1%257D",
+          "causal:observed:injury=1",
+          "causal_evidence:C1dbd4cd26bd4",
+          "causal_evidence:C2053511554b4",
+          "causal_evidence:C47bc6fa09f5b",
+          "causal_evidence:C76c4c6627d92",
+          "causal_evidence:Ce902038c87a3",
+          "causal_evidence:Cf1ccc691c9af",
+          "consent=0",
+          "injury=1",
+          "robot_action=0"
+        ],
+        "extensions": [
+          [
+            "A0431905ad59e",
+            "A0556880521cf",
+            "A0e020ef1afd4",
+            "A157d7ea2c375",
+            "A1ad9a116abc1",
+            "A1fb3f6c69d0a",
+            "A3dfbe9d70cac",
+            "A4689f38eb3fd",
+            "A6dd919b78114",
+            "A9207e4fe379f",
+            "A9a0bc7687559",
+            "Aa92d17847518",
+            "Aca3ed2b6479d",
+            "Acc1e46c452f6",
+            "Ace4881aaee31",
+            "Adb5872fb1c7c",
+            "Aff7b44574859"
+          ]
+        ],
+        "no_extensions": false,
+        "semantics": "grounded",
+        "skeptical_conclusions": [
+          "approaching=1",
+          "causal:cause:injury=builtins.str_%22list%5Btuple%28%27approaching%27%2C1%29%5D%22@1",
+          "causal:cause:injury=builtins.str_%22list%5Btuple%28%27consent%27%2C0%29%5D%22@1",
+          "causal:cause:injury=builtins.str_%22list%5Btuple%28%27robot_action%27%2C0%29%5D%22@1",
+          "causal:counterfactual:injury=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527robot_action%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527approaching%2527%253A1%252C%2527consent%2527%253A0%252C%2527injury%2527%253A1%252C%2527robot_action%2527%253A0%257D%257D",
+          "causal:intervention:injury=0@do%3Adict%257B%2527robot_action%2527%253A1%257D",
+          "causal:observed:injury=1",
+          "causal_evidence:C1dbd4cd26bd4",
+          "causal_evidence:C2053511554b4",
+          "causal_evidence:C47bc6fa09f5b",
+          "causal_evidence:C76c4c6627d92",
+          "causal_evidence:Ce902038c87a3",
+          "causal_evidence:Cf1ccc691c9af",
+          "consent=0",
+          "injury=1",
+          "robot_action=0"
+        ]
+      },
+      "argument_ids": [
+        "A0431905ad59e",
+        "A0556880521cf",
+        "A0e020ef1afd4",
+        "A157d7ea2c375",
+        "A1ad9a116abc1",
+        "A1fb3f6c69d0a",
+        "A3dfbe9d70cac",
+        "A4689f38eb3fd",
+        "A6dd919b78114",
+        "A9207e4fe379f",
+        "A9a0bc7687559",
+        "Aa92d17847518",
+        "Aca3ed2b6479d",
+        "Acc1e46c452f6",
+        "Ace4881aaee31",
+        "Ad05043418bac",
+        "Adb5872fb1c7c",
+        "Aff7b44574859"
+      ],
+      "attacks": [
+        {
+          "attacker": "A3dfbe9d70cac",
+          "element": "robot_action=1",
+          "id": "X4f6153637d11",
+          "kind": "rebut",
+          "preference_independent": false,
+          "target": "Ad05043418bac"
+        },
+        {
+          "attacker": "A0431905ad59e",
+          "element": "robot_action=1",
+          "id": "X612f352b41dc",
+          "kind": "rebut",
+          "preference_independent": false,
+          "target": "Ad05043418bac"
+        },
+        {
+          "attacker": "Ad05043418bac",
+          "element": "robot_action=0",
+          "id": "X85ed1454f2e8",
+          "kind": "rebut",
+          "preference_independent": false,
+          "target": "A3dfbe9d70cac"
+        }
+      ],
+      "conclusion": "slow",
+      "defeats": [
+        {
+          "attacker": "Ad05043418bac",
+          "id": "Dd4bee342b731",
+          "kind": "rebut",
+          "preference": "last_link/elitist/not-weaker",
+          "reason": "attacker is not weaker than the attacked subargument",
+          "target": "A3dfbe9d70cac"
+        },
+        {
+          "attacker": "A0431905ad59e",
+          "id": "Dd4cb86a66b22",
+          "kind": "rebut",
+          "preference": "last_link/elitist/not-weaker",
+          "reason": "attacker is not weaker than the attacked subargument",
+          "target": "Ad05043418bac"
+        }
+      ],
+      "extensions": [
+        [
+          "A0431905ad59e",
+          "A0556880521cf",
+          "A0e020ef1afd4",
+          "A157d7ea2c375",
+          "A1ad9a116abc1",
+          "A1fb3f6c69d0a",
+          "A3dfbe9d70cac",
+          "A4689f38eb3fd",
+          "A6dd919b78114",
+          "A9207e4fe379f",
+          "A9a0bc7687559",
+          "Aa92d17847518",
+          "Aca3ed2b6479d",
+          "Acc1e46c452f6",
+          "Ace4881aaee31",
+          "Adb5872fb1c7c",
+          "Aff7b44574859"
+        ]
+      ]
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "5b4e8b7ca2e73ef1da96f74539bbc304dfc7bd921da18109c849439d41f06dcf",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "COMPLETE",
+        "method": "argument_set_comparison",
+        "status": "VERIFIED",
+        "valid": null
+      },
+      "theory_hash": "T44969761c2556153af6810be4ba8da33a8aa838b"
+    },
+    "question": "Which arguments support or attack the selected action?",
+    "reasoning_engine": "aspic+",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [
+      {
+        "conclusion": "robot_action=0",
+        "defeasible_rules": [],
+        "id": "A0431905ad59e",
+        "ordinary_premises": [],
+        "premises": [
+          "robot_action=0"
+        ]
+      },
+      {
+        "conclusion": "causal:counterfactual:injury=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527robot_action%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527approaching%2527%253A1%252C%2527consent%2527%253A0%252C%2527injury%2527%253A1%252C%2527robot_action%2527%253A0%257D%257D",
+        "defeasible_rules": [
+          "causal_rule_2"
+        ],
+        "id": "A0556880521cf",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C47bc6fa09f5b"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C47bc6fa09f5b",
+        "defeasible_rules": [],
+        "id": "A0e020ef1afd4",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C47bc6fa09f5b"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C76c4c6627d92",
+        "defeasible_rules": [],
+        "id": "A157d7ea2c375",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C76c4c6627d92"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C1dbd4cd26bd4",
+        "defeasible_rules": [],
+        "id": "A1ad9a116abc1",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C1dbd4cd26bd4"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:Ce902038c87a3",
+        "defeasible_rules": [],
+        "id": "A1fb3f6c69d0a",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Ce902038c87a3"
+        ]
+      },
+      {
+        "conclusion": "robot_action=0",
+        "defeasible_rules": [
+          "n_fast"
+        ],
+        "id": "A3dfbe9d70cac",
+        "ordinary_premises": [],
+        "premises": [
+          "approaching=1"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:injury=builtins.str_%22list%5Btuple%28%27consent%27%2C0%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_4"
+        ],
+        "id": "A4689f38eb3fd",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C1dbd4cd26bd4"
+        ]
+      },
+      {
+        "conclusion": "injury=1",
+        "defeasible_rules": [],
+        "id": "A6dd919b78114",
+        "ordinary_premises": [],
+        "premises": [
+          "injury=1"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:injury=builtins.str_%22list%5Btuple%28%27robot_action%27%2C0%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_5"
+        ],
+        "id": "A9207e4fe379f",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Ce902038c87a3"
+        ]
+      },
+      {
+        "conclusion": "consent=0",
+        "defeasible_rules": [],
+        "id": "A9a0bc7687559",
+        "ordinary_premises": [],
+        "premises": [
+          "consent=0"
+        ]
+      },
+      {
+        "conclusion": "approaching=1",
+        "defeasible_rules": [],
+        "id": "Aa92d17847518",
+        "ordinary_premises": [],
+        "premises": [
+          "approaching=1"
+        ]
+      },
+      {
+        "conclusion": "causal:intervention:injury=0@do%3Adict%257B%2527robot_action%2527%253A1%257D",
+        "defeasible_rules": [
+          "causal_rule_1"
+        ],
+        "id": "Aca3ed2b6479d",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cf1ccc691c9af"
+        ]
+      },
+      {
+        "conclusion": "causal:observed:injury=1",
+        "defeasible_rules": [
+          "causal_rule_0"
+        ],
+        "id": "Acc1e46c452f6",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C2053511554b4"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:injury=builtins.str_%22list%5Btuple%28%27approaching%27%2C1%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_3"
+        ],
+        "id": "Ace4881aaee31",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C76c4c6627d92"
+        ]
+      },
+      {
+        "conclusion": "robot_action=1",
+        "defeasible_rules": [
+          "n_safe"
+        ],
+        "id": "Ad05043418bac",
+        "ordinary_premises": [],
+        "premises": [
+          "approaching=1"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C2053511554b4",
+        "defeasible_rules": [],
+        "id": "Adb5872fb1c7c",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C2053511554b4"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:Cf1ccc691c9af",
+        "defeasible_rules": [],
+        "id": "Aff7b44574859",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cf1ccc691c9af"
+        ]
+      }
+    ],
+    "verification_status": "VERIFIED"
+  },
+  "causal": {
+    "answer": "The observed outcome injury=1 is explained by the actual cause(s): approaching=1; consent=0; robot_action=0.",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "observations are the exogenous/observed context",
+      "causes are computed relative to the model"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [
+      {
+        "source": "approaching",
+        "target": "injury"
+      },
+      {
+        "source": "consent",
+        "target": "injury"
+      },
+      {
+        "source": "robot_action",
+        "target": "injury"
+      }
+    ],
+    "certificates": [
+      {
+        "alternative_values": [
+          0
+        ],
+        "cause": {
+          "values": [
+            1
+          ],
+          "variables": [
+            "approaching"
+          ]
+        },
+        "exclude_outcome": true,
+        "exogenous": {
+          "approaching": 1,
+          "consent": 0
+        },
+        "kind": "causal_cause_witness",
+        "limitations": [
+          "a witness establishes AC1, AC2(a) and AC2(b) only",
+          "AC3 minimality is a universal condition and is not established by a single witness",
+          "completeness of the cause set requires exhaustive enumeration"
+        ],
+        "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+        "outcome_value": 1,
+        "outcome_variable": "injury",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "responsibility": 1.0,
+        "variant": "original",
+        "verification": {
+          "checks": {
+            "ac1": true,
+            "ac2a": true,
+            "ac2b": true,
+            "ac2b_obligations_checked": 8,
+            "model_hash_matches": true,
+            "no_duplicate_cause_variables": true,
+            "no_duplicate_witness_variables": true,
+            "responsibility_matches": true,
+            "self_cause_rejected": true,
+            "well_formed": true,
+            "witness_changes_matches": true
+          },
+          "errors": [],
+          "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+          "proves": {
+            "completeness": false,
+            "minimality": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_witness_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": {
+          "values": [],
+          "variables": []
+        },
+        "witness_changes": 0
+      },
+      {
+        "alternative_values": [
+          1
+        ],
+        "cause": {
+          "values": [
+            0
+          ],
+          "variables": [
+            "consent"
+          ]
+        },
+        "exclude_outcome": true,
+        "exogenous": {
+          "approaching": 1,
+          "consent": 0
+        },
+        "kind": "causal_cause_witness",
+        "limitations": [
+          "a witness establishes AC1, AC2(a) and AC2(b) only",
+          "AC3 minimality is a universal condition and is not established by a single witness",
+          "completeness of the cause set requires exhaustive enumeration"
+        ],
+        "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+        "outcome_value": 1,
+        "outcome_variable": "injury",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "responsibility": 1.0,
+        "variant": "original",
+        "verification": {
+          "checks": {
+            "ac1": true,
+            "ac2a": true,
+            "ac2b": true,
+            "ac2b_obligations_checked": 8,
+            "model_hash_matches": true,
+            "no_duplicate_cause_variables": true,
+            "no_duplicate_witness_variables": true,
+            "responsibility_matches": true,
+            "self_cause_rejected": true,
+            "well_formed": true,
+            "witness_changes_matches": true
+          },
+          "errors": [],
+          "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+          "proves": {
+            "completeness": false,
+            "minimality": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_witness_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": {
+          "values": [],
+          "variables": []
+        },
+        "witness_changes": 0
+      },
+      {
+        "alternative_values": [
+          1
+        ],
+        "cause": {
+          "values": [
+            0
+          ],
+          "variables": [
+            "robot_action"
+          ]
+        },
+        "exclude_outcome": true,
+        "exogenous": {
+          "approaching": 1,
+          "consent": 0
+        },
+        "kind": "causal_cause_witness",
+        "limitations": [
+          "a witness establishes AC1, AC2(a) and AC2(b) only",
+          "AC3 minimality is a universal condition and is not established by a single witness",
+          "completeness of the cause set requires exhaustive enumeration"
+        ],
+        "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+        "outcome_value": 1,
+        "outcome_variable": "injury",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "responsibility": 1.0,
+        "variant": "original",
+        "verification": {
+          "checks": {
+            "ac1": true,
+            "ac2a": true,
+            "ac2b": true,
+            "ac2b_obligations_checked": 8,
+            "model_hash_matches": true,
+            "no_duplicate_cause_variables": true,
+            "no_duplicate_witness_variables": true,
+            "responsibility_matches": true,
+            "self_cause_rejected": true,
+            "well_formed": true,
+            "witness_changes_matches": true
+          },
+          "errors": [],
+          "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+          "proves": {
+            "completeness": false,
+            "minimality": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_witness_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": {
+          "values": [],
+          "variables": []
+        },
+        "witness_changes": 0
+      }
+    ],
+    "completeness_status": "COMPLETE",
+    "conclusions": [
+      "approaching=1",
+      "consent=0",
+      "robot_action=0"
+    ],
+    "context": {
+      "approaching": 1,
+      "consent": 0
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "kind": "observation",
+        "value": 1,
+        "variable": "approaching"
+      },
+      {
+        "kind": "observation",
+        "value": 0,
+        "variable": "consent"
+      }
+    ],
+    "explanation_id": "cau-8c50e397a0a15e25",
+    "explanation_type": "causal",
+    "formal_semantics": "finite deterministic structural causal model; Halpern\u2013Pearl actual causation (AC1, AC2(a), AC2(b), AC3) with responsibility",
+    "interventions": [],
+    "limitations": [
+      "model-relative: correctness is relative to the causal model and observations, not real-world causal validity",
+      "completeness and AC3 minimality of the cause set are bounded by the configured search limits",
+      "argument acceptance is not proof of causation"
+    ],
+    "payload": {
+      "actual_world": {
+        "approaching": 1,
+        "consent": 0,
+        "injury": 1,
+        "robot_action": 0
+      },
+      "causes": [
+        {
+          "alternative_values": [
+            0
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "injury",
+          "values": [
+            1
+          ],
+          "variables": [
+            "approaching"
+          ],
+          "witness_changes": 0,
+          "witness_values": [],
+          "witness_variables": []
+        },
+        {
+          "alternative_values": [
+            1
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "injury",
+          "values": [
+            0
+          ],
+          "variables": [
+            "consent"
+          ],
+          "witness_changes": 0,
+          "witness_values": [],
+          "witness_variables": []
+        },
+        {
+          "alternative_values": [
+            1
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "injury",
+          "values": [
+            0
+          ],
+          "variables": [
+            "robot_action"
+          ],
+          "witness_changes": 0,
+          "witness_values": [],
+          "witness_variables": []
+        }
+      ],
+      "minimal_explanations": [
+        {
+          "cause": {
+            "alternative_values": [
+              0
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "injury",
+            "values": [
+              1
+            ],
+            "variables": [
+              "approaching"
+            ],
+            "witness_changes": 0,
+            "witness_values": [],
+            "witness_variables": []
+          },
+          "counterfactual": {
+            "set_to": {
+              "approaching": 0
+            },
+            "witness": {},
+            "witness_changes": 0
+          },
+          "responsibility": 1.0
+        },
+        {
+          "cause": {
+            "alternative_values": [
+              1
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "injury",
+            "values": [
+              0
+            ],
+            "variables": [
+              "consent"
+            ],
+            "witness_changes": 0,
+            "witness_values": [],
+            "witness_variables": []
+          },
+          "counterfactual": {
+            "set_to": {
+              "consent": 1
+            },
+            "witness": {},
+            "witness_changes": 0
+          },
+          "responsibility": 1.0
+        },
+        {
+          "cause": {
+            "alternative_values": [
+              1
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "injury",
+            "values": [
+              0
+            ],
+            "variables": [
+              "robot_action"
+            ],
+            "witness_changes": 0,
+            "witness_values": [],
+            "witness_variables": []
+          },
+          "counterfactual": {
+            "set_to": {
+              "robot_action": 1
+            },
+            "witness": {},
+            "witness_changes": 0
+          },
+          "responsibility": 1.0
+        }
+      ],
+      "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+      "outcome_value": 1,
+      "outcome_variable": "injury",
+      "responsibility": {
+        "approaching": 1.0,
+        "consent": 1.0,
+        "injury": 0.0,
+        "robot_action": 1.0
+      }
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "d92a8a3d999b68b09c1c06c877ca7973c708ce428ffe1aa2fc36ecf28dd85732",
+      "exogenous": {
+        "approaching": 1,
+        "consent": 0
+      },
+      "generator": "jiminy.causal.causes.causal_explanation",
+      "id_seed": "M20a73e101bf94473923078d5f21120d66646325c",
+      "last_verification": {
+        "completeness_status": "COMPLETE",
+        "method": "bounded_exhaustive_recomputation",
+        "status": "VERIFIED",
+        "valid": null
+      },
+      "model_hash": "M20a73e101bf94473923078d5f21120d66646325c"
+    },
+    "question": "Why did injury=1 occur?",
+    "reasoning_engine": "causal",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "VERIFIED"
+  },
+  "contrastive": {
+    "answer": "selected by explicit decision policy",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "JIMINY normative semantics, not a deontic logic",
+      "risk is supplied by the caller and is not inferred",
+      "causal responsibility is not moral, legal or institutional responsibility"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "UNKNOWN",
+    "conclusions": [
+      "slow"
+    ],
+    "context": {},
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [],
+    "explanation_id": "con-67196b5b03a8702c",
+    "explanation_type": "contrastive",
+    "formal_semantics": "Pareto partial order over explicit decision criteria; no silent resolution of incomparable actions",
+    "interventions": [],
+    "limitations": [
+      "contrastive comparison uses caller-supplied criteria",
+      "risk is supplied by the caller and is not inferred"
+    ],
+    "payload": {
+      "alternatives": [
+        "fast"
+      ],
+      "chosen": "slow",
+      "criteria": {
+        "fast": {
+          "activated": 1,
+          "authority": 1.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "slow": {
+          "activated": 1,
+          "authority": 5.0,
+          "risk": 0.0,
+          "violations": 1
+        }
+      },
+      "pareto_frontier": [
+        "slow"
+      ],
+      "reason": "selected by explicit decision policy",
+      "unresolved": []
+    },
+    "preferences": {
+      "fast": {
+        "activated": 1,
+        "authority": 1.0,
+        "risk": 0.0,
+        "violations": 1
+      },
+      "slow": {
+        "activated": 1,
+        "authority": 5.0,
+        "risk": 0.0,
+        "violations": 1
+      }
+    },
+    "provenance": {
+      "answer_hash": "775ccb36e52c272039bf8ddfe30006dedfe3fb003e696ad2078225f723823ab9",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "UNKNOWN",
+        "method": "not_applicable",
+        "status": "UNVERIFIED",
+        "valid": null
+      },
+      "reason": "selected by explicit decision policy"
+    },
+    "question": "Why was slow selected rather than the alternatives?",
+    "reasoning_engine": "decision",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  },
+  "counterfactual": {
+    "answer": "Under the counterfactual intervention {'robot_action': 1}, the query injury would take value(s) 0.",
+    "applicable_norms": [],
+    "assumptions": [
+      "the observed world is the abduction context",
+      "the intervention replaces the named structural mechanisms",
+      "counterfactual values are model-relative"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "COMPLETE",
+    "conclusions": [],
+    "context": {
+      "approaching": 1,
+      "consent": 0,
+      "injury": 1,
+      "robot_action": 0
+    },
+    "counterfactual_outcomes": {
+      "query": "injury",
+      "unique": true,
+      "values": [
+        0
+      ]
+    },
+    "defeats": [],
+    "evidence": [
+      {
+        "kind": "observation",
+        "value": 1,
+        "variable": "approaching"
+      },
+      {
+        "kind": "observation",
+        "value": 0,
+        "variable": "consent"
+      },
+      {
+        "kind": "observation",
+        "value": 1,
+        "variable": "injury"
+      },
+      {
+        "kind": "observation",
+        "value": 0,
+        "variable": "robot_action"
+      }
+    ],
+    "explanation_id": "cou-fb25b15b9ac7d6f0",
+    "explanation_type": "counterfactual",
+    "formal_semantics": "finite deterministic structural causal model; counterfactual via abduction, action and prediction",
+    "interventions": [
+      {
+        "value": 1,
+        "variable": "robot_action"
+      }
+    ],
+    "limitations": [
+      "model-relative; not a real-world counterfactual claim",
+      "uniqueness is reported but not proved for larger models"
+    ],
+    "payload": {
+      "comparison": {
+        "counterfactual_values": [
+          0
+        ],
+        "observed": 1
+      },
+      "interventions": {
+        "robot_action": 1
+      },
+      "observations": {
+        "approaching": 1,
+        "consent": 0,
+        "injury": 1,
+        "robot_action": 0
+      },
+      "query": "injury",
+      "unique": true,
+      "values": [
+        0
+      ]
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "acdcd6a4fb0d0e8b937dc5b3900959c17c0b813e56943a0fd92181674a90a3d6",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "M20a73e101bf94473923078d5f21120d66646325c",
+      "last_verification": {
+        "completeness_status": "COMPLETE",
+        "method": "uniqueness_flag",
+        "status": "VERIFIED",
+        "valid": null
+      },
+      "model_hash": "M20a73e101bf94473923078d5f21120d66646325c"
+    },
+    "question": "What would injury be if the intervention {'robot_action': 1} were applied?",
+    "reasoning_engine": "causal",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "VERIFIED"
+  },
+  "decision": {
+    "answer": "selected by explicit decision policy",
+    "applicable_norms": [],
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "JIMINY normative semantics, not a deontic logic",
+      "risk is supplied by the caller and is not inferred",
+      "causal responsibility is not moral, legal or institutional responsibility"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "PARTIAL",
+    "conclusions": [
+      "slow"
+    ],
+    "context": {
+      "policy": "pareto_unique"
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "action": {
+          "robot_action": 1
+        },
+        "action_id": "slow",
+        "activated": [
+          "n_safe"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 5.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "violations": [
+          "n_fast"
+        ]
+      },
+      {
+        "action": {
+          "robot_action": 0
+        },
+        "action_id": "fast",
+        "activated": [
+          "n_fast"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 1.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "violations": [
+          "n_safe"
+        ]
+      }
+    ],
+    "explanation_id": "dec-c874fdd7bdbe5927",
+    "explanation_type": "decision",
+    "formal_semantics": "explicit decision policy over a Pareto partial order; abstains when incomparable actions are not explicitly resolved",
+    "interventions": [],
+    "limitations": [
+      "deterministic causal models only; no distributional decision-making",
+      "risk is caller-supplied, not inferred"
+    ],
+    "payload": {
+      "abstained": false,
+      "evidence": {
+        "assumptions": [
+          "finite deterministic acyclic causal model",
+          "JIMINY normative semantics, not a deontic logic",
+          "risk is supplied by the caller and is not inferred",
+          "causal responsibility is not moral, legal or institutional responsibility"
+        ],
+        "candidates": 2,
+        "criteria_order": [
+          "violations (min)",
+          "risk (min)",
+          "authority (max)",
+          "activated (max)"
+        ],
+        "evaluated": 2,
+        "excluded": []
+      },
+      "pareto_frontier": [
+        "slow"
+      ],
+      "policy": "pareto_unique",
+      "ranked": [
+        {
+          "action": {
+            "robot_action": 1
+          },
+          "action_id": "slow",
+          "activated": [
+            "n_safe"
+          ],
+          "criteria": {
+            "activated": 1,
+            "authority": 5.0,
+            "risk": 0.0,
+            "violations": 1
+          },
+          "violations": [
+            "n_fast"
+          ]
+        },
+        {
+          "action": {
+            "robot_action": 0
+          },
+          "action_id": "fast",
+          "activated": [
+            "n_fast"
+          ],
+          "criteria": {
+            "activated": 1,
+            "authority": 1.0,
+            "risk": 0.0,
+            "violations": 1
+          },
+          "violations": [
+            "n_safe"
+          ]
+        }
+      ],
+      "reason": "selected by explicit decision policy",
+      "selected": "slow",
+      "selected_criteria": {
+        "activated": 1,
+        "authority": 5.0,
+        "risk": 0.0,
+        "violations": 1
+      },
+      "unresolved": []
+    },
+    "preferences": {
+      "pareto_frontier": [
+        "slow"
+      ]
+    },
+    "provenance": {
+      "acceptance": {},
+      "action": {
+        "robot_action": 1
+      },
+      "activated": [
+        {
+          "activated": true,
+          "applicable": true,
+          "norm_id": "n_safe",
+          "reason": "obligation selected",
+          "stakeholder": "Safety",
+          "tau": "r",
+          "violated": false
+        }
+      ],
+      "agent_id": null,
+      "answer_hash": "775ccb36e52c272039bf8ddfe30006dedfe3fb003e696ad2078225f723823ab9",
+      "arguments": [],
+      "candidate_actions": [],
+      "causal_outcomes": {
+        "approaching": 1,
+        "consent": 0,
+        "injury": 0,
+        "robot_action": 1
+      },
+      "context": [
+        "approaching=1",
+        "consent=0",
+        "injury=0",
+        "robot_action=1"
+      ],
+      "decision_criteria": {
+        "activated": 1,
+        "authority": 5.0,
+        "risk": 0.0,
+        "violations": 1
+      },
+      "decision_id": null,
+      "decision_policy": "pareto_unique",
+      "event_id": null,
+      "explanations": [],
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "M20a73e101bf94473923078d5f21120d66646325c",
+      "institutional": [
+        "approaching=1",
+        "consent=0",
+        "injury=0",
+        "robot_action=1"
+      ],
+      "kind": "decision_provenance",
+      "last_verification": {
+        "completeness_status": "PARTIAL",
+        "method": "caller_supplied_policy",
+        "status": "UNVERIFIED",
+        "valid": null
+      },
+      "model_hash": "M20a73e101bf94473923078d5f21120d66646325c",
+      "model_version": null,
+      "norm_statuses": [
+        {
+          "activated": true,
+          "applicable": true,
+          "norm_id": "n_safe",
+          "reason": "obligation selected",
+          "stakeholder": "Safety",
+          "tau": "r",
+          "violated": false
+        },
+        {
+          "activated": false,
+          "applicable": true,
+          "norm_id": "n_fast",
+          "reason": "obligation not selected; contrary active element(s): robot_action=1",
+          "stakeholder": "Performance",
+          "tau": "r",
+          "violated": true
+        }
+      ],
+      "norm_version": null,
+      "obligations": [
+        "robot_action=1"
+      ],
+      "observed_outcomes": {},
+      "pareto_frontier": [
+        "slow"
+      ],
+      "permissions": [],
+      "preference_version": null,
+      "selection_evidence": {
+        "criteria_order": [
+          "violations (min)",
+          "risk (min)",
+          "authority (max)",
+          "activated (max)"
+        ],
+        "reason": "selected by explicit decision policy"
+      },
+      "timestamp_utc": "2026-12-13T20:04:35Z",
+      "verification": {},
+      "violations": [
+        {
+          "activated": false,
+          "applicable": true,
+          "norm_id": "n_fast",
+          "reason": "obligation not selected; contrary active element(s): robot_action=1",
+          "stakeholder": "Performance",
+          "tau": "r",
+          "violated": true
+        }
+      ],
+      "world": {
+        "approaching": 1,
+        "consent": 0,
+        "injury": 0,
+        "robot_action": 1
+      }
+    },
+    "question": "Why was this action selected or why was the decision to abstain taken?",
+    "reasoning_engine": "decision",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  },
+  "logical": {
+    "answer": "The selected action slow is supported by the active context and the institutional closure.",
+    "applicable_norms": [],
+    "assumptions": [],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "UNKNOWN",
+    "conclusions": [
+      "robot_action=1"
+    ],
+    "context": {
+      "approaching=1": true,
+      "consent=0": true,
+      "injury=0": true,
+      "robot_action=1": true
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "kind": "fact",
+        "value": "approaching=1"
+      },
+      {
+        "kind": "fact",
+        "value": "consent=0"
+      },
+      {
+        "kind": "fact",
+        "value": "injury=0"
+      },
+      {
+        "kind": "fact",
+        "value": "robot_action=1"
+      }
+    ],
+    "explanation_id": "log-23e3bba99d4c8303",
+    "explanation_type": "logical",
+    "formal_semantics": "JIMINY constitutive closure and detachment",
+    "interventions": [],
+    "limitations": [
+      "logical derivation is relative to the supplied context and rules"
+    ],
+    "payload": {
+      "conclusion": "robot_action=1",
+      "derivation_steps": [
+        {
+          "head": "obligation selected",
+          "norm_id": "n_safe"
+        }
+      ],
+      "premises": [
+        "{'kind': 'fact', 'value': 'approaching=1'}",
+        "{'kind': 'fact', 'value': 'consent=0'}",
+        "{'kind': 'fact', 'value': 'injury=0'}",
+        "{'kind': 'fact', 'value': 'robot_action=1'}"
+      ],
+      "rules": [
+        "n_safe"
+      ]
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "69734d7c1ca4f3896d34a61acb7938ba302dbda3863bb8d4167d750c605c87ac",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "UNKNOWN",
+        "method": "not_applicable",
+        "status": "UNVERIFIED",
+        "valid": null
+      }
+    },
+    "question": "Which facts and norms support the selected action?",
+    "reasoning_engine": "normative",
+    "schema_version": "1.0",
+    "stakeholders": [],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  },
+  "normative": {
+    "answer": "Selected action slow activates 1 norm(s) and violates 1 norm(s).",
+    "applicable_norms": [
+      {
+        "activated": true,
+        "applicable": true,
+        "norm_id": "n_safe",
+        "reason": "obligation selected",
+        "stakeholder": "Safety",
+        "tau": "r",
+        "violated": false
+      },
+      {
+        "activated": false,
+        "applicable": true,
+        "norm_id": "n_fast",
+        "reason": "obligation not selected; contrary active element(s): robot_action=1",
+        "stakeholder": "Performance",
+        "tau": "r",
+        "violated": true
+      }
+    ],
+    "assumptions": [
+      "norm violation is the JIMINY notion: an applicable regulative norm that is not selected"
+    ],
+    "attacking_arguments": [],
+    "causal_mechanisms": [],
+    "certificates": [],
+    "completeness_status": "PARTIAL",
+    "conclusions": [
+      "robot_action=1"
+    ],
+    "context": {
+      "approaching=1": true,
+      "consent=0": true,
+      "injury=0": true,
+      "robot_action=1": true
+    },
+    "counterfactual_outcomes": {},
+    "defeats": [],
+    "evidence": [
+      {
+        "activated": true,
+        "applicable": true,
+        "norm_id": "n_safe",
+        "reason": "obligation selected",
+        "stakeholder": "Safety",
+        "tau": "r",
+        "violated": false
+      },
+      {
+        "activated": false,
+        "applicable": true,
+        "norm_id": "n_fast",
+        "reason": "obligation not selected; contrary active element(s): robot_action=1",
+        "stakeholder": "Performance",
+        "tau": "r",
+        "violated": true
+      }
+    ],
+    "explanation_id": "nor-30e66a9a316c75c5",
+    "explanation_type": "normative",
+    "formal_semantics": "JIMINY two-phase normative detachment",
+    "interventions": [],
+    "limitations": [
+      "JIMINY semantics, not a deontic logic",
+      "permissions are approximated; no faithful deontic encoding"
+    ],
+    "payload": {
+      "activated": [
+        "n_safe"
+      ],
+      "norm_statuses": [
+        {
+          "activated": true,
+          "applicable": true,
+          "norm_id": "n_safe",
+          "reason": "obligation selected",
+          "stakeholder": "Safety",
+          "tau": "r",
+          "violated": false
+        },
+        {
+          "activated": false,
+          "applicable": true,
+          "norm_id": "n_fast",
+          "reason": "obligation not selected; contrary active element(s): robot_action=1",
+          "stakeholder": "Performance",
+          "tau": "r",
+          "violated": true
+        }
+      ],
+      "obligations": [
+        "robot_action=1"
+      ],
+      "permissions": [],
+      "prohibitions": [],
+      "violations": [
+        "n_fast"
+      ]
+    },
+    "preferences": {},
+    "provenance": {
+      "answer_hash": "6a444065039dcfd5cd89b09bc9ed70f0f879e70c8c88c5acc6a9b1ba732b68c5",
+      "generator": "jiminy.explanation.builders",
+      "id_seed": "",
+      "last_verification": {
+        "completeness_status": "PARTIAL",
+        "method": "jiminy_semantics",
+        "status": "UNVERIFIED",
+        "valid": null
+      }
+    },
+    "question": "Which norms apply to the selected action?",
+    "reasoning_engine": "normative",
+    "schema_version": "1.0",
+    "stakeholders": [
+      "Performance",
+      "Safety"
+    ],
+    "supporting_arguments": [],
+    "verification_status": "UNVERIFIED"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "action:go",
+      "target": "decision:abstain"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "action:stop",
+      "target": "decision:abstain"
+    }
+  ],
+  "graph_id": "inconclusive_decision_example",
+  "metadata": {
+    "reason": "partial or uncertain observations; no determinate decision is supported. Supply an explicit fallback policy or request a conservative decision.",
+    "status": "INCONCLUSIVE"
+  },
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "obstacle=UNKNOWN",
+      "node_id": "obs:obstacle",
+      "node_type": "observation",
+      "status": "incomplete"
+    },
+    {
+      "attributes": {},
+      "label": "go",
+      "node_id": "action:go",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {},
+      "label": "stop",
+      "node_id": "action:stop",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {
+        "reasoning_status": "INCONCLUSIVE"
+      },
+      "label": "INCONCLUSIVE",
+      "node_id": "decision:abstain",
+      "node_type": "evidence",
+      "status": "undecided"
+    }
+  ],
+  "view": "inconclusive_decision"
+}

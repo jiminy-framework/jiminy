@@ -1,0 +1,127 @@
+flowchart LR
+  n0["Norm: causal_rule_0"]
+  class n0 norm
+  n1["Norm: causal_rule_1"]
+  class n1 norm
+  n2["Norm: causal_rule_2"]
+  class n2 norm
+  n3["Norm: causal_rule_3"]
+  class n3 norm
+  n4["Norm: causal_rule_4"]
+  class n4 norm
+  n5["Norm: causal_rule_5"]
+  class n5 norm
+  n6["Norm: causal_rule_6"]
+  class n6 norm
+  n7["Norm: n_go"]
+  class n7 norm
+  n8["Norm: n_stop"]
+  class n8 norm
+  n9["Arg: causal_evidence:C28a2abec0185"]
+  class n9 argument
+  n10["Arg: causal_evidence:C6da24a434930"]
+  class n10 argument
+  n11["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1"]
+  class n11 argument
+  n12["Arg: causal:counterfactual:collision=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A0%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527danger%2527%253A1%252C%2527obstacle%2527%253A1%252C%2527sensor_ok%2527%253A1%257D%257D"]
+  class n12 argument
+  n13["Arg: brake=1"]
+  class n13 argument
+  n14["Arg: causal_evidence:Ca01aeb51260c"]
+  class n14 argument
+  n15["Arg: obstacle=1"]
+  class n15 argument
+  n16["Arg: brake=0"]
+  class n16 argument
+  n17["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1"]
+  class n17 argument
+  n18["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27sensor_ok%27%2C1%29%5D%22@1"]
+  class n18 argument
+  n19["Arg: causal_evidence:C79bba996e200"]
+  class n19 argument
+  n20["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27danger%27%2C1%29%5D%22@1"]
+  class n20 argument
+  n21["Arg: causal_evidence:C8ada8cda228d"]
+  class n21 argument
+  n22["Arg: brake=0"]
+  class n22 argument
+  n23["Arg: sensor_ok=1"]
+  class n23 argument
+  n24["Arg: causal_evidence:C51392a3d6cba"]
+  class n24 argument
+  n25["Arg: causal_evidence:C4b18dedf913e"]
+  class n25 argument
+  n26["Arg: causal:observed:collision=1"]
+  class n26 argument
+  n27["Arg: danger=1"]
+  class n27 argument
+  n28["Arg: causal:intervention:collision=1@do%3Adict%257B%2527brake%2527%253A0%257D"]
+  class n28 argument
+  n29["Arg: collision=1"]
+  class n29 argument
+  n30["Evid: brake=0"]
+  class n30 evidence
+  n31["Evid: causal_evidence:C28a2abec0185"]
+  class n31 evidence
+  n32["Evid: causal_evidence:C4b18dedf913e"]
+  class n32 evidence
+  n33["Evid: causal_evidence:C51392a3d6cba"]
+  class n33 evidence
+  n34["Evid: causal_evidence:C6da24a434930"]
+  class n34 evidence
+  n35["Evid: causal_evidence:C79bba996e200"]
+  class n35 evidence
+  n36["Evid: causal_evidence:C8ada8cda228d"]
+  class n36 evidence
+  n37["Evid: causal_evidence:Ca01aeb51260c"]
+  class n37 evidence
+  n38["Evid: collision=1"]
+  class n38 evidence
+  n39["Evid: danger=1"]
+  class n39 evidence
+  n40["Evid: obstacle=1"]
+  class n40 evidence
+  n41["Evid: sensor_ok=1"]
+  class n41 evidence
+  n9 -->|"supports"| n17
+  n10 -->|"supports"| n18
+  n14 -->|"supports"| n20
+  n19 -->|"supports"| n11
+  n21 -->|"supports"| n26
+  n24 -->|"supports"| n12
+  n25 -->|"supports"| n28
+  n27 -->|"supports"| n13
+  n27 -->|"supports"| n22
+  n30 -->|"supports"| n16
+  n31 -->|"supports"| n9
+  n31 -->|"supports"| n17
+  n32 -->|"supports"| n25
+  n32 -->|"supports"| n28
+  n33 -->|"supports"| n12
+  n33 -->|"supports"| n24
+  n34 -->|"supports"| n10
+  n34 -->|"supports"| n18
+  n35 -->|"supports"| n11
+  n35 -->|"supports"| n19
+  n36 -->|"supports"| n21
+  n36 -->|"supports"| n26
+  n37 -->|"supports"| n14
+  n37 -->|"supports"| n20
+  n38 -->|"supports"| n29
+  n39 -->|"supports"| n13
+  n39 -->|"supports"| n22
+  n39 -->|"supports"| n27
+  n40 -->|"supports"| n15
+  n41 -->|"supports"| n23
+  n0 -->|"applies"| n26
+  n1 -->|"applies"| n28
+  n2 -->|"applies"| n12
+  n3 -->|"applies"| n17
+  n4 -->|"applies"| n20
+  n5 -->|"applies"| n11
+  n6 -->|"applies"| n18
+  n7 -->|"applies"| n22
+  n8 -->|"applies"| n13
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef argument fill:#ff7f0e,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

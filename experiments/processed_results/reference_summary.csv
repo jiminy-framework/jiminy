@@ -1,0 +1,4 @@
+agreement_rate,agreements,cases,classification,experiment
+1.0,3584,3584,independent_reference,dung_semantics
+1.0,12,12,independent_reference,halpern_pearl_causation
+1.0,10,10,manually_justified_expectation,scenario_expectations

@@ -1,0 +1,36 @@
+digraph "argument_acceptance" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "aspic:arg:A1436b6de066f" [label="Arg: causal_evidence:Cd0af577fba18\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A32e9effedec2" [label="Arg: causal_evidence:Cbc3b48dea570\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A4d322adfed9a" [label="Arg: causal_evidence:C3cc018e0a59f\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A4d834a666f1b" [label="Arg: causal:observed:collision=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A61ca62ee11ed" [label="Arg: causal_evidence:Ce1d172b47c45\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A64bc707a026b" [label="Arg: obstacle=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A6f0559f56b18" [label="Arg: brake=0\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A79c777771670" [label="Arg: brake=0\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A85f2b9b37d2f" [label="Arg: brake=1\n[REJECTED]", shape=box, color="#ff7f0e", style="rounded,filled,dashed"];
+  "aspic:arg:A8e0435dad830" [label="Arg: causal_evidence:C11f8fb6d0fae\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A9eccff4d5ac6" [label="Arg: delay=0\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A9f20981b39bc" [label="Arg: causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527delay%2527%253A0%252C%2527obstacle%2527%253A1%257D%257D\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Acee377fb83c9" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Aeb3ac3fa5e4e" [label="Arg: causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Af9de530442d0" [label="Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:Affd5ef8f6979" [label="Arg: collision=1\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "aspic:arg:A6f0559f56b18" -> "aspic:arg:A85f2b9b37d2f" [label="rebut", color="#d62728", style="dashed"];
+  "aspic:arg:A79c777771670" -> "aspic:arg:A85f2b9b37d2f" [label="rebut", color="#d62728", style="dashed"];
+  "aspic:arg:A85f2b9b37d2f" -> "aspic:arg:A6f0559f56b18" [label="rebut", color="#d62728", style="dashed"];
+  "aspic:arg:A79c777771670" -> "aspic:arg:A85f2b9b37d2f" [label="attacker is not weaker than the attacked subargument", color="#d62728", style="solid", penwidth="2.5"];
+  "aspic:arg:A85f2b9b37d2f" -> "aspic:arg:A6f0559f56b18" [label="attacker is not weaker than the attacked subargument", color="#d62728", style="solid", penwidth="2.5"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Arg: argument", shape=box, color="#ff7f0e", style="rounded,filled"];
+    "legend_edge_0" [label="attack", shape=plaintext];
+    "legend_edge_1" [label="defeat", shape=plaintext];
+    "legend_status_0" [label="ACCEPTED", shape=plaintext];
+    "legend_status_1" [label="REJECTED", shape=plaintext];
+  }
+}

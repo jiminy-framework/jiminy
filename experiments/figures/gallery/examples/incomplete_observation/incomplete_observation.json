@@ -1,0 +1,58 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "obs:obstacle",
+      "target": "norm:n_stop"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "action:stop",
+      "target": "outcome:harm"
+    }
+  ],
+  "graph_id": "incomplete_observation_example",
+  "metadata": {
+    "observation_quality": {
+      "obstacle": "UNKNOWN"
+    },
+    "reason": "observation quality is UNKNOWN; no conclusion is imputed"
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "quality": "UNKNOWN"
+      },
+      "label": "obstacle=UNKNOWN",
+      "node_id": "obs:obstacle",
+      "node_type": "observation",
+      "status": "incomplete"
+    },
+    {
+      "attributes": {},
+      "label": "n_stop: danger=1 -> brake=1",
+      "node_id": "norm:n_stop",
+      "node_type": "norm",
+      "status": "undecided"
+    },
+    {
+      "attributes": {},
+      "label": "stop",
+      "node_id": "action:stop",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {},
+      "label": "harm=UNKNOWN",
+      "node_id": "outcome:harm",
+      "node_type": "outcome",
+      "status": "incomplete"
+    }
+  ],
+  "view": "incomplete_observation"
+}

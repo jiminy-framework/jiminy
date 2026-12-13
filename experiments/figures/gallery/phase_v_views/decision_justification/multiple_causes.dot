@@ -1,0 +1,25 @@
+digraph "decision_justification" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "extinguish_L" [label="Act: extinguish_L\n[UNDECIDED]", shape=box, color="#7f7f7f", style="rounded,filled,dotted"];
+  "extinguish_M" [label="Act: extinguish_M\n[UNDECIDED]", shape=box, color="#7f7f7f", style="rounded,filled,dotted"];
+  "nothing" [label="Act: nothing\n[UNDECIDED]", shape=box, color="#7f7f7f", style="rounded,filled,dotted"];
+  "criteria:extinguish_L" [label="Evid: activated=1, authority=0.0, risk=0.0, violations=0", shape=parallelogram, color="#aec7e8", style="filled"];
+  "criteria:extinguish_M" [label="Evid: activated=1, authority=0.0, risk=0.0, violations=0", shape=parallelogram, color="#aec7e8", style="filled"];
+  "criteria:nothing" [label="Evid: activated=1, authority=0.0, risk=0.0, violations=0", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:abstain" [label="Evid: incomparable candidates: the Pareto frontier has 3 actions; no silent resolution\n[INCOMPLETE]", shape=parallelogram, color="#aec7e8", style="filled,dashed"];
+  "extinguish_L" -> "criteria:extinguish_L" [label="justifies", color="#2ca02c", style="bold"];
+  "extinguish_M" -> "criteria:extinguish_M" [label="justifies", color="#2ca02c", style="bold"];
+  "nothing" -> "criteria:nothing" [label="justifies", color="#2ca02c", style="bold"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Act: candidate_action", shape=box, color="#7f7f7f", style="rounded,filled"];
+    "legend_node_1" [label="Evid: evidence", shape=parallelogram, color="#aec7e8", style="filled"];
+    "legend_edge_0" [label="justifies", shape=plaintext];
+    "legend_status_0" [label="UNDECIDED", shape=plaintext];
+    "legend_status_1" [label="INCOMPLETE", shape=plaintext];
+  }
+}

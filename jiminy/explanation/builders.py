@@ -524,6 +524,7 @@ def build_decision_explanation(
     """Build a decision explanation from a ``Decision`` object."""
     data = decision.to_dict()
     selected = data.get("selected")
+    evidence = dict(data.get("evidence", {}) or {})
     payload = DecisionPayload(
         policy=data.get("policy", ""),
         selected=selected,
@@ -533,7 +534,19 @@ def build_decision_explanation(
         unresolved=list(data.get("unresolved", [])),
         abstained=bool(data.get("abstained", False)),
         reason=str(data.get("reason", "")),
-        evidence=dict(data.get("evidence", {}) or {}),
+        evidence=evidence,
+        policy_version=str(data.get("policy_version", "1")),
+        policy_parameters=dict(data.get("policy_parameters") or {}),
+        policy_metadata=dict(data.get("policy_metadata") or {}),
+        rationale=dict(data.get("rationale") or {}),
+        rejected=list(data.get("rejected", [])),
+        evaluations=list(data.get("evaluations", [])),
+        tie_breaking=evidence.get("tie_breaking"),
+        abstention_conditions=(
+            ["no candidate actions supplied", "no feasible candidate"]
+            if bool(data.get("abstained", False))
+            else []
+        ),
     )
     q = question or "Why was this action selected or why was the decision to abstain taken?"
     a = answer or payload.reason or "decision recorded"

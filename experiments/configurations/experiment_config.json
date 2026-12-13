@@ -1,0 +1,95 @@
+{
+  "protocol_version": "1.0",
+  "benchmark_seed": 20261213,
+  "scenario_generator": "experiments.generators.scenario_families",
+  "scenario_directory": "experiments/scenarios",
+  "base_scenario_directory": "experiments/scenarios/base",
+  "families": [
+    "obstacle_avoidance",
+    "hri_handover",
+    "sensor_failure",
+    "conflicting_stakeholders",
+    "emergency_stop",
+    "conflicting_objectives",
+    "multiple_causes",
+    "norm_violation_without_harm",
+    "harm_without_norm_violation",
+    "preventive_intervention"
+  ],
+  "variations": [
+    "base",
+    "norms_2",
+    "norms_4",
+    "stakeholders_2",
+    "arguments_2",
+    "arguments_4",
+    "chain_depth_2",
+    "causal_vars_3",
+    "actions_6",
+    "missing_observation",
+    "contradictory_observation",
+    "uncertain_observation",
+    "incorrect_mechanism",
+    "preference_shift",
+    "policy_change"
+  ],
+  "configurations": {
+    "C0": ["normative"],
+    "C1": ["aspic"],
+    "C2": ["causal"],
+    "C3": ["normative", "aspic"],
+    "C4": ["normative", "causal"],
+    "C5": ["normative", "aspic", "causal", "decision"]
+  },
+  "ablation": {
+    "repeat": 1,
+    "scenario_selection": "all non-perturbation variants",
+    "timing_subset": {
+      "scenario_directory": "experiments/scenarios/base",
+      "configurations": ["C0", "C2", "C5"],
+      "repeat": 3
+    }
+  },
+  "robustness": {
+    "perturbations": [
+      "missing_observation",
+      "contradictory_norm",
+      "uncertain_observation",
+      "incorrect_mechanism",
+      "preference_shift",
+      "policy_change",
+      "norm_removal",
+      "intervention_change",
+      "exogenous_change",
+      "certificate_tamper",
+      "provenance_tamper"
+    ]
+  },
+  "scalability": {
+    "timeout_seconds": 30.0,
+    "causal_max_worlds": 20000,
+    "aspic_sizes": [5, 10, 15, 20],
+    "causal_sizes": [2, 4, 6, 8],
+    "normative_sizes": [2, 4, 8, 16, 32],
+    "decision_sizes": [2, 4, 6, 8]
+  },
+  "certificate_evaluation": {
+    "scenarios": "experiments/scenarios/base",
+    "tampering": "field modification followed by independent verification"
+  },
+  "explainability": {
+    "scenarios": "experiments/scenarios/base",
+    "criteria": "scenario-relative fidelity and verification; no human-subject claims"
+  },
+  "decision_evaluation": {
+    "scenarios": "experiments/scenarios/base",
+    "policies": ["pareto_unique", "lexicographic", "abstain"],
+    "risk_values": [0.0, 0.25, 0.5, 1.0],
+    "preference_perturbation": "swap first two stakeholder authorities"
+  },
+  "resource_limits": {
+    "ablation_wall_clock": "not enforced by the harness; failures are recorded",
+    "scalability_per_measurement_seconds": 30.0,
+    "causal_max_worlds": 20000
+  }
+}

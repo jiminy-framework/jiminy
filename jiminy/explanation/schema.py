@@ -150,6 +150,14 @@ class DecisionPayload:
     abstained: bool = False
     reason: str = ""
     evidence: Dict[str, Any] = field(default_factory=dict)
+    policy_version: str = "1"
+    policy_parameters: Dict[str, Any] = field(default_factory=dict)
+    policy_metadata: Dict[str, Any] = field(default_factory=dict)
+    rationale: Dict[str, Any] = field(default_factory=dict)
+    rejected: List[Dict[str, Any]] = field(default_factory=list)
+    evaluations: List[Dict[str, Any]] = field(default_factory=list)
+    tie_breaking: Optional[str] = None
+    abstention_conditions: List[str] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)

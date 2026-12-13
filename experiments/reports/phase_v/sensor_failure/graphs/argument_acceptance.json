@@ -1,0 +1,255 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A3b3c246d9d32",
+      "target": "aspic:arg:A4a340647853b"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A4a340647853b",
+      "target": "aspic:arg:A3b3c246d9d32"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "rebut",
+      "source": "aspic:arg:A79c777771670",
+      "target": "aspic:arg:A3b3c246d9d32"
+    },
+    {
+      "attributes": {},
+      "edge_type": "defeat",
+      "label": "attacker is not weaker than the attacked subargument",
+      "source": "aspic:arg:A3b3c246d9d32",
+      "target": "aspic:arg:A4a340647853b"
+    },
+    {
+      "attributes": {},
+      "edge_type": "defeat",
+      "label": "attacker is not weaker than the attacked subargument",
+      "source": "aspic:arg:A79c777771670",
+      "target": "aspic:arg:A3b3c246d9d32"
+    }
+  ],
+  "graph_id": "argument_acceptance",
+  "metadata": {
+    "semantics": "grounded"
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cd8a852456ad9"
+        ]
+      },
+      "label": "causal_evidence:Cd8a852456ad9",
+      "node_id": "aspic:arg:A10eee649690f",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cd8a852456ad9"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:A2542cb5c54a3",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C514fafb856e9"
+        ]
+      },
+      "label": "causal:observed:collision=1",
+      "node_id": "aspic:arg:A33fee5a7d80f",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "danger=1"
+        ]
+      },
+      "label": "brake=1",
+      "node_id": "aspic:arg:A3b3c246d9d32",
+      "node_type": "argument",
+      "status": "rejected"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C20f0579f0f85"
+        ]
+      },
+      "label": "causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527danger%2527%253A1%252C%2527obstacle%2527%253A1%252C%2527sensor_ok%2527%253A0%257D%257D",
+      "node_id": "aspic:arg:A49f7ed09df92",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "obstacle=1"
+        ]
+      },
+      "label": "brake=0",
+      "node_id": "aspic:arg:A4a340647853b",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C20f0579f0f85"
+        ]
+      },
+      "label": "causal_evidence:C20f0579f0f85",
+      "node_id": "aspic:arg:A530b8ac27ca2",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C1e6e28b11035"
+        ]
+      },
+      "label": "causal_evidence:C1e6e28b11035",
+      "node_id": "aspic:arg:A6386c74361f0",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "obstacle=1"
+        ]
+      },
+      "label": "obstacle=1",
+      "node_id": "aspic:arg:A64bc707a026b",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C872003a43425"
+        ]
+      },
+      "label": "causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D",
+      "node_id": "aspic:arg:A697219500445",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C872003a43425"
+        ]
+      },
+      "label": "causal_evidence:C872003a43425",
+      "node_id": "aspic:arg:A69dd81dae7c3",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "brake=0"
+        ]
+      },
+      "label": "brake=0",
+      "node_id": "aspic:arg:A79c777771670",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C1e6e28b11035"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27danger%27%2C1%29%5D%22@1",
+      "node_id": "aspic:arg:Ab03e6e9b73c2",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cd912573ed1cd"
+        ]
+      },
+      "label": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+      "node_id": "aspic:arg:Ac32686e20177",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "sensor_ok=0"
+        ]
+      },
+      "label": "sensor_ok=0",
+      "node_id": "aspic:arg:Ad72f4bcc6ab6",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:C514fafb856e9"
+        ]
+      },
+      "label": "causal_evidence:C514fafb856e9",
+      "node_id": "aspic:arg:Add12c63c5ba9",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "causal_evidence:Cd912573ed1cd"
+        ]
+      },
+      "label": "causal_evidence:Cd912573ed1cd",
+      "node_id": "aspic:arg:Aee55b2f41243",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "danger=1"
+        ]
+      },
+      "label": "danger=1",
+      "node_id": "aspic:arg:Afd6147a05c54",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {
+        "premises": [
+          "collision=1"
+        ]
+      },
+      "label": "collision=1",
+      "node_id": "aspic:arg:Affd5ef8f6979",
+      "node_type": "argument",
+      "status": "accepted"
+    }
+  ],
+  "view": "argument_acceptance"
+}

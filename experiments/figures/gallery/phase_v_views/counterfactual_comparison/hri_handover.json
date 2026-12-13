@@ -1,0 +1,128 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "approaching",
+      "target": "injury"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "consent",
+      "target": "injury"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "robot_action",
+      "target": "injury"
+    },
+    {
+      "attributes": {},
+      "edge_type": "intervention",
+      "label": "",
+      "source": "action:counterfactual",
+      "target": "outcome:counterfactual"
+    },
+    {
+      "attributes": {},
+      "edge_type": "intervention",
+      "label": "",
+      "source": "action:counterfactual",
+      "target": "robot_action"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "compare",
+      "source": "outcome:observed",
+      "target": "outcome:counterfactual"
+    }
+  ],
+  "graph_id": "counterfactual_comparison",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "approaching",
+      "node_id": "approaching",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "consent",
+      "node_id": "consent",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "injury",
+      "node_id": "injury",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "robot_action",
+      "node_id": "robot_action",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "robot_action=1",
+      "node_id": "action:counterfactual",
+      "node_type": "candidate_action",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "injury=0 (counterfactual)",
+      "node_id": "outcome:counterfactual",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "injury=1 (observed)",
+      "node_id": "outcome:observed",
+      "node_type": "outcome",
+      "status": "verified"
+    }
+  ],
+  "view": "counterfactual_comparison"
+}

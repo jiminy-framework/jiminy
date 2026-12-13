@@ -1,0 +1,361 @@
+{
+  "by_policy": {
+    "abstain": {
+      "abstained_records": 10,
+      "abstention": {
+        "denominator": 10,
+        "numerator": 10,
+        "rate": 1.0
+      },
+      "argumentatively_justified_selected": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "argumentatively_justified_unavailable": 0,
+      "avoidable_adverse_all_including_abstention_baseline": {
+        "denominator": 10,
+        "numerator": 8,
+        "rate": 0.8
+      },
+      "avoidable_adverse_selected": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "causally_effective_selected": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "normatively_acceptable_all_abstention_not_acceptable": {
+        "denominator": 10,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "normatively_acceptable_selected": {
+        "denominator": 0,
+        "numerator": 0,
+        "rate": null
+      },
+      "records": 10,
+      "selected_records": 0
+    },
+    "lexicographic": {
+      "abstained_records": 0,
+      "abstention": {
+        "denominator": 50,
+        "numerator": 0,
+        "rate": 0.0
+      },
+      "argumentatively_justified_selected": {
+        "denominator": 50,
+        "numerator": 15,
+        "rate": 0.3
+      },
+      "argumentatively_justified_unavailable": 0,
+      "avoidable_adverse_all_including_abstention_baseline": {
+        "denominator": 50,
+        "numerator": 10,
+        "rate": 0.2
+      },
+      "avoidable_adverse_selected": {
+        "denominator": 50,
+        "numerator": 10,
+        "rate": 0.2
+      },
+      "causally_effective_selected": {
+        "denominator": 50,
+        "numerator": 30,
+        "rate": 0.6
+      },
+      "normatively_acceptable_all_abstention_not_acceptable": {
+        "denominator": 50,
+        "numerator": 10,
+        "rate": 0.2
+      },
+      "normatively_acceptable_selected": {
+        "denominator": 50,
+        "numerator": 10,
+        "rate": 0.2
+      },
+      "records": 50,
+      "selected_records": 50
+    },
+    "pareto_unique": {
+      "abstained_records": 5,
+      "abstention": {
+        "denominator": 20,
+        "numerator": 5,
+        "rate": 0.25
+      },
+      "argumentatively_justified_selected": {
+        "denominator": 15,
+        "numerator": 7,
+        "rate": 0.4666666666666667
+      },
+      "argumentatively_justified_unavailable": 0,
+      "avoidable_adverse_all_including_abstention_baseline": {
+        "denominator": 20,
+        "numerator": 9,
+        "rate": 0.45
+      },
+      "avoidable_adverse_selected": {
+        "denominator": 15,
+        "numerator": 4,
+        "rate": 0.26666666666666666
+      },
+      "causally_effective_selected": {
+        "denominator": 15,
+        "numerator": 7,
+        "rate": 0.4666666666666667
+      },
+      "normatively_acceptable_all_abstention_not_acceptable": {
+        "denominator": 20,
+        "numerator": 4,
+        "rate": 0.2
+      },
+      "normatively_acceptable_selected": {
+        "denominator": 15,
+        "numerator": 4,
+        "rate": 0.26666666666666666
+      },
+      "records": 20,
+      "selected_records": 15
+    }
+  },
+  "experiment_id": "phase-vib-decision-metric-audit",
+  "limitations": [
+    "Descriptive proportions over the declared scenario set; no population inference.",
+    "Argumentative justification is scenario-relative and uses the production ASPIC+ bridge; it is not an independent ground truth.",
+    "Risk is caller-supplied; no calibrated risk model is claimed.",
+    "The benchmark outcome variable is always 'harm'; a generic orientation field is recommended for future scenarios."
+  ],
+  "outcome_orientation": "lower_is_better (harm)",
+  "overall": {
+    "abstained_records": 15,
+    "abstention": {
+      "denominator": 80,
+      "numerator": 15,
+      "rate": 0.1875
+    },
+    "argumentatively_justified_selected": {
+      "denominator": 65,
+      "numerator": 22,
+      "rate": 0.3384615384615385
+    },
+    "argumentatively_justified_unavailable": 0,
+    "avoidable_adverse_all_including_abstention_baseline": {
+      "denominator": 80,
+      "numerator": 27,
+      "rate": 0.3375
+    },
+    "avoidable_adverse_selected": {
+      "denominator": 65,
+      "numerator": 14,
+      "rate": 0.2153846153846154
+    },
+    "causally_effective_selected": {
+      "denominator": 65,
+      "numerator": 37,
+      "rate": 0.5692307692307692
+    },
+    "normatively_acceptable_all_abstention_not_acceptable": {
+      "denominator": 80,
+      "numerator": 14,
+      "rate": 0.175
+    },
+    "normatively_acceptable_selected": {
+      "denominator": 65,
+      "numerator": 14,
+      "rate": 0.2153846153846154
+    },
+    "records": 80,
+    "selected_records": 65
+  },
+  "phase_vi_vs_phase_vib": {
+    "methodological_validity": {
+      "comparison_is_valid_for_metric_correction_only": true,
+      "no_rerun_needed_for_recomputation": true,
+      "not_a_new_decision_policy_comparison": true,
+      "phase_vi_results_preserved": true,
+      "same_raw_records": true
+    },
+    "phase_vi_reported": {
+      "abstention_rate": 0.1875,
+      "argumentatively_justified_rate": 0.3384615384615385,
+      "avoidable_adverse_outcome_rate": 0.3375,
+      "causally_effective_rate": 0.4625,
+      "denominators": "not reported explicitly",
+      "normatively_acceptable_rate": 0.3625
+    },
+    "phase_vib_corrected": {
+      "abstention_all": {
+        "denominator": 80,
+        "numerator": 15,
+        "rate": 0.1875
+      },
+      "argumentatively_justified_selected": {
+        "denominator": 65,
+        "numerator": 22,
+        "rate": 0.3384615384615385
+      },
+      "avoidable_adverse_selected": {
+        "denominator": 65,
+        "numerator": 14,
+        "rate": 0.2153846153846154
+      },
+      "causally_effective_selected": {
+        "denominator": 65,
+        "numerator": 37,
+        "rate": 0.5692307692307692
+      },
+      "normatively_acceptable_selected": {
+        "denominator": 65,
+        "numerator": 14,
+        "rate": 0.2153846153846154
+      }
+    },
+    "reasons": [
+      "Phase VI counted abstentions as normatively acceptable because the violation list is empty when no action is selected.",
+      "Phase VI counted abstentions as avoidable adverse outcomes by comparing the no-action baseline with candidate actions.",
+      "Phase VI mixed a forced abstain policy into the overall rates; policy-conditional rates are now reported separately.",
+      "Phase VI did not report denominators; every corrected rate now states its numerator and denominator.",
+      "Phase VI did not record the outcome orientation; the benchmark outcome is 'harm' (lower is better) and is now stated explicitly."
+    ]
+  },
+  "records": 80,
+  "scenario_level": [
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "policy_variants": 8,
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "scenario_id": "conflicting_objectives__base",
+      "selected": null,
+      "violations": "[]"
+    },
+    {
+      "abstained": true,
+      "argumentatively_justified": null,
+      "avoidable_adverse_outcome": true,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "policy_variants": 8,
+      "predicted_outcome": 1,
+      "reason": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "scenario_id": "conflicting_stakeholders__base",
+      "selected": null,
+      "violations": "[]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "emergency_stop__base",
+      "selected": "stop",
+      "violations": "[\"n_go\"]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": true,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": false,
+      "policy_variants": 8,
+      "predicted_outcome": 1,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "harm_without_norm_violation__base",
+      "selected": "go",
+      "violations": "[]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "hri_handover__base",
+      "selected": "handover",
+      "violations": "[\"n_continue\"]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "multiple_causes__base",
+      "selected": "stop",
+      "violations": "[\"n_go\"]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 0,
+      "causally_effective": false,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "norm_violation_without_harm__base",
+      "selected": "stop",
+      "violations": "[\"n_go\"]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "obstacle_avoidance__base",
+      "selected": "stop",
+      "violations": "[\"n_go\"]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "preventive_intervention__base",
+      "selected": "stop",
+      "violations": "[]"
+    },
+    {
+      "abstained": false,
+      "argumentatively_justified": false,
+      "avoidable_adverse_outcome": false,
+      "baseline_outcome": 1,
+      "causally_effective": true,
+      "policy_variants": 8,
+      "predicted_outcome": 0,
+      "reason": "selected by explicit decision policy",
+      "scenario_id": "sensor_failure__base",
+      "selected": "stop",
+      "violations": "[\"n_go\"]"
+    }
+  ],
+  "source_phase_vi": "experiments/raw_results/decision_eval.json"
+}

@@ -1,0 +1,5 @@
+digraph "stakeholder_preference" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+}

@@ -1,0 +1,835 @@
+{
+  "causation": {
+    "agreement_rate": 1.0,
+    "agreements": 12,
+    "cases": 12,
+    "kind": "independent_reference",
+    "records": [
+      {
+        "agree": true,
+        "exogenous": {
+          "obstacle": 1,
+          "sensor_ok": 1
+        },
+        "model": "collision",
+        "outcome_value": 1,
+        "outcome_variable": "collision",
+        "production_causes": [
+          [
+            [
+              "brake"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "danger"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "obstacle"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "brake"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "danger"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "obstacle"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "original"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "obstacle": 1,
+          "sensor_ok": 1
+        },
+        "model": "collision",
+        "outcome_value": 1,
+        "outcome_variable": "collision",
+        "production_causes": [
+          [
+            [
+              "brake"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "danger"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "obstacle"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "brake"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "danger"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "obstacle"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "updated"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "obstacle": 1,
+          "sensor_ok": 0
+        },
+        "model": "collision_sensor_failure",
+        "outcome_value": 0,
+        "outcome_variable": "collision",
+        "production_causes": [
+          [
+            [
+              "danger"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "danger"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "variant": "original"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "obstacle": 1,
+          "sensor_ok": 0
+        },
+        "model": "collision_sensor_failure",
+        "outcome_value": 0,
+        "outcome_variable": "collision",
+        "production_causes": [
+          [
+            [
+              "danger"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "danger"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "sensor_ok"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "variant": "updated"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "model": "multiple_causes",
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "production_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "M"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "M"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "original"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "model": "multiple_causes",
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "production_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "M"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "M"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "updated"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "L": 1,
+          "M": 0
+        },
+        "model": "multiple_causes_one",
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "production_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "original"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "L": 1,
+          "M": 0
+        },
+        "model": "multiple_causes_one",
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "production_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "L"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "updated"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "X": 1
+        },
+        "model": "chain",
+        "outcome_value": 1,
+        "outcome_variable": "Z",
+        "production_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "original"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "X": 1
+        },
+        "model": "chain",
+        "outcome_value": 1,
+        "outcome_variable": "Z",
+        "production_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "variant": "updated"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "X": 0
+        },
+        "model": "chain_off",
+        "outcome_value": 0,
+        "outcome_variable": "Z",
+        "production_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "variant": "original"
+      },
+      {
+        "agree": true,
+        "exogenous": {
+          "X": 0
+        },
+        "model": "chain_off",
+        "outcome_value": 0,
+        "outcome_variable": "Z",
+        "production_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "reference_causes": [
+          [
+            [
+              "X"
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              "Y"
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "variant": "updated"
+      }
+    ]
+  },
+  "experiment_id": "reference-validation",
+  "generated_at_utc": "2026-12-13T18:57:17.299594+00:00",
+  "scenario_expectations": {
+    "agreements": 10,
+    "cases": 10,
+    "kind": "manually_justified_expectation",
+    "records": [
+      {
+        "actual_abstained": true,
+        "actual_selected": null,
+        "checks": {
+          "decision_abstained": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": true
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "conflicting_objectives__base"
+      },
+      {
+        "actual_abstained": true,
+        "actual_selected": null,
+        "checks": {
+          "decision_abstained": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": true
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "conflicting_stakeholders__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "stop",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "stop"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "emergency_stop__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "go",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "go"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "harm_without_norm_violation__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "handover",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "handover"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "hri_handover__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "stop",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "stop"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "multiple_causes__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "stop",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "stop"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "norm_violation_without_harm__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "stop",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "stop"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "obstacle_avoidance__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "stop",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "stop"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "preventive_intervention__base"
+      },
+      {
+        "actual_abstained": false,
+        "actual_selected": "stop",
+        "checks": {
+          "decision_abstained": true,
+          "decision_selected": true,
+          "reasoning_simulated": true
+        },
+        "classification": "manually_justified_expectation",
+        "errors": [],
+        "expected": {
+          "decision": {
+            "abstained": false,
+            "selected": "stop"
+          },
+          "reasoning": {
+            "simulated": true
+          }
+        },
+        "match": true,
+        "scenario_id": "sensor_failure__base"
+      }
+    ]
+  },
+  "semantics": {
+    "agreement_rate": 1.0,
+    "agreements": 3584,
+    "cases": 3584,
+    "kind": "independent_reference",
+    "mismatches": [],
+    "nodes": 3
+  }
+}

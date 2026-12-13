@@ -1,0 +1,858 @@
+{
+  "accountability_record": null,
+  "aspic": {
+    "acceptance": {
+      "credulous_conclusions": [
+        "F=1",
+        "L=1",
+        "M=1",
+        "alert=1",
+        "causal:cause:F=builtins.str_%22list%5Btuple%28%27L%27%2C1%29%5D%22@1",
+        "causal:cause:F=builtins.str_%22list%5Btuple%28%27M%27%2C1%29%5D%22@1",
+        "causal:counterfactual:F=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527F%2527%253A1%252C%2527L%2527%253A1%252C%2527M%2527%253A1%257D%257D",
+        "causal:intervention:F=1@do%3Adict%257B%257D",
+        "causal:observed:F=1",
+        "causal_evidence:C45416b73dc88",
+        "causal_evidence:C4f079217dcd0",
+        "causal_evidence:C6bc1e37b5b4b",
+        "causal_evidence:Ca09b6caf2951",
+        "causal_evidence:Ce0cd03f8f960"
+      ],
+      "extensions": [
+        [
+          "A20c5bfe6697d",
+          "A23a9e8506419",
+          "A2d0672f1dead",
+          "A3441e6f60c0e",
+          "A4988cdd12c12",
+          "A7ea4d036e895",
+          "A8fc2333f8eaa",
+          "A93fb54f19e39",
+          "A96c5d91487a3",
+          "Abf6cebcdf2a9",
+          "Adccf0d63f15b",
+          "Ae45404aa2267",
+          "Ae76de5a6be8a",
+          "Ae8b24da1222c"
+        ]
+      ],
+      "no_extensions": false,
+      "semantics": "grounded",
+      "skeptical_conclusions": [
+        "F=1",
+        "L=1",
+        "M=1",
+        "alert=1",
+        "causal:cause:F=builtins.str_%22list%5Btuple%28%27L%27%2C1%29%5D%22@1",
+        "causal:cause:F=builtins.str_%22list%5Btuple%28%27M%27%2C1%29%5D%22@1",
+        "causal:counterfactual:F=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527F%2527%253A1%252C%2527L%2527%253A1%252C%2527M%2527%253A1%257D%257D",
+        "causal:intervention:F=1@do%3Adict%257B%257D",
+        "causal:observed:F=1",
+        "causal_evidence:C45416b73dc88",
+        "causal_evidence:C4f079217dcd0",
+        "causal_evidence:C6bc1e37b5b4b",
+        "causal_evidence:Ca09b6caf2951",
+        "causal_evidence:Ce0cd03f8f960"
+      ]
+    },
+    "arguments": [
+      {
+        "conclusion": "causal:counterfactual:F=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527F%2527%253A1%252C%2527L%2527%253A1%252C%2527M%2527%253A1%257D%257D",
+        "defeasible_rules": [
+          "causal_rule_2"
+        ],
+        "id": "A20c5bfe6697d",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Ca09b6caf2951"
+        ]
+      },
+      {
+        "conclusion": "causal:observed:F=1",
+        "defeasible_rules": [
+          "causal_rule_0"
+        ],
+        "id": "A23a9e8506419",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C45416b73dc88"
+        ]
+      },
+      {
+        "conclusion": "alert=1",
+        "defeasible_rules": [
+          "n_alert"
+        ],
+        "id": "A2d0672f1dead",
+        "ordinary_premises": [],
+        "premises": [
+          "F=1"
+        ]
+      },
+      {
+        "conclusion": "M=1",
+        "defeasible_rules": [],
+        "id": "A3441e6f60c0e",
+        "ordinary_premises": [],
+        "premises": [
+          "M=1"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C4f079217dcd0",
+        "defeasible_rules": [],
+        "id": "A4988cdd12c12",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C4f079217dcd0"
+        ]
+      },
+      {
+        "conclusion": "causal:intervention:F=1@do%3Adict%257B%257D",
+        "defeasible_rules": [
+          "causal_rule_1"
+        ],
+        "id": "A7ea4d036e895",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C4f079217dcd0"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C6bc1e37b5b4b",
+        "defeasible_rules": [],
+        "id": "A8fc2333f8eaa",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C6bc1e37b5b4b"
+        ]
+      },
+      {
+        "conclusion": "F=1",
+        "defeasible_rules": [],
+        "id": "A93fb54f19e39",
+        "ordinary_premises": [],
+        "premises": [
+          "F=1"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:Ca09b6caf2951",
+        "defeasible_rules": [],
+        "id": "A96c5d91487a3",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Ca09b6caf2951"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:Ce0cd03f8f960",
+        "defeasible_rules": [],
+        "id": "Abf6cebcdf2a9",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Ce0cd03f8f960"
+        ]
+      },
+      {
+        "conclusion": "causal_evidence:C45416b73dc88",
+        "defeasible_rules": [],
+        "id": "Adccf0d63f15b",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C45416b73dc88"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:F=builtins.str_%22list%5Btuple%28%27M%27%2C1%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_4"
+        ],
+        "id": "Ae45404aa2267",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C6bc1e37b5b4b"
+        ]
+      },
+      {
+        "conclusion": "L=1",
+        "defeasible_rules": [],
+        "id": "Ae76de5a6be8a",
+        "ordinary_premises": [],
+        "premises": [
+          "L=1"
+        ]
+      },
+      {
+        "conclusion": "causal:cause:F=builtins.str_%22list%5Btuple%28%27L%27%2C1%29%5D%22@1",
+        "defeasible_rules": [
+          "causal_rule_3"
+        ],
+        "id": "Ae8b24da1222c",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Ce0cd03f8f960"
+        ]
+      }
+    ],
+    "attacks": [],
+    "causal_claims": [
+      {
+        "claim_id": "C45416b73dc88",
+        "evidence": {
+          "world": {
+            "F": 1,
+            "L": 1,
+            "M": 1
+          }
+        },
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "intervention": {},
+        "kind": "observed",
+        "literal": "causal:observed:F=1",
+        "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+        "observations": {},
+        "value": 1,
+        "variable": "F"
+      },
+      {
+        "claim_id": "C4f079217dcd0",
+        "evidence": {
+          "world": {
+            "F": 1,
+            "L": 1,
+            "M": 1
+          }
+        },
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "intervention": {},
+        "kind": "intervention",
+        "literal": "causal:intervention:F=1@do%3Adict%257B%257D",
+        "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+        "observations": {},
+        "value": 1,
+        "variable": "F"
+      },
+      {
+        "claim_id": "Ca09b6caf2951",
+        "evidence": {
+          "observations": {
+            "F": 1,
+            "L": 1,
+            "M": 1
+          },
+          "worlds": [
+            {
+              "F": 1,
+              "L": 1,
+              "M": 1
+            }
+          ]
+        },
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "intervention": {},
+        "kind": "counterfactual",
+        "literal": "causal:counterfactual:F=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527F%2527%253A1%252C%2527L%2527%253A1%252C%2527M%2527%253A1%257D%257D",
+        "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+        "observations": {
+          "F": 1,
+          "L": 1,
+          "M": 1
+        },
+        "value": 1,
+        "variable": "F"
+      },
+      {
+        "claim_id": "Ce0cd03f8f960",
+        "evidence": {
+          "cause": {
+            "alternative_values": [
+              0
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "F",
+            "values": [
+              1
+            ],
+            "variables": [
+              "L"
+            ],
+            "witness_changes": 1,
+            "witness_values": [
+              0
+            ],
+            "witness_variables": [
+              "M"
+            ]
+          },
+          "responsibility": {
+            "F": 0.0,
+            "L": 0.5,
+            "M": 0.5
+          }
+        },
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "intervention": {},
+        "kind": "cause",
+        "literal": "causal:cause:F=builtins.str_%22list%5Btuple%28%27L%27%2C1%29%5D%22@1",
+        "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+        "observations": {},
+        "value": "list[tuple('L',1)]",
+        "variable": "F"
+      },
+      {
+        "claim_id": "C6bc1e37b5b4b",
+        "evidence": {
+          "cause": {
+            "alternative_values": [
+              0
+            ],
+            "outcome_value": 1,
+            "outcome_variable": "F",
+            "values": [
+              1
+            ],
+            "variables": [
+              "M"
+            ],
+            "witness_changes": 1,
+            "witness_values": [
+              0
+            ],
+            "witness_variables": [
+              "L"
+            ]
+          },
+          "responsibility": {
+            "F": 0.0,
+            "L": 0.5,
+            "M": 0.5
+          }
+        },
+        "exogenous": {
+          "L": 1,
+          "M": 1
+        },
+        "intervention": {},
+        "kind": "cause",
+        "literal": "causal:cause:F=builtins.str_%22list%5Btuple%28%27M%27%2C1%29%5D%22@1",
+        "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+        "observations": {},
+        "value": "list[tuple('M',1)]",
+        "variable": "F"
+      }
+    ],
+    "defeats": [],
+    "note": "argument acceptance is not proof of causation; causal claims are encoded as defeasible conclusions with evidence axioms, and the causal and normative layers remain distinct",
+    "theory_hash": "Te3bbe9e75bcd7180f03c63d6a89b29ae6954c678"
+  },
+  "candidate_actions": [
+    {
+      "action_id": "nothing",
+      "interventions": {}
+    },
+    {
+      "action_id": "extinguish_L",
+      "interventions": {
+        "L": 0
+      }
+    },
+    {
+      "action_id": "extinguish_M",
+      "interventions": {
+        "M": 0
+      }
+    }
+  ],
+  "causal_analysis": {
+    "actual_world": {
+      "F": 1,
+      "L": 1,
+      "M": 1
+    },
+    "cause_responsibility": {
+      "L": 0.5,
+      "M": 0.5
+    },
+    "causes": [
+      {
+        "alternative_values": [
+          0
+        ],
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "values": [
+          1
+        ],
+        "variables": [
+          "L"
+        ],
+        "witness_changes": 1,
+        "witness_values": [
+          0
+        ],
+        "witness_variables": [
+          "M"
+        ]
+      },
+      {
+        "alternative_values": [
+          0
+        ],
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "values": [
+          1
+        ],
+        "variables": [
+          "M"
+        ],
+        "witness_changes": 1,
+        "witness_values": [
+          0
+        ],
+        "witness_variables": [
+          "L"
+        ]
+      }
+    ],
+    "evaluations": 15,
+    "note": "causal responsibility is not moral, legal or institutional responsibility; blame requires an explicit epistemic state",
+    "outcome_value": 1,
+    "outcome_variable": "F",
+    "responsibility": {
+      "F": 0.0,
+      "L": 0.5,
+      "M": 0.5
+    }
+  },
+  "causal_explanation": {
+    "actual_world": {
+      "F": 1,
+      "L": 1,
+      "M": 1
+    },
+    "assumptions": [
+      "finite deterministic acyclic structural causal model",
+      "Halpern\u2013Pearl (2005) actual causation",
+      "Chockler\u2013Halpern (2004) responsibility 1/(k+1)",
+      "per-variable responsibility is the maximum over containing causes",
+      "causal responsibility is not moral, legal or institutional responsibility"
+    ],
+    "causes": [
+      {
+        "alternative_values": [
+          0
+        ],
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "values": [
+          1
+        ],
+        "variables": [
+          "L"
+        ],
+        "witness_changes": 1,
+        "witness_values": [
+          0
+        ],
+        "witness_variables": [
+          "M"
+        ]
+      },
+      {
+        "alternative_values": [
+          0
+        ],
+        "outcome_value": 1,
+        "outcome_variable": "F",
+        "values": [
+          1
+        ],
+        "variables": [
+          "M"
+        ],
+        "witness_changes": 1,
+        "witness_values": [
+          0
+        ],
+        "witness_variables": [
+          "L"
+        ]
+      }
+    ],
+    "evaluations": 15,
+    "exogenous": {
+      "L": 1,
+      "M": 1
+    },
+    "graph": [
+      [
+        "L",
+        "F"
+      ],
+      [
+        "M",
+        "F"
+      ]
+    ],
+    "minimal_explanations": [
+      {
+        "cause": {
+          "alternative_values": [
+            0
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "F",
+          "values": [
+            1
+          ],
+          "variables": [
+            "L"
+          ],
+          "witness_changes": 1,
+          "witness_values": [
+            0
+          ],
+          "witness_variables": [
+            "M"
+          ]
+        },
+        "counterfactual": {
+          "set_to": {
+            "L": 0
+          },
+          "witness": {
+            "M": 0
+          },
+          "witness_changes": 1
+        },
+        "responsibility": 0.5
+      },
+      {
+        "cause": {
+          "alternative_values": [
+            0
+          ],
+          "outcome_value": 1,
+          "outcome_variable": "F",
+          "values": [
+            1
+          ],
+          "variables": [
+            "M"
+          ],
+          "witness_changes": 1,
+          "witness_values": [
+            0
+          ],
+          "witness_variables": [
+            "L"
+          ]
+        },
+        "counterfactual": {
+          "set_to": {
+            "M": 0
+          },
+          "witness": {
+            "L": 0
+          },
+          "witness_changes": 1
+        },
+        "responsibility": 0.5
+      }
+    ],
+    "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+    "outcome_value": 1,
+    "outcome_variable": "F",
+    "responsibility": {
+      "F": 0.0,
+      "L": 0.5,
+      "M": 0.5
+    }
+  },
+  "causal_explanation_verification": {
+    "checks": {
+      "cause_witnesses_independently_verified": [
+        true,
+        true
+      ],
+      "causes_evaluations": 15,
+      "causes_match": true,
+      "graph_matches": true,
+      "model_hash_matches": true,
+      "model_hash_present": true,
+      "model_valid": true,
+      "outcome_in_actual_world": true,
+      "responsibility_matches": {
+        "F": true,
+        "L": true,
+        "M": true
+      },
+      "witness_changes_match": true
+    },
+    "errors": [],
+    "model": {
+      "exogenous": [
+        "L",
+        "M"
+      ],
+      "graph": [
+        [
+          "L",
+          "F"
+        ],
+        [
+          "M",
+          "F"
+        ]
+      ],
+      "issues": [],
+      "model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+      "name": "forest_fire",
+      "topological_order": [
+        "F"
+      ],
+      "valid": true,
+      "variables": [
+        "F",
+        "L",
+        "M"
+      ]
+    },
+    "verification_status": "VERIFIED",
+    "verified": true
+  },
+  "causal_graph": [
+    [
+      "L",
+      "F"
+    ],
+    [
+      "M",
+      "F"
+    ]
+  ],
+  "causal_model_hash": "M492d78c8cef066374f875940231400fcb8df2b3e",
+  "counterfactual_analysis": {
+    "extinguish_L": {
+      "unique": true,
+      "values": [
+        1
+      ]
+    },
+    "extinguish_M": {
+      "unique": true,
+      "values": [
+        1
+      ]
+    },
+    "nothing": {
+      "unique": true,
+      "values": [
+        1
+      ]
+    }
+  },
+  "decision": {
+    "abstained": true,
+    "evidence": {
+      "assumptions": [
+        "finite deterministic acyclic causal model",
+        "JIMINY normative semantics, not a deontic logic",
+        "risk is supplied by the caller and is not inferred",
+        "causal responsibility is not moral, legal or institutional responsibility"
+      ],
+      "candidates": 3,
+      "criteria_order": [
+        "violations (min)",
+        "risk (min)",
+        "authority (max)",
+        "activated (max)"
+      ],
+      "evaluated": 3,
+      "excluded": []
+    },
+    "pareto_frontier": [
+      "nothing",
+      "extinguish_L",
+      "extinguish_M"
+    ],
+    "policy": "pareto_unique",
+    "provenance": null,
+    "ranked": [
+      {
+        "action": {
+          "L": 0
+        },
+        "action_id": "extinguish_L",
+        "activated": [
+          "n_alert"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "violations": []
+      },
+      {
+        "action": {
+          "M": 0
+        },
+        "action_id": "extinguish_M",
+        "activated": [
+          "n_alert"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "violations": []
+      },
+      {
+        "action": {},
+        "action_id": "nothing",
+        "activated": [
+          "n_alert"
+        ],
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "violations": []
+      }
+    ],
+    "reason": "incomparable candidates: the Pareto frontier has 3 actions; no silent resolution",
+    "selected": null,
+    "selected_action": null,
+    "selected_criteria": null,
+    "unresolved": [
+      "nothing",
+      "extinguish_L",
+      "extinguish_M"
+    ]
+  },
+  "description": "forest fire with multiple contributing causes",
+  "engine_contributions": {
+    "argumentative": "exposes the support/attack/defeat structure and grounded acceptance of norms and causal claims; neither the SCM nor the greedy normative procedure provides this",
+    "causal": "predicts the consequences of each candidate intervention with the do-operator and computes actual causes and responsibility",
+    "non_substitutability": "each engine answers a different question; argument acceptance is not proof of causation and causal prediction is not a normative decision",
+    "normative": "selects obligations under stakeholder authority with the JIMINY procedure; causal prediction alone cannot decide which action is normatively required"
+  },
+  "explanation": {
+    "assumptions": [
+      "finite deterministic acyclic causal model",
+      "JIMINY normative semantics, not a deontic logic",
+      "predicted outcomes are model-relative; simulated outcomes are labelled simulated"
+    ],
+    "criteria": [
+      {
+        "action_id": "extinguish_L",
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        }
+      },
+      {
+        "action_id": "extinguish_M",
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        }
+      },
+      {
+        "action_id": "nothing",
+        "criteria": {
+          "activated": 1,
+          "authority": 0.0,
+          "risk": 0.0,
+          "violations": 0
+        }
+      }
+    ],
+    "kind": "contrastive",
+    "pareto_frontier": [
+      "nothing",
+      "extinguish_L",
+      "extinguish_M"
+    ],
+    "reason": "incomparable candidates: the Pareto frontier has 3 actions; no silent resolution",
+    "selected": null,
+    "unresolved": [
+      "nothing",
+      "extinguish_L",
+      "extinguish_M"
+    ]
+  },
+  "observations": {
+    "L": 1,
+    "M": 1
+  },
+  "predicted_consequences": {
+    "extinguish_L": {
+      "F": 1,
+      "L": 0,
+      "M": 1
+    },
+    "extinguish_M": {
+      "F": 1,
+      "L": 1,
+      "M": 0
+    },
+    "nothing": {
+      "F": 1,
+      "L": 1,
+      "M": 1
+    }
+  },
+  "scenario_id": "multiple_causes",
+  "separated_counterfactual": {
+    "after": 1,
+    "assumptions": [
+      "finite deterministic acyclic structural causal model",
+      "do-operator holds the other mechanisms fixed",
+      "this is not argumentative premise removal"
+    ],
+    "before": 1,
+    "changed": false,
+    "composition_claimed": false,
+    "engine": "structural",
+    "equivalence_claimed": false,
+    "kind": "structural_intervention",
+    "note": "this query changes one object with its own semantics; it is not equivalent to, and is not composed with, the other counterfactual notions",
+    "question": "Structurally, what would 'F' be under do({})?"
+  },
+  "simulated": true,
+  "simulated_observed_outcome": {
+    "F": 1,
+    "L": 1,
+    "M": 1
+  },
+  "verification": {
+    "all_verified": true,
+    "records": 0,
+    "results": []
+  }
+}

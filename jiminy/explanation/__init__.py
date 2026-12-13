@@ -41,7 +41,11 @@ from .schema import (
     make_explanation_id,
     payload_class,
 )
-from .verification import verify_explanation_record
+from .verification import (
+    apply_verification,
+    assess_completeness,
+    verify_explanation_record,
+)
 
 __all__ = [
     "SCHEMA_VERSION",
@@ -60,6 +64,8 @@ __all__ = [
     "NormativePayload",
     "VerificationStatus",
     "answer_hash",
+    "apply_verification",
+    "assess_completeness",
     "build_accountability_explanation",
     "build_argumentative_explanation",
     "build_causal_explanation",

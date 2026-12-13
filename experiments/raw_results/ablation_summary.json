@@ -1,0 +1,190 @@
+{
+  "experiment_id": "ablation-C0-C5",
+  "generated_at_utc": "2026-12-13T19:31:29.888086+00:00",
+  "repeat": 1,
+  "scenario_count": 90,
+  "seed": 20261213,
+  "summaries": {
+    "C0": {
+      "applicable": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "configuration": "C0",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "explanation_verification_success_rate": null,
+      "max_duration_seconds": 0.00023516698274761438,
+      "max_peak_memory_bytes": 7351.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 0.00010771552204257912,
+      "mean_norm_compliance": 0.8174074074074074,
+      "median_duration_seconds": 0.00010422398918308318,
+      "runs": 90,
+      "scenarios": 90,
+      "stages": [
+        "normative"
+      ],
+      "timeouts": 0
+    },
+    "C1": {
+      "applicable": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": false
+      },
+      "configuration": "C1",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "argumentative"
+      ],
+      "explanation_verification_success_rate": null,
+      "max_duration_seconds": 0.003554269002052024,
+      "max_peak_memory_bytes": 47352.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 0.001496382465120405,
+      "mean_norm_compliance": null,
+      "median_duration_seconds": 0.0014380580105353147,
+      "runs": 90,
+      "scenarios": 90,
+      "stages": [
+        "aspic"
+      ],
+      "timeouts": 0
+    },
+    "C2": {
+      "applicable": {
+        "aspic": false,
+        "causal": true,
+        "decision": false,
+        "normative": false
+      },
+      "configuration": "C2",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "causal",
+        "counterfactual"
+      ],
+      "explanation_verification_success_rate": 1.0,
+      "max_duration_seconds": 63.4966756470094,
+      "max_peak_memory_bytes": 6831826.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 4.0459945502322325,
+      "mean_norm_compliance": null,
+      "median_duration_seconds": 0.18799240901716985,
+      "runs": 90,
+      "scenarios": 90,
+      "stages": [
+        "causal"
+      ],
+      "timeouts": 0
+    },
+    "C3": {
+      "applicable": {
+        "aspic": true,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "configuration": "C3",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "argumentative",
+        "logical",
+        "normative"
+      ],
+      "explanation_verification_success_rate": null,
+      "max_duration_seconds": 0.0040175610047299415,
+      "max_peak_memory_bytes": 37527.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 0.001733680266705859,
+      "mean_norm_compliance": 0.8174074074074074,
+      "median_duration_seconds": 0.0016251399938482791,
+      "runs": 90,
+      "scenarios": 90,
+      "stages": [
+        "aspic",
+        "normative"
+      ],
+      "timeouts": 0
+    },
+    "C4": {
+      "applicable": {
+        "aspic": false,
+        "causal": true,
+        "decision": false,
+        "normative": true
+      },
+      "configuration": "C4",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "causal",
+        "counterfactual",
+        "logical",
+        "normative"
+      ],
+      "explanation_verification_success_rate": 1.0,
+      "max_duration_seconds": 66.37900758901378,
+      "max_peak_memory_bytes": 6869871.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 4.152662048176475,
+      "mean_norm_compliance": 0.4842592592592594,
+      "median_duration_seconds": 0.18806015502195805,
+      "runs": 90,
+      "scenarios": 90,
+      "stages": [
+        "causal",
+        "normative"
+      ],
+      "timeouts": 0
+    },
+    "C5": {
+      "applicable": {
+        "aspic": true,
+        "causal": true,
+        "decision": true,
+        "normative": true
+      },
+      "configuration": "C5",
+      "errors": 0,
+      "expected_match_rate": 1.0,
+      "explanation_kinds_available": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_verification_success_rate": 1.0,
+      "max_duration_seconds": 65.32457114997669,
+      "max_peak_memory_bytes": 6908493.0,
+      "mean_decision_violations": 1.1791044776119404,
+      "mean_duration_seconds": 4.043038591443716,
+      "mean_norm_compliance": 0.4842592592592594,
+      "median_duration_seconds": 0.190962660999503,
+      "runs": 90,
+      "scenarios": 90,
+      "stages": [
+        "aspic",
+        "causal",
+        "decision",
+        "normative"
+      ],
+      "timeouts": 0
+    }
+  }
+}

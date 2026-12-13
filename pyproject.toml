@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jiminy-engine"
-version = "0.1.0"
+version = "0.3.0"
 description = "Jiminy normative reasoning engine with an opt-in ASPIC+ subsystem"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -31,6 +31,7 @@ packages = [
     "jiminy.causal",
     "jiminy.decision",
     "jiminy.explanation",
+    "jiminy.reasoning",
     "jiminy.scenario",
     "jiminy.evaluation",
     "jiminy.visualization",

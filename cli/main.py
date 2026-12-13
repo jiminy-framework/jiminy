@@ -24,6 +24,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
+from jiminy.aspic.explanations import theory_hash
 from jiminy.aspic.integration import from_jiminy
 from jiminy.causal.aspic_bridge import (
     claims_from_model,
@@ -41,6 +42,8 @@ from jiminy.evaluation import (
     new_experiment_id,
 )
 from jiminy.explanation import (
+    apply_verification,
+    assess_completeness,
     build_accountability_explanation,
     build_argumentative_explanation,
     build_causal_explanation,
@@ -105,7 +108,10 @@ def _prepare(scenario: Any) -> SimpleNamespace:
         risk=dict(scenario.risk),
     )
     decision = engine.decide(
-        list(scenario.candidate_actions), policy=scenario.policy
+        list(scenario.candidate_actions),
+        policy=scenario.policy,
+        baseline_outcome=world[scenario.outcome_variable],
+        outcome_variable=scenario.outcome_variable,
     )
     selected_interventions = (
         dict(decision.selected.interventions)
@@ -301,7 +307,22 @@ def _build_explanations(prep: SimpleNamespace) -> Dict[str, Any]:
             ),
         },
         semantics="grounded",
+        provenance={"theory_hash": theory_hash(prep.merged_theory)},
     )
+    if prep.decision.selected_result is not None:
+        from jiminy.causal.normative import AuditTrail
+
+        trail = AuditTrail()
+        accountability_record = trail.append_result(
+            prep.decision.selected_result,
+            decision_id=f"{prep.scenario.scenario_id}:decision",
+            event_id=f"{prep.scenario.scenario_id}:event",
+            agent_id=f"{prep.scenario.scenario_id}:agent",
+            model_version=prep.scenario.model.hash(),
+        )
+        explanations["accountability"] = build_accountability_explanation(
+            accountability_record
+        )
     return explanations
 
 
@@ -525,6 +546,22 @@ def cmd_explain(args: argparse.Namespace) -> int:
     scenario = load_scenario_file(args.scenario)
     prep = _prepare(scenario)
     explanations = _build_explanations(prep)
+    for kind, explanation in explanations.items():
+        if kind in {"causal", "counterfactual"}:
+            report = verify_explanation_record(explanation, model=scenario.model)
+            completeness = assess_completeness(explanation, model=scenario.model)
+        elif kind == "argumentative":
+            report = verify_explanation_record(
+                explanation, theory=prep.merged_theory
+            )
+            completeness = assess_completeness(
+                explanation, theory=prep.merged_theory
+            )
+        else:
+            report = verify_explanation_record(explanation)
+            completeness = assess_completeness(explanation)
+        apply_verification(explanation, report)
+        apply_verification(explanation, completeness)
     payload = {
         "scenario_id": scenario.scenario_id,
         "simulated": True,

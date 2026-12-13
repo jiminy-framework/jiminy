@@ -1,0 +1,15 @@
+flowchart LR
+  n0["Act: stop [REJECTED]"]
+  class n0 candidate_action
+  n1["Selected: go [ACCEPTED]"]
+  class n1 selected_action
+  n2["Evid: activated=1, authority=5.0, risk=0.0, violations=1"]
+  class n2 evidence
+  n3["Evid: activated=1, authority=1.0, risk=0.0, violations=1"]
+  class n3 evidence
+  n1 -->|"justifies"| n2
+  n1 -->|"outranks"| n0
+  n0 -->|"justifies"| n3
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef selected_action fill:#2ca02c,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

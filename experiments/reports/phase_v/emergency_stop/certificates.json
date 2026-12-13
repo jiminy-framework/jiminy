@@ -1,0 +1,1101 @@
+{
+  "aspic": {
+    "acceptance": {
+      "accepted": true,
+      "extensions": [
+        {
+          "certificate": {
+            "kind": "aspic_extension_membership",
+            "members": [
+              "A1725c8bc503c",
+              "A19f3a1915d93",
+              "A226de432e85e",
+              "A2c47248e756f",
+              "A4a72545fd715",
+              "A79c777771670",
+              "A87aa9e8ae54d",
+              "A9724333ef9f7",
+              "A9fee1cf25206",
+              "Acd316c95e19a",
+              "Ad60d83a3393e",
+              "Ae2087cc6e3f5",
+              "Ae33791649aaa",
+              "Affd5ef8f6979"
+            ],
+            "proves": {
+              "completeness": false,
+              "maximality": false,
+              "membership": true,
+              "note": "membership in one extension is a positive witness; it does not establish that the extension family is complete"
+            },
+            "semantics": "grounded"
+          },
+          "members": [
+            "A1725c8bc503c",
+            "A19f3a1915d93",
+            "A226de432e85e",
+            "A2c47248e756f",
+            "A4a72545fd715",
+            "A79c777771670",
+            "A87aa9e8ae54d",
+            "A9724333ef9f7",
+            "A9fee1cf25206",
+            "Acd316c95e19a",
+            "Ad60d83a3393e",
+            "Ae2087cc6e3f5",
+            "Ae33791649aaa",
+            "Affd5ef8f6979"
+          ]
+        }
+      ],
+      "kind": "aspic_acceptance",
+      "mode": "skeptical",
+      "no_extensions": false,
+      "proves": {
+        "completeness": true,
+        "note": "credulous acceptance is a positive witness (one extension); skeptical acceptance is a universal condition over all extensions and is verified by recomputation",
+        "positive_witness": false
+      },
+      "semantics": "grounded",
+      "value": "brake=0",
+      "verification": {
+        "checks": {
+          "claimed_acceptance_matches": true,
+          "extension_0_valid": true,
+          "recomputed_acceptance": true
+        },
+        "errors": [],
+        "proves": {
+          "completeness": true,
+          "note": "skeptical acceptance is verified by recomputing all extensions; the certificate itself is a universal claim",
+          "positive_witness": true
+        },
+        "verification_kind": "independent_acceptance_check",
+        "verification_status": "VERIFIED",
+        "verified": true
+      }
+    },
+    "arguments": [
+      {
+        "children": [
+          "A9724333ef9f7"
+        ],
+        "conclusion": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+        "id": "A1725c8bc503c",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cac1147bc84a7"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "causal_rule_3"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "causal_evidence:Cac1147bc84a7"
+          ],
+          "consequent": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1",
+          "kind": "defeasible",
+          "name": "causal_rule_3"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "causal_evidence:C3e0c4ba966a3",
+        "id": "A19f3a1915d93",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C3e0c4ba966a3"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [
+          "A9fee1cf25206"
+        ],
+        "conclusion": "brake=1",
+        "id": "A217ec31cf714",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "emergency=1"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "n_stop"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "emergency=1"
+          ],
+          "consequent": "brake=1",
+          "kind": "defeasible",
+          "name": "n_stop"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [
+          "A2c47248e756f"
+        ],
+        "conclusion": "causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D",
+        "id": "A226de432e85e",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cef614dc4af7d"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "causal_rule_1"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "causal_evidence:Cef614dc4af7d"
+          ],
+          "consequent": "causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D",
+          "kind": "defeasible",
+          "name": "causal_rule_1"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "causal_evidence:Cef614dc4af7d",
+        "id": "A2c47248e756f",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cef614dc4af7d"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [
+          "A19f3a1915d93"
+        ],
+        "conclusion": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27emergency%27%2C1%29%5D%22@1",
+        "id": "A4a72545fd715",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C3e0c4ba966a3"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "causal_rule_4"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "causal_evidence:C3e0c4ba966a3"
+          ],
+          "consequent": "causal:cause:collision=builtins.str_%22list%5Btuple%28%27emergency%27%2C1%29%5D%22@1",
+          "kind": "defeasible",
+          "name": "causal_rule_4"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "brake=0",
+        "id": "A79c777771670",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "brake=0"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [
+          "Ad60d83a3393e"
+        ],
+        "conclusion": "causal:observed:collision=1",
+        "id": "A87aa9e8ae54d",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cf292fd5cc4ac"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "causal_rule_0"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "causal_evidence:Cf292fd5cc4ac"
+          ],
+          "consequent": "causal:observed:collision=1",
+          "kind": "defeasible",
+          "name": "causal_rule_0"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "causal_evidence:Cac1147bc84a7",
+        "id": "A9724333ef9f7",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cac1147bc84a7"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "emergency=1",
+        "id": "A9fee1cf25206",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "emergency=1"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [
+          "Ae2087cc6e3f5"
+        ],
+        "conclusion": "causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527emergency%2527%253A1%257D%257D",
+        "id": "Acd316c95e19a",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9dcaa76fc48d"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "causal_rule_2"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "causal_evidence:C9dcaa76fc48d"
+          ],
+          "consequent": "causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527emergency%2527%253A1%257D%257D",
+          "kind": "defeasible",
+          "name": "causal_rule_2"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "causal_evidence:Cf292fd5cc4ac",
+        "id": "Ad60d83a3393e",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:Cf292fd5cc4ac"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "causal_evidence:C9dcaa76fc48d",
+        "id": "Ae2087cc6e3f5",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "causal_evidence:C9dcaa76fc48d"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [
+          "A9fee1cf25206"
+        ],
+        "conclusion": "brake=0",
+        "id": "Ae33791649aaa",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "emergency=1"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [
+          "n_go"
+        ],
+        "top_rule": {
+          "antecedents": [
+            "emergency=1"
+          ],
+          "consequent": "brake=0",
+          "kind": "defeasible",
+          "name": "n_go"
+        },
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "children": [],
+        "conclusion": "collision=1",
+        "id": "Affd5ef8f6979",
+        "kind": "aspic_argument",
+        "ordinary_premises": [],
+        "premises": [
+          "collision=1"
+        ],
+        "proves": {
+          "completeness": false,
+          "derivation": true,
+          "note": "a derivation certificate establishes one argument, not that the argument set is complete"
+        },
+        "rules": [],
+        "top_rule": null,
+        "verification": {
+          "checks": {
+            "argument_exists": true,
+            "children_match": true,
+            "conclusion_matches": true,
+            "ordinary_premises_match": true,
+            "premises_in_knowledge_base": true,
+            "premises_match": true,
+            "rules_in_theory": true,
+            "rules_match": true,
+            "top_rule_matches": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "derivation": true,
+            "note": "the verifier rebuilds the argument set and checks the claimed derivation; it does not prove argument-set completeness"
+          },
+          "verification_kind": "independent_derivation_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      }
+    ],
+    "attacks": [
+      {
+        "attack_kind": "rebut",
+        "attacker": "A79c777771670",
+        "element": "brake=1",
+        "id": "X1b386b311661",
+        "kind": "aspic_attack",
+        "preference_independent": false,
+        "proves": {
+          "completeness": false,
+          "positive_witness": true
+        },
+        "rebut": "restricted",
+        "target": "A217ec31cf714",
+        "verification": {
+          "checks": {
+            "arguments_exist": true,
+            "attack_exists": true,
+            "attack_kind_matches": true,
+            "contrariness_direction": true,
+            "element_matches": true,
+            "preference_independence_matches": true,
+            "witness_is_subargument_of_target": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_attack_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": "A217ec31cf714"
+      },
+      {
+        "attack_kind": "rebut",
+        "attacker": "A217ec31cf714",
+        "element": "brake=0",
+        "id": "X7e39392c55bc",
+        "kind": "aspic_attack",
+        "preference_independent": false,
+        "proves": {
+          "completeness": false,
+          "positive_witness": true
+        },
+        "rebut": "restricted",
+        "target": "Ae33791649aaa",
+        "verification": {
+          "checks": {
+            "arguments_exist": true,
+            "attack_exists": true,
+            "attack_kind_matches": true,
+            "contrariness_direction": true,
+            "element_matches": true,
+            "preference_independence_matches": true,
+            "witness_is_subargument_of_target": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_attack_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": "Ae33791649aaa"
+      },
+      {
+        "attack_kind": "rebut",
+        "attacker": "Ae33791649aaa",
+        "element": "brake=1",
+        "id": "Xba00aeb9df55",
+        "kind": "aspic_attack",
+        "preference_independent": false,
+        "proves": {
+          "completeness": false,
+          "positive_witness": true
+        },
+        "rebut": "restricted",
+        "target": "A217ec31cf714",
+        "verification": {
+          "checks": {
+            "arguments_exist": true,
+            "attack_exists": true,
+            "attack_kind_matches": true,
+            "contrariness_direction": true,
+            "element_matches": true,
+            "preference_independence_matches": true,
+            "witness_is_subargument_of_target": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_attack_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        },
+        "witness": "A217ec31cf714"
+      }
+    ],
+    "defeats": [
+      {
+        "attack": {
+          "attack_kind": "rebut",
+          "attacker": "A79c777771670",
+          "element": "brake=1",
+          "id": "X1b386b311661",
+          "kind": "aspic_attack",
+          "preference_independent": false,
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "rebut": "restricted",
+          "target": "A217ec31cf714",
+          "witness": "A217ec31cf714"
+        },
+        "comparison": "elitist",
+        "id": "D38e4f5a73cbb",
+        "kind": "aspic_defeat",
+        "ordering": "last_link",
+        "preference": "last_link/elitist/not-weaker",
+        "proves": {
+          "completeness": false,
+          "positive_witness": true
+        },
+        "reason": "attacker is not weaker than the attacked subargument",
+        "rebut": "restricted",
+        "verification": {
+          "checks": {
+            "attack_verified": true,
+            "defeat_exists": true,
+            "preference_matches": true,
+            "reason_matches": true,
+            "rebut_consistent": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_defeat_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      },
+      {
+        "attack": {
+          "attack_kind": "rebut",
+          "attacker": "A217ec31cf714",
+          "element": "brake=0",
+          "id": "X7e39392c55bc",
+          "kind": "aspic_attack",
+          "preference_independent": false,
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "rebut": "restricted",
+          "target": "Ae33791649aaa",
+          "witness": "Ae33791649aaa"
+        },
+        "comparison": "elitist",
+        "id": "Deb53d35e56fc",
+        "kind": "aspic_defeat",
+        "ordering": "last_link",
+        "preference": "last_link/elitist/not-weaker",
+        "proves": {
+          "completeness": false,
+          "positive_witness": true
+        },
+        "reason": "attacker is not weaker than the attacked subargument",
+        "rebut": "restricted",
+        "verification": {
+          "checks": {
+            "attack_verified": true,
+            "defeat_exists": true,
+            "preference_matches": true,
+            "reason_matches": true,
+            "rebut_consistent": true
+          },
+          "errors": [],
+          "proves": {
+            "completeness": false,
+            "positive_witness": true
+          },
+          "verification_kind": "independent_defeat_check",
+          "verification_status": "VERIFIED",
+          "verified": true
+        }
+      }
+    ]
+  },
+  "causal": [
+    {
+      "alternative_values": [
+        1
+      ],
+      "cause": {
+        "values": [
+          0
+        ],
+        "variables": [
+          "brake"
+        ]
+      },
+      "exclude_outcome": true,
+      "exogenous": {
+        "emergency": 1
+      },
+      "kind": "causal_cause_witness",
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "model_hash": "Mb71b277eab722acbaacd5c506dc64827aefebbf2",
+      "outcome_value": 1,
+      "outcome_variable": "collision",
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "responsibility": 1.0,
+      "variant": "original",
+      "verification": {
+        "checks": {
+          "ac1": true,
+          "ac2a": true,
+          "ac2b": true,
+          "ac2b_obligations_checked": 4,
+          "model_hash_matches": true,
+          "no_duplicate_cause_variables": true,
+          "no_duplicate_witness_variables": true,
+          "responsibility_matches": true,
+          "self_cause_rejected": true,
+          "well_formed": true,
+          "witness_changes_matches": true
+        },
+        "errors": [],
+        "model_hash": "Mb71b277eab722acbaacd5c506dc64827aefebbf2",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "verification_kind": "independent_witness_check",
+        "verification_status": "VERIFIED",
+        "verified": true
+      },
+      "witness": {
+        "values": [],
+        "variables": []
+      },
+      "witness_changes": 0
+    },
+    {
+      "alternative_values": [
+        0
+      ],
+      "cause": {
+        "values": [
+          1
+        ],
+        "variables": [
+          "emergency"
+        ]
+      },
+      "exclude_outcome": true,
+      "exogenous": {
+        "emergency": 1
+      },
+      "kind": "causal_cause_witness",
+      "limitations": [
+        "a witness establishes AC1, AC2(a) and AC2(b) only",
+        "AC3 minimality is a universal condition and is not established by a single witness",
+        "completeness of the cause set requires exhaustive enumeration"
+      ],
+      "model_hash": "Mb71b277eab722acbaacd5c506dc64827aefebbf2",
+      "outcome_value": 1,
+      "outcome_variable": "collision",
+      "proves": {
+        "completeness": false,
+        "minimality": false,
+        "positive_witness": true
+      },
+      "responsibility": 1.0,
+      "variant": "original",
+      "verification": {
+        "checks": {
+          "ac1": true,
+          "ac2a": true,
+          "ac2b": true,
+          "ac2b_obligations_checked": 4,
+          "model_hash_matches": true,
+          "no_duplicate_cause_variables": true,
+          "no_duplicate_witness_variables": true,
+          "responsibility_matches": true,
+          "self_cause_rejected": true,
+          "well_formed": true,
+          "witness_changes_matches": true
+        },
+        "errors": [],
+        "model_hash": "Mb71b277eab722acbaacd5c506dc64827aefebbf2",
+        "proves": {
+          "completeness": false,
+          "minimality": false,
+          "positive_witness": true
+        },
+        "verification_kind": "independent_witness_check",
+        "verification_status": "VERIFIED",
+        "verified": true
+      },
+      "witness": {
+        "values": [],
+        "variables": []
+      },
+      "witness_changes": 0
+    }
+  ],
+  "causal_verification": [
+    {
+      "alternative_values": [
+        1
+      ],
+      "outcome_value": 1,
+      "outcome_variable": "collision",
+      "values": [
+        0
+      ],
+      "variables": [
+        "brake"
+      ],
+      "witness_changes": 0,
+      "witness_values": [],
+      "witness_variables": []
+    },
+    {
+      "alternative_values": [
+        0
+      ],
+      "outcome_value": 1,
+      "outcome_variable": "collision",
+      "values": [
+        1
+      ],
+      "variables": [
+        "emergency"
+      ],
+      "witness_changes": 0,
+      "witness_values": [],
+      "witness_variables": []
+    }
+  ]
+}

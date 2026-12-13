@@ -1,0 +1,15 @@
+flowchart LR
+  n0["Act: brake [UNDECIDED]"]
+  class n0 candidate_action
+  n1["Act: go [UNDECIDED]"]
+  class n1 candidate_action
+  n2["Evid: activated=0, authority=0, risk=0.0, violations=0"]
+  class n2 evidence
+  n3["Evid: activated=0, authority=0, risk=0.0, violations=0"]
+  class n3 evidence
+  n4["Evid: incomparable candidates: the Pareto frontier has 2 actions; no silent resolution [INCOMPLETE]"]
+  class n4 evidence
+  n0 -->|"justifies"| n2
+  n1 -->|"justifies"| n3
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

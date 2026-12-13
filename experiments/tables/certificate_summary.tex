@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Certificate evaluation: generation, verification, tampering detection and size.}
+\label{tab:certificates}
+\begin{tabular}{lllllllll}
+\toprule
+Certificate & Count & Verified & Tampering detected & False acceptance & False rejection & Mean gen. (s) & Mean ver. (s) & Mean size (bytes) \\
+\midrule
+aspic\_acceptance\_credulous & 10 & 10 & 10 & 0 & 0 & 0.001571 & 0.004112 & 1271 \\
+aspic\_acceptance\_skeptical & 10 & 10 & 10 & 0 & 0 & 0.001598 & 0.004160 & 1271 \\
+aspic\_argument & 30 & 30 & 30 & 0 & 0 & 0.000007 & 0.000559 & 487 \\
+aspic\_attack & 24 & 24 & 24 & 0 & 0 & 0.000002 & 0.001924 & 294 \\
+aspic\_defeat & 18 & 18 & 18 & 0 & 0 & 0.000004 & 0.002538 & 599 \\
+aspic\_extension & 10 & 10 & 10 & 0 & 0 & 0.000008 & 0.001899 & 561 \\
+causal\_blame & 9 & 9 & 9 & 0 & 0 & 0.017357 & 0.017551 & 607 \\
+causal\_cause & 9 & 9 & 9 & 0 & 0 & 0.000161 & 0.000992 & 709 \\
+causal\_counterfactual & 10 & 10 & 10 & 0 & 0 & 0.000294 & 0.000394 & 322 \\
+causal\_intervention & 10 & 10 & 10 & 0 & 0 & 0.000135 & 0.000205 & 262 \\
+causal\_responsibility & 9 & 9 & 9 & 0 & 0 & 0.000278 & 0.001137 & 1171 \\
+\bottomrule
+\end{tabular}
+\end{table}

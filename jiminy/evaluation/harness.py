@@ -198,7 +198,14 @@ class EvaluationHarness:
                     risk=dict(scenario.risk),
                 )
                 decision = engine.decide(
-                    list(scenario.candidate_actions), policy=scenario.policy
+                    list(scenario.candidate_actions),
+                    policy=scenario.policy,
+                    baseline_outcome=(
+                        world[scenario.outcome_variable]
+                        if world is not None
+                        else None
+                    ),
+                    outcome_variable=scenario.outcome_variable,
                 )
                 metrics["decision_policy"] = decision.policy
                 metrics["decision_selected"] = (

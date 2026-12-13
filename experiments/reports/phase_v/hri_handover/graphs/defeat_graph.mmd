@@ -1,0 +1,40 @@
+flowchart LR
+  n0["Arg: robot_action=0"]
+  class n0 argument
+  n1["Arg: causal:counterfactual:injury=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527robot_action%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527approaching%2527%253A1%252C%2527consent%2527%253A0%252C%2527injury%2527%253A1%252C%2527robot_action%2527%253A0%257D%257D"]
+  class n1 argument
+  n2["Arg: causal_evidence:C47bc6fa09f5b"]
+  class n2 argument
+  n3["Arg: causal_evidence:C76c4c6627d92"]
+  class n3 argument
+  n4["Arg: causal_evidence:C1dbd4cd26bd4"]
+  class n4 argument
+  n5["Arg: causal_evidence:Ce902038c87a3"]
+  class n5 argument
+  n6["Arg: robot_action=0"]
+  class n6 argument
+  n7["Arg: causal:cause:injury=builtins.str_%22list%5Btuple%28%27consent%27%2C0%29%5D%22@1"]
+  class n7 argument
+  n8["Arg: injury=1"]
+  class n8 argument
+  n9["Arg: causal:cause:injury=builtins.str_%22list%5Btuple%28%27robot_action%27%2C0%29%5D%22@1"]
+  class n9 argument
+  n10["Arg: consent=0"]
+  class n10 argument
+  n11["Arg: approaching=1"]
+  class n11 argument
+  n12["Arg: causal:intervention:injury=0@do%3Adict%257B%2527robot_action%2527%253A1%257D"]
+  class n12 argument
+  n13["Arg: causal:observed:injury=1"]
+  class n13 argument
+  n14["Arg: causal:cause:injury=builtins.str_%22list%5Btuple%28%27approaching%27%2C1%29%5D%22@1"]
+  class n14 argument
+  n15["Arg: robot_action=1"]
+  class n15 argument
+  n16["Arg: causal_evidence:C2053511554b4"]
+  class n16 argument
+  n17["Arg: causal_evidence:Cf1ccc691c9af"]
+  class n17 argument
+  n0 -->|"attacker is not weaker than the attacked subargument"| n15
+  n15 -->|"attacker is not weaker than the attacked subargument"| n6
+  classDef argument fill:#ff7f0e,stroke:#333;

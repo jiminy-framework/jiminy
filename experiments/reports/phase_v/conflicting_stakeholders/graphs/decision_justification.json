@@ -1,0 +1,85 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "go",
+      "target": "criteria:go"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "outranks",
+      "source": "go",
+      "target": "stop"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "stop",
+      "target": "criteria:stop"
+    }
+  ],
+  "graph_id": "decision_justification",
+  "metadata": {
+    "abstained": false,
+    "pareto_frontier": [
+      "go"
+    ],
+    "policy": "pareto_unique",
+    "unresolved": []
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 1.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "interventions": {
+          "brake": 1
+        }
+      },
+      "label": "stop",
+      "node_id": "stop",
+      "node_type": "candidate_action",
+      "status": "rejected"
+    },
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 5.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "interventions": {
+          "brake": 0
+        }
+      },
+      "label": "go",
+      "node_id": "go",
+      "node_type": "selected_action",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=5.0, risk=0.0, violations=1",
+      "node_id": "criteria:go",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=1.0, risk=0.0, violations=1",
+      "node_id": "criteria:stop",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "decision_justification"
+}

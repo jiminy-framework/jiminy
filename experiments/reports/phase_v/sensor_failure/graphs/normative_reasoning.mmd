@@ -1,0 +1,29 @@
+flowchart LR
+  n0["Fact: danger=1"]
+  class n0 fact
+  n1["Fact: obstacle=1"]
+  class n1 fact
+  n2["Norm: n_go"]
+  class n2 norm
+  n3["Norm: n_stop"]
+  class n3 norm
+  n4["Obl: brake=0 [ACCEPTED]"]
+  class n4 obligation
+  n5["Obl: brake=1 [ACCEPTED]"]
+  class n5 obligation
+  n6["Arg: brake=0 [ACCEPTED]"]
+  class n6 argument
+  n7["Arg: brake=1 [ACCEPTED]"]
+  class n7 argument
+  n6 -->|"derives"| n4
+  n7 -->|"derives"| n5
+  n0 -->|"derives"| n7
+  n1 -->|"derives"| n6
+  n6 -->|"attack"| n7
+  n7 -->|"attack"| n6
+  n2 -->|"applies"| n6
+  n3 -->|"applies"| n7
+  classDef fact fill:#2ca02c,stroke:#333;
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef obligation fill:#d62728,stroke:#333;
+  classDef argument fill:#ff7f0e,stroke:#333;

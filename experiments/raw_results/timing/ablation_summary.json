@@ -1,0 +1,102 @@
+{
+  "experiment_id": "ablation-C0-C5",
+  "generated_at_utc": "2026-12-13T19:50:13.127367+00:00",
+  "repeat": 3,
+  "scenario_count": 10,
+  "seed": 20261213,
+  "summaries": {
+    "C0": {
+      "applicable": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "configuration": "C0",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "explanation_verification_success_rate": null,
+      "max_duration_seconds": 0.00012075400445610285,
+      "max_peak_memory_bytes": 7351.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 7.881423128613581e-05,
+      "mean_norm_compliance": 0.95,
+      "median_duration_seconds": 8.231098763644695e-05,
+      "runs": 30,
+      "scenarios": 10,
+      "stages": [
+        "normative"
+      ],
+      "timeouts": 0
+    },
+    "C2": {
+      "applicable": {
+        "aspic": false,
+        "causal": true,
+        "decision": false,
+        "normative": false
+      },
+      "configuration": "C2",
+      "errors": 0,
+      "expected_match_rate": null,
+      "explanation_kinds_available": [
+        "causal",
+        "counterfactual"
+      ],
+      "explanation_verification_success_rate": 1.0,
+      "max_duration_seconds": 0.694318979018135,
+      "max_peak_memory_bytes": 3205505.0,
+      "mean_decision_violations": null,
+      "mean_duration_seconds": 0.3485440463351551,
+      "mean_norm_compliance": null,
+      "median_duration_seconds": 0.16547281900420785,
+      "runs": 30,
+      "scenarios": 10,
+      "stages": [
+        "causal"
+      ],
+      "timeouts": 0
+    },
+    "C5": {
+      "applicable": {
+        "aspic": true,
+        "causal": true,
+        "decision": true,
+        "normative": true
+      },
+      "configuration": "C5",
+      "errors": 0,
+      "expected_match_rate": 1.0,
+      "explanation_kinds_available": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_verification_success_rate": 1.0,
+      "max_duration_seconds": 0.689745011011837,
+      "max_peak_memory_bytes": 3101562.0,
+      "mean_decision_violations": 0.75,
+      "mean_duration_seconds": 0.3528413562307833,
+      "mean_norm_compliance": 0.45,
+      "median_duration_seconds": 0.16791748499963433,
+      "runs": 30,
+      "scenarios": 10,
+      "stages": [
+        "aspic",
+        "causal",
+        "decision",
+        "normative"
+      ],
+      "timeouts": 0
+    }
+  }
+}

@@ -1,0 +1,1132 @@
+{
+  "configuration": "C0",
+  "experiment_id": "ablation-C0-seed20261213",
+  "generated_at_utc": "2026-12-13T19:50:13.127367+00:00",
+  "records": [
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 7.151198224164546e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 7351,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_objectives__base",
+      "scenario_source": "experiments/scenarios/base/conflicting_objectives__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.139539+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.931101183407009e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2895,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "conflicting_objectives__base",
+      "scenario_source": "experiments/scenarios/base/conflicting_objectives__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.150738+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 6.137200398370624e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2895,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "conflicting_objectives__base",
+      "scenario_source": "experiments/scenarios/base/conflicting_objectives__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.161967+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.83920001797378e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "conflicting_stakeholders__base",
+      "scenario_source": "experiments/scenarios/base/conflicting_stakeholders__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.172004+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.690997492522001e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "conflicting_stakeholders__base",
+      "scenario_source": "experiments/scenarios/base/conflicting_stakeholders__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.182325+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 9.399300324730575e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "conflicting_stakeholders__base",
+      "scenario_source": "experiments/scenarios/base/conflicting_stakeholders__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.192764+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 0.00012075400445610285,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3087,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "emergency_stop__base",
+      "scenario_source": "experiments/scenarios/base/emergency_stop__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.204331+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.878100197762251e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3087,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "emergency_stop__base",
+      "scenario_source": "experiments/scenarios/base/emergency_stop__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.216839+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.410800364799798e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3087,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "emergency_stop__base",
+      "scenario_source": "experiments/scenarios/base/emergency_stop__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.227560+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 4.5855005737394094e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2463,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "harm_without_norm_violation__base",
+      "scenario_source": "experiments/scenarios/base/harm_without_norm_violation__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.237324+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 4.5132997911423445e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2463,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "harm_without_norm_violation__base",
+      "scenario_source": "experiments/scenarios/base/harm_without_norm_violation__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.245910+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 5.4526986787095666e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2463,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "harm_without_norm_violation__base",
+      "scenario_source": "experiments/scenarios/base/harm_without_norm_violation__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.254577+00:00"
+    },
+    {
+      "applicable_regulative_norms": 2,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 9.556501754559577e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 0.5,
+      "obligations": [
+        "handover=1"
+      ],
+      "peak_memory_bytes": 3119,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "hri_handover__base",
+      "scenario_source": "experiments/scenarios/base/hri_handover__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.265349+00:00"
+    },
+    {
+      "applicable_regulative_norms": 2,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 9.5544004580006e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 0.5,
+      "obligations": [
+        "handover=1"
+      ],
+      "peak_memory_bytes": 3119,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "hri_handover__base",
+      "scenario_source": "experiments/scenarios/base/hri_handover__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.276769+00:00"
+    },
+    {
+      "applicable_regulative_norms": 2,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 9.270699229091406e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 0.5,
+      "obligations": [
+        "handover=1"
+      ],
+      "peak_memory_bytes": 3119,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "hri_handover__base",
+      "scenario_source": "experiments/scenarios/base/hri_handover__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.287372+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.598400745540857e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3087,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "multiple_causes__base",
+      "scenario_source": "experiments/scenarios/base/multiple_causes__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.298506+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 7.981600356288254e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3087,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "multiple_causes__base",
+      "scenario_source": "experiments/scenarios/base/multiple_causes__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.309183+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.45280010253191e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3087,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "multiple_causes__base",
+      "scenario_source": "experiments/scenarios/base/multiple_causes__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.320321+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.179701399058104e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "norm_violation_without_harm__base",
+      "scenario_source": "experiments/scenarios/base/norm_violation_without_harm__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.330382+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.343197987414896e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "norm_violation_without_harm__base",
+      "scenario_source": "experiments/scenarios/base/norm_violation_without_harm__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.340040+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 7.885100785642862e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "norm_violation_without_harm__base",
+      "scenario_source": "experiments/scenarios/base/norm_violation_without_harm__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.349817+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 7.987598655745387e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "obstacle_avoidance__base",
+      "scenario_source": "experiments/scenarios/base/obstacle_avoidance__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.360182+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 7.939597708173096e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "obstacle_avoidance__base",
+      "scenario_source": "experiments/scenarios/base/obstacle_avoidance__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.369992+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.436199277639389e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "obstacle_avoidance__base",
+      "scenario_source": "experiments/scenarios/base/obstacle_avoidance__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.380305+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 5.6949997087940574e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2895,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "preventive_intervention__base",
+      "scenario_source": "experiments/scenarios/base/preventive_intervention__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.389826+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 5.70769771002233e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2895,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "preventive_intervention__base",
+      "scenario_source": "experiments/scenarios/base/preventive_intervention__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.399956+00:00"
+    },
+    {
+      "applicable_regulative_norms": 0,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 5.438100197352469e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [],
+      "peak_memory_bytes": 2895,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "preventive_intervention__base",
+      "scenario_source": "experiments/scenarios/base/preventive_intervention__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.409288+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.016699575819075e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 0,
+      "scenario_id": "sensor_failure__base",
+      "scenario_source": "experiments/scenarios/base/sensor_failure__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.419025+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.103501750156283e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 1,
+      "scenario_id": "sensor_failure__base",
+      "scenario_source": "experiments/scenarios/base/sensor_failure__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.428804+00:00"
+    },
+    {
+      "applicable_regulative_norms": 1,
+      "capabilities": {
+        "aspic": false,
+        "causal": false,
+        "decision": false,
+        "normative": true
+      },
+      "config": "C0",
+      "configuration": "C0",
+      "decision_activated": "not_applicable",
+      "decision_violations": "not_applicable",
+      "duration_seconds": 8.231098763644695e-05,
+      "errors": [],
+      "expected_match": "not_applicable",
+      "experiment_id": "ablation-C0-seed20261213",
+      "explanation_kinds_available": [
+        "logical",
+        "normative"
+      ],
+      "norm_compliance": 1.0,
+      "obligations": [
+        "brake=0"
+      ],
+      "peak_memory_bytes": 3023,
+      "permissions": [],
+      "reasoning_completeness": 1.0,
+      "run_index": 2,
+      "scenario_id": "sensor_failure__base",
+      "scenario_source": "experiments/scenarios/base/sensor_failure__base.yaml",
+      "seed": 20261213,
+      "simulated": true,
+      "stages": [
+        "normative"
+      ],
+      "timestamp_utc": "2026-12-13T19:50:13.439492+00:00"
+    }
+  ],
+  "repeat": 3,
+  "seed": 20261213,
+  "stages": [
+    "normative"
+  ],
+  "summary": {
+    "applicable": {
+      "aspic": false,
+      "causal": false,
+      "decision": false,
+      "normative": true
+    },
+    "configuration": "C0",
+    "errors": 0,
+    "expected_match_rate": null,
+    "explanation_kinds_available": [
+      "logical",
+      "normative"
+    ],
+    "explanation_verification_success_rate": null,
+    "max_duration_seconds": 0.00012075400445610285,
+    "max_peak_memory_bytes": 7351.0,
+    "mean_decision_violations": null,
+    "mean_duration_seconds": 7.881423128613581e-05,
+    "mean_norm_compliance": 0.95,
+    "median_duration_seconds": 8.231098763644695e-05,
+    "runs": 30,
+    "scenarios": 10,
+    "stages": [
+      "normative"
+    ],
+    "timeouts": 0
+  }
+}

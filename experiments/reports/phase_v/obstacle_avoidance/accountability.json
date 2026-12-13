@@ -1,0 +1,97 @@
+{
+  "acceptance": {},
+  "action": {
+    "brake": 1
+  },
+  "activated": [
+    {
+      "activated": true,
+      "applicable": true,
+      "norm_id": "n_stop",
+      "reason": "obligation selected",
+      "stakeholder": "Safety",
+      "tau": "r",
+      "violated": false
+    }
+  ],
+  "agent_id": "obstacle_avoidance:agent",
+  "arguments": [],
+  "candidate_actions": [],
+  "causal_outcomes": {
+    "brake": 1,
+    "collision": 0,
+    "danger": 1,
+    "obstacle": 1,
+    "sensor_ok": 1
+  },
+  "context": [
+    "brake=1",
+    "collision=0",
+    "danger=1",
+    "obstacle=1",
+    "sensor_ok=1"
+  ],
+  "decision_id": "obstacle_avoidance:decision",
+  "event_id": "obstacle_avoidance:event",
+  "explanations": [],
+  "institutional": [
+    "brake=1",
+    "collision=0",
+    "danger=1",
+    "obstacle=1",
+    "sensor_ok=1"
+  ],
+  "kind": "decision_provenance",
+  "model_hash": "Ma06dc34770ce74065cb6b5e65c49278e00e19d36",
+  "model_version": "Ma06dc34770ce74065cb6b5e65c49278e00e19d36",
+  "norm_statuses": [
+    {
+      "activated": true,
+      "applicable": true,
+      "norm_id": "n_stop",
+      "reason": "obligation selected",
+      "stakeholder": "Safety",
+      "tau": "r",
+      "violated": false
+    },
+    {
+      "activated": false,
+      "applicable": true,
+      "norm_id": "n_go",
+      "reason": "obligation not selected; contrary active element(s): brake=1",
+      "stakeholder": "Navigation",
+      "tau": "r",
+      "violated": true
+    }
+  ],
+  "norm_version": null,
+  "obligations": [
+    "brake=1"
+  ],
+  "observed_outcomes": {},
+  "permissions": [],
+  "preference_version": null,
+  "previous_hash": "",
+  "record_hash": "75f4ba4389f20012bd788886895dd85da537b666b7ec7ef5c734c9f99d80c16d",
+  "sequence": 1,
+  "timestamp_utc": "2026-12-13T20:04:43Z",
+  "verification": {},
+  "violations": [
+    {
+      "activated": false,
+      "applicable": true,
+      "norm_id": "n_go",
+      "reason": "obligation not selected; contrary active element(s): brake=1",
+      "stakeholder": "Navigation",
+      "tau": "r",
+      "violated": true
+    }
+  ],
+  "world": {
+    "brake": 1,
+    "collision": 0,
+    "danger": 1,
+    "obstacle": 1,
+    "sensor_ok": 1
+  }
+}

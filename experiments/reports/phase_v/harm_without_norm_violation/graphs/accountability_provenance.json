@@ -1,0 +1,86 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:harm_without_norm_violation:decision",
+      "target": "agent_id:harm_without_norm_violation:agent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:harm_without_norm_violation:decision",
+      "target": "event_id:harm_without_norm_violation:event"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:harm_without_norm_violation:decision",
+      "target": "outcome:brake"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:harm_without_norm_violation:decision",
+      "target": "outcome:collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "provenance",
+      "label": "",
+      "source": "decision:harm_without_norm_violation:decision",
+      "target": "outcome:obstacle"
+    }
+  ],
+  "graph_id": "accountability_provenance",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "brake=0",
+      "node_id": "outcome:brake",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "collision=1",
+      "node_id": "outcome:collision",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "obstacle=1",
+      "node_id": "outcome:obstacle",
+      "node_type": "outcome",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "harm_without_norm_violation:agent",
+      "node_id": "agent_id:harm_without_norm_violation:agent",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "decision harm_without_norm_violation:decision",
+      "node_id": "decision:harm_without_norm_violation:decision",
+      "node_type": "evidence",
+      "status": "verified"
+    },
+    {
+      "attributes": {},
+      "label": "harm_without_norm_violation:event",
+      "node_id": "event_id:harm_without_norm_violation:event",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "accountability_provenance"
+}

@@ -1,0 +1,31 @@
+flowchart LR
+  n0["Norm: n_report"]
+  class n0 norm
+  n1["Norm: n_stop"]
+  class n1 norm
+  n2["Act: brake=1"]
+  class n2 candidate_action
+  n3["Outcome: brake=1"]
+  class n3 outcome
+  n4["Outcome: collision=0"]
+  class n4 outcome
+  n5["Outcome: danger=1"]
+  class n5 outcome
+  n6["Evid: norm_violation_without_harm:agent"]
+  class n6 evidence
+  n7["Evid: decision norm_violation_without_harm:decision [VERIFIED]"]
+  class n7 evidence
+  n8["Evid: norm_violation_without_harm:event"]
+  class n8 evidence
+  n0 -->|"applies"| n7
+  n1 -->|"applies"| n7
+  n7 -->|"justifies"| n2
+  n2 -->|"provenance"| n3
+  n2 -->|"provenance"| n4
+  n2 -->|"provenance"| n5
+  n7 -->|"provenance"| n6
+  n7 -->|"provenance"| n8
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef outcome fill:#bcbd22,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

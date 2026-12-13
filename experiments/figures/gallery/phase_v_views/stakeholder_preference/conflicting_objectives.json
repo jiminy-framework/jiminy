@@ -1,0 +1,61 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Efficiency",
+      "target": "norm:n_eff"
+    },
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Safety",
+      "target": "norm:n_safe"
+    }
+  ],
+  "graph_id": "stakeholder_preference",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "head": "brake=0",
+        "tau": "r"
+      },
+      "label": "n_eff",
+      "node_id": "norm:n_eff",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "head": "brake=1",
+        "tau": "r"
+      },
+      "label": "n_safe",
+      "node_id": "norm:n_safe",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "authority": 0
+      },
+      "label": "Efficiency",
+      "node_id": "stakeholder:Efficiency",
+      "node_type": "stakeholder",
+      "status": null
+    },
+    {
+      "attributes": {
+        "authority": 0
+      },
+      "label": "Safety",
+      "node_id": "stakeholder:Safety",
+      "node_type": "stakeholder",
+      "status": null
+    }
+  ],
+  "view": "stakeholder_preference"
+}

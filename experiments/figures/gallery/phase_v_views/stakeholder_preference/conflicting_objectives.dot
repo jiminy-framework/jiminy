@@ -1,0 +1,19 @@
+digraph "stakeholder_preference" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "norm:n_eff" [label="Norm: n_eff", shape=note, color="#9467bd", style="filled"];
+  "norm:n_safe" [label="Norm: n_safe", shape=note, color="#9467bd", style="filled"];
+  "stakeholder:Efficiency" [label="Stk: Efficiency", shape=folder, color="#8c564b", style="filled"];
+  "stakeholder:Safety" [label="Stk: Safety", shape=folder, color="#8c564b", style="filled"];
+  "stakeholder:Efficiency" -> "norm:n_eff" [label="owned by", color="#e377c2", style="solid"];
+  "stakeholder:Safety" -> "norm:n_safe" [label="owned by", color="#e377c2", style="solid"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Norm: norm", shape=note, color="#9467bd", style="filled"];
+    "legend_node_1" [label="Stk: stakeholder", shape=folder, color="#8c564b", style="filled"];
+    "legend_edge_0" [label="owned by", shape=plaintext];
+  }
+}

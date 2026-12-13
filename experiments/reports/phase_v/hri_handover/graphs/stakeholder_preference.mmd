@@ -1,0 +1,13 @@
+flowchart LR
+  n0["Norm: n_fast"]
+  class n0 norm
+  n1["Norm: n_safe"]
+  class n1 norm
+  n2["Stk: Performance"]
+  class n2 stakeholder
+  n3["Stk: Safety"]
+  class n3 stakeholder
+  n2 -->|"owned by"| n0
+  n3 -->|"owned by"| n1
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef stakeholder fill:#8c564b,stroke:#333;

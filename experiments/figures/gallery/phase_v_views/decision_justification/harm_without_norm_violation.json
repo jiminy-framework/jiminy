@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "brake",
+      "target": "criteria:brake"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "go",
+      "target": "criteria:go"
+    }
+  ],
+  "graph_id": "decision_justification",
+  "metadata": {
+    "abstained": true,
+    "pareto_frontier": [
+      "brake",
+      "go"
+    ],
+    "policy": "pareto_unique",
+    "unresolved": [
+      "brake",
+      "go"
+    ]
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 0,
+          "authority": 0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "interventions": {
+          "brake": 1
+        }
+      },
+      "label": "brake",
+      "node_id": "brake",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 0,
+          "authority": 0,
+          "risk": 0.0,
+          "violations": 0
+        },
+        "interventions": {
+          "brake": 0
+        }
+      },
+      "label": "go",
+      "node_id": "go",
+      "node_type": "candidate_action",
+      "status": "undecided"
+    },
+    {
+      "attributes": {},
+      "label": "activated=0, authority=0, risk=0.0, violations=0",
+      "node_id": "criteria:brake",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "activated=0, authority=0, risk=0.0, violations=0",
+      "node_id": "criteria:go",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "incomparable candidates: the Pareto frontier has 2 actions; no silent resolution",
+      "node_id": "decision:abstain",
+      "node_type": "evidence",
+      "status": "incomplete"
+    }
+  ],
+  "view": "decision_justification"
+}

@@ -1,0 +1,65 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "brake",
+      "target": "collision"
+    },
+    {
+      "attributes": {},
+      "edge_type": "causal_dependency",
+      "label": "",
+      "source": "obstacle",
+      "target": "collision"
+    }
+  ],
+  "graph_id": "structural_causal",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "brake",
+      "node_id": "brake",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": false
+      },
+      "label": "collision",
+      "node_id": "collision",
+      "node_type": "causal_variable",
+      "status": null
+    },
+    {
+      "attributes": {
+        "description": "",
+        "domain": [
+          0,
+          1
+        ],
+        "exogenous": true
+      },
+      "label": "obstacle",
+      "node_id": "obstacle",
+      "node_type": "causal_variable",
+      "status": null
+    }
+  ],
+  "view": "structural_causal"
+}

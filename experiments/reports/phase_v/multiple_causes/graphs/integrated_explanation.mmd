@@ -1,0 +1,51 @@
+flowchart LR
+  n0["Arg: causal:counterfactual:F=1@cf%3Adict%257B%2527interventions%2527%253Adict%257B%257D%252C%2527observations%2527%253Adict%257B%2527F%2527%253A1%252C%2527L%2527%253A1%252C%2527M%2527%253A1%257D%257D"]
+  class n0 argument
+  n1["Arg: causal:observed:F=1"]
+  class n1 argument
+  n2["Arg: alert=1"]
+  class n2 argument
+  n3["Arg: M=1"]
+  class n3 argument
+  n4["Arg: causal_evidence:C4f079217dcd0"]
+  class n4 argument
+  n5["Arg: causal:intervention:F=1@do%3Adict%257B%257D"]
+  class n5 argument
+  n6["Arg: causal_evidence:C6bc1e37b5b4b"]
+  class n6 argument
+  n7["Arg: F=1"]
+  class n7 argument
+  n8["Arg: causal_evidence:Ca09b6caf2951"]
+  class n8 argument
+  n9["Arg: causal_evidence:Ce0cd03f8f960"]
+  class n9 argument
+  n10["Arg: causal_evidence:C45416b73dc88"]
+  class n10 argument
+  n11["Arg: causal:cause:F=builtins.str_%22list%5Btuple%28%27M%27%2C1%29%5D%22@1"]
+  class n11 argument
+  n12["Arg: L=1"]
+  class n12 argument
+  n13["Arg: causal:cause:F=builtins.str_%22list%5Btuple%28%27L%27%2C1%29%5D%22@1"]
+  class n13 argument
+  n14["Var: F"]
+  class n14 causal_variable
+  n15["Var: L"]
+  class n15 causal_variable
+  n16["Var: M"]
+  class n16 causal_variable
+  n17["Act: extinguish_L [REJECTED]"]
+  class n17 candidate_action
+  n18["Act: extinguish_M [REJECTED]"]
+  class n18 candidate_action
+  n19["Act: nothing [REJECTED]"]
+  class n19 candidate_action
+  n20["Evid: L"]
+  class n20 evidence
+  n21["Evid: M"]
+  class n21 evidence
+  n15 -->|"causes"| n14
+  n16 -->|"causes"| n14
+  classDef argument fill:#ff7f0e,stroke:#333;
+  classDef causal_variable fill:#17becf,stroke:#333;
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

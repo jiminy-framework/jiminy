@@ -1,0 +1,35 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Safety",
+      "target": "norm:n_stop"
+    }
+  ],
+  "graph_id": "stakeholder_preference",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {
+        "head": "brake=1",
+        "tau": "r"
+      },
+      "label": "n_stop",
+      "node_id": "norm:n_stop",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "authority": 0
+      },
+      "label": "Safety",
+      "node_id": "stakeholder:Safety",
+      "node_type": "stakeholder",
+      "status": null
+    }
+  ],
+  "view": "stakeholder_preference"
+}

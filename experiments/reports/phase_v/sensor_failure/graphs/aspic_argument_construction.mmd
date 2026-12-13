@@ -1,0 +1,115 @@
+flowchart LR
+  n0["Norm: causal_rule_0"]
+  class n0 norm
+  n1["Norm: causal_rule_1"]
+  class n1 norm
+  n2["Norm: causal_rule_2"]
+  class n2 norm
+  n3["Norm: causal_rule_3"]
+  class n3 norm
+  n4["Norm: causal_rule_4"]
+  class n4 norm
+  n5["Norm: causal_rule_5"]
+  class n5 norm
+  n6["Norm: n_go"]
+  class n6 norm
+  n7["Norm: n_stop"]
+  class n7 norm
+  n8["Arg: causal_evidence:Cd8a852456ad9"]
+  class n8 argument
+  n9["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27obstacle%27%2C1%29%5D%22@1"]
+  class n9 argument
+  n10["Arg: causal:observed:collision=1"]
+  class n10 argument
+  n11["Arg: brake=1"]
+  class n11 argument
+  n12["Arg: causal:counterfactual:collision=0@cf%3Adict%257B%2527interventions%2527%253Adict%257B%2527brake%2527%253A1%257D%252C%2527observations%2527%253Adict%257B%2527brake%2527%253A0%252C%2527collision%2527%253A1%252C%2527danger%2527%253A1%252C%2527obstacle%2527%253A1%252C%2527sensor_ok%2527%253A0%257D%257D"]
+  class n12 argument
+  n13["Arg: brake=0"]
+  class n13 argument
+  n14["Arg: causal_evidence:C20f0579f0f85"]
+  class n14 argument
+  n15["Arg: causal_evidence:C1e6e28b11035"]
+  class n15 argument
+  n16["Arg: obstacle=1"]
+  class n16 argument
+  n17["Arg: causal:intervention:collision=0@do%3Adict%257B%2527brake%2527%253A1%257D"]
+  class n17 argument
+  n18["Arg: causal_evidence:C872003a43425"]
+  class n18 argument
+  n19["Arg: brake=0"]
+  class n19 argument
+  n20["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27danger%27%2C1%29%5D%22@1"]
+  class n20 argument
+  n21["Arg: causal:cause:collision=builtins.str_%22list%5Btuple%28%27brake%27%2C0%29%5D%22@1"]
+  class n21 argument
+  n22["Arg: sensor_ok=0"]
+  class n22 argument
+  n23["Arg: causal_evidence:C514fafb856e9"]
+  class n23 argument
+  n24["Arg: causal_evidence:Cd912573ed1cd"]
+  class n24 argument
+  n25["Arg: danger=1"]
+  class n25 argument
+  n26["Arg: collision=1"]
+  class n26 argument
+  n27["Evid: brake=0"]
+  class n27 evidence
+  n28["Evid: causal_evidence:C1e6e28b11035"]
+  class n28 evidence
+  n29["Evid: causal_evidence:C20f0579f0f85"]
+  class n29 evidence
+  n30["Evid: causal_evidence:C514fafb856e9"]
+  class n30 evidence
+  n31["Evid: causal_evidence:C872003a43425"]
+  class n31 evidence
+  n32["Evid: causal_evidence:Cd8a852456ad9"]
+  class n32 evidence
+  n33["Evid: causal_evidence:Cd912573ed1cd"]
+  class n33 evidence
+  n34["Evid: collision=1"]
+  class n34 evidence
+  n35["Evid: danger=1"]
+  class n35 evidence
+  n36["Evid: obstacle=1"]
+  class n36 evidence
+  n37["Evid: sensor_ok=0"]
+  class n37 evidence
+  n8 -->|"supports"| n9
+  n14 -->|"supports"| n12
+  n15 -->|"supports"| n20
+  n16 -->|"supports"| n13
+  n18 -->|"supports"| n17
+  n23 -->|"supports"| n10
+  n24 -->|"supports"| n21
+  n25 -->|"supports"| n11
+  n27 -->|"supports"| n19
+  n28 -->|"supports"| n15
+  n28 -->|"supports"| n20
+  n29 -->|"supports"| n12
+  n29 -->|"supports"| n14
+  n30 -->|"supports"| n10
+  n30 -->|"supports"| n23
+  n31 -->|"supports"| n17
+  n31 -->|"supports"| n18
+  n32 -->|"supports"| n8
+  n32 -->|"supports"| n9
+  n33 -->|"supports"| n21
+  n33 -->|"supports"| n24
+  n34 -->|"supports"| n26
+  n35 -->|"supports"| n11
+  n35 -->|"supports"| n25
+  n36 -->|"supports"| n13
+  n36 -->|"supports"| n16
+  n37 -->|"supports"| n22
+  n0 -->|"applies"| n10
+  n1 -->|"applies"| n17
+  n2 -->|"applies"| n12
+  n3 -->|"applies"| n21
+  n4 -->|"applies"| n20
+  n5 -->|"applies"| n9
+  n6 -->|"applies"| n13
+  n7 -->|"applies"| n11
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef argument fill:#ff7f0e,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

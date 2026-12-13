@@ -20,7 +20,7 @@ from typing import Any, Dict, List, Mapping, Optional, Sequence, Union
 import yaml
 
 from ..causal.model import CausalModel
-from ..decision import CandidateAction
+from ..decision import CandidateAction, policy_identifiers
 from ..end_to_end import Scenario
 from ..norms import Norm
 
@@ -39,7 +39,7 @@ _REQUIRED_KEYS = (
 )
 
 _TAU_VALUES = frozenset({"c", "r", "p"})
-_POLICIES = frozenset({"pareto_unique", "lexicographic", "abstain"})
+_POLICIES = frozenset(policy_identifiers())
 
 
 class ScenarioSchemaError(ValueError):

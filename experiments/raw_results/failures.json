@@ -1,0 +1,94 @@
+{
+  "count": 12,
+  "failures": [
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "conflicting_objectives__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "conflicting_stakeholders__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "emergency_stop__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "harm_without_norm_violation__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "hri_handover__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "multiple_causes__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "norm_violation_without_harm__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "obstacle_avoidance__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "preventive_intervention__base",
+      "source": "robustness"
+    },
+    {
+      "error": "CausalModelError: missing exogenous values for ['sensor_ok']",
+      "perturbation": "missing_observation",
+      "raw_file": "experiments/raw_results/robustness.json",
+      "scenario_id": "sensor_failure__base",
+      "source": "robustness"
+    },
+    {
+      "error": "preference relation contains a cycle",
+      "label": "aspic:preferences",
+      "raw_file": "experiments/raw_results/scalability.json",
+      "size": 10,
+      "source": "scalability",
+      "status": "ValueError",
+      "timeout": false
+    },
+    {
+      "error": "actual-cause search exceeded max_worlds=20000; no complete result is available",
+      "label": "causal:chain",
+      "raw_file": "experiments/raw_results/scalability.json",
+      "size": 8,
+      "source": "scalability",
+      "status": "CausalLimit",
+      "timeout": false
+    }
+  ],
+  "generated_at_utc": "2026-12-13T20:32:25.125250+00:00"
+}

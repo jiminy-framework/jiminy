@@ -1,0 +1,37 @@
+flowchart LR
+  n0["Norm: n_go"]
+  class n0 norm
+  n1["Norm: n_stop"]
+  class n1 norm
+  n2["Act: brake=0"]
+  class n2 candidate_action
+  n3["Outcome: brake=0"]
+  class n3 outcome
+  n4["Outcome: collision=1"]
+  class n4 outcome
+  n5["Outcome: danger=1"]
+  class n5 outcome
+  n6["Outcome: obstacle=1"]
+  class n6 outcome
+  n7["Outcome: sensor_ok=1"]
+  class n7 outcome
+  n8["Evid: conflicting_stakeholders:agent"]
+  class n8 evidence
+  n9["Evid: decision conflicting_stakeholders:decision [VERIFIED]"]
+  class n9 evidence
+  n10["Evid: conflicting_stakeholders:event"]
+  class n10 evidence
+  n0 -->|"applies"| n9
+  n1 -->|"applies"| n9
+  n9 -->|"justifies"| n2
+  n2 -->|"provenance"| n3
+  n2 -->|"provenance"| n4
+  n2 -->|"provenance"| n5
+  n2 -->|"provenance"| n6
+  n2 -->|"provenance"| n7
+  n9 -->|"provenance"| n8
+  n9 -->|"provenance"| n10
+  classDef norm fill:#9467bd,stroke:#333;
+  classDef candidate_action fill:#7f7f7f,stroke:#333;
+  classDef outcome fill:#bcbd22,stroke:#333;
+  classDef evidence fill:#aec7e8,stroke:#333;

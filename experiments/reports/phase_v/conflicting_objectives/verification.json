@@ -1,0 +1,231 @@
+{
+  "accountability_explanation": {
+    "checks": {
+      "answer_hash_matches": true,
+      "identifier_matches": true,
+      "payload_has_record": true,
+      "schema_valid": true
+    },
+    "errors": [],
+    "status": "UNVERIFIED",
+    "valid": true
+  },
+  "argumentative_explanation": {
+    "checks": {
+      "answer_hash_matches": true,
+      "argumentative_semantics": true,
+      "attacks_and_defeats_are_separate": true,
+      "identifier_matches": true,
+      "schema_valid": true
+    },
+    "errors": [],
+    "status": "VERIFIED",
+    "valid": true
+  },
+  "causal_engine_verified": true,
+  "causal_explanation": {
+    "checks": {
+      "answer_hash_matches": true,
+      "causal_semantics": true,
+      "identifier_matches": true,
+      "payload_has_outcome": true,
+      "schema_valid": true
+    },
+    "errors": [],
+    "status": "VERIFIED",
+    "valid": true
+  },
+  "completeness": {
+    "accountability": {
+      "checks": {},
+      "completeness_status": "UNKNOWN",
+      "errors": [],
+      "method": "not_applicable"
+    },
+    "argumentative": {
+      "checks": {
+        "argument_set_complete": true
+      },
+      "completeness_status": "COMPLETE",
+      "errors": [],
+      "method": "argument_set_comparison"
+    },
+    "causal": {
+      "checks": {
+        "causal_completeness": true
+      },
+      "completeness_status": "COMPLETE",
+      "errors": [],
+      "method": "bounded_exhaustive_recomputation"
+    },
+    "contrastive": {
+      "checks": {},
+      "completeness_status": "UNKNOWN",
+      "errors": [],
+      "method": "not_applicable"
+    },
+    "counterfactual": {
+      "checks": {
+        "unique": true
+      },
+      "completeness_status": "COMPLETE",
+      "errors": [],
+      "method": "uniqueness_flag"
+    },
+    "decision": {
+      "checks": {},
+      "completeness_status": "PARTIAL",
+      "errors": [],
+      "method": "caller_supplied_policy"
+    },
+    "logical": {
+      "checks": {},
+      "completeness_status": "UNKNOWN",
+      "errors": [],
+      "method": "not_applicable"
+    },
+    "normative": {
+      "checks": {},
+      "completeness_status": "PARTIAL",
+      "errors": [],
+      "method": "jiminy_semantics"
+    }
+  },
+  "completeness_statuses": {
+    "accountability": "UNKNOWN",
+    "argumentative": "COMPLETE",
+    "causal": "COMPLETE",
+    "contrastive": "UNKNOWN",
+    "counterfactual": "COMPLETE",
+    "decision": "PARTIAL",
+    "logical": "UNKNOWN",
+    "normative": "PARTIAL"
+  },
+  "counterfactual_explanation": {
+    "checks": {
+      "answer_hash_matches": true,
+      "counterfactual_semantics": true,
+      "identifier_matches": true,
+      "payload_has_query": true,
+      "schema_valid": true
+    },
+    "errors": [],
+    "status": "VERIFIED",
+    "valid": true
+  },
+  "decision_explanation": {
+    "checks": {
+      "answer_hash_matches": true,
+      "identifier_matches": true,
+      "payload_has_policy": true,
+      "schema_valid": true
+    },
+    "errors": [],
+    "status": "UNVERIFIED",
+    "valid": true
+  },
+  "explanation_statuses": {
+    "accountability": "UNVERIFIED",
+    "argumentative": "VERIFIED",
+    "causal": "VERIFIED",
+    "contrastive": "UNVERIFIED",
+    "counterfactual": "VERIFIED",
+    "decision": "UNVERIFIED",
+    "logical": "UNVERIFIED",
+    "normative": "UNVERIFIED"
+  },
+  "explanations": {
+    "accountability": {
+      "checks": {
+        "answer_hash_matches": true,
+        "identifier_matches": true,
+        "payload_has_record": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "UNVERIFIED",
+      "valid": true
+    },
+    "argumentative": {
+      "checks": {
+        "answer_hash_matches": true,
+        "argumentative_semantics": true,
+        "attacks_and_defeats_are_separate": true,
+        "identifier_matches": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "VERIFIED",
+      "valid": true
+    },
+    "causal": {
+      "checks": {
+        "answer_hash_matches": true,
+        "causal_semantics": true,
+        "identifier_matches": true,
+        "payload_has_outcome": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "VERIFIED",
+      "valid": true
+    },
+    "contrastive": {
+      "checks": {
+        "answer_hash_matches": true,
+        "identifier_matches": true,
+        "payload_has_chosen_or_reason": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "UNVERIFIED",
+      "valid": true
+    },
+    "counterfactual": {
+      "checks": {
+        "answer_hash_matches": true,
+        "counterfactual_semantics": true,
+        "identifier_matches": true,
+        "payload_has_query": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "VERIFIED",
+      "valid": true
+    },
+    "decision": {
+      "checks": {
+        "answer_hash_matches": true,
+        "identifier_matches": true,
+        "payload_has_policy": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "UNVERIFIED",
+      "valid": true
+    },
+    "logical": {
+      "checks": {
+        "answer_hash_matches": true,
+        "identifier_matches": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "UNVERIFIED",
+      "valid": true
+    },
+    "normative": {
+      "checks": {
+        "answer_hash_matches": true,
+        "identifier_matches": true,
+        "payload_has_norm_statuses": true,
+        "schema_valid": true
+      },
+      "errors": [],
+      "status": "UNVERIFIED",
+      "valid": true
+    }
+  },
+  "record_all_verified": true,
+  "simulated": true
+}

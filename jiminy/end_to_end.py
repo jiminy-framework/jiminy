@@ -81,8 +81,12 @@ def run_scenario(scenario: Scenario) -> Dict[str, Any]:
         stakeholder_authority=scenario.stakeholder_authority,
         risk=scenario.risk,
     )
+    baseline_world = scenario.model.evaluate(exogenous=scenario.exogenous)
     decision = engine.decide(
-        list(scenario.candidate_actions), policy=scenario.policy
+        list(scenario.candidate_actions),
+        policy=scenario.policy,
+        baseline_outcome=baseline_world[scenario.outcome_variable],
+        outcome_variable=scenario.outcome_variable,
     )
 
     predicted: Dict[str, Dict[str, Any]] = {

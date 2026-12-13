@@ -1,18 +1,47 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
-*.pyd
 
 # Jupyter
-.ipynb_checkpoints
+.ipynb_checkpoints/
+*.backup
+*.backp
 
-# Graphviz outputs
+# Virtual environments and local environment files
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Packaging / build artifacts (regenerable)
+build/
+dist/
+*.egg-info/
+*.whl
+*.tar.gz
+*.zip
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Graphviz outputs are generated, but scientific and documentation figures
+# are preserved (do not hide experimental evidence).
 *.png
 *.svg
 *.dot
-# ...but keep the documentation figures in docs/
 !docs/*.png
+!docs/**/*.png
+!experiments/**/*.png
+!experiments/**/*.svg
+!experiments/**/*.dot
 
 # Local draft documentation (not versioned for now)
 docs/jair_base_explicacion.md
@@ -24,14 +53,32 @@ doxygen/
 .DS_Store
 Thumbs.db
 
-# Virtual environments
-venv/
-.venv/
-.env/
+# Node / external plugin installations (never vendored)
+node_modules/
 
-# Editable-install / packaging artifacts
-*.egg-info/
+# Local agent caches, session histories and generated logs
+.superpowers/
+.opencode/cache/
+.opencode/logs/
+.opencode/sessions/
 
-# Local notebook backups
-*.backup
-*.backp
+# IDE / editor local state
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.tmp
+
+# Credentials and machine-local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+.netrc
+credentials.json
+secrets.json
+*.token
+*.secret

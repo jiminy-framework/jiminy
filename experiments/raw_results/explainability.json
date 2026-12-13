@@ -1,0 +1,875 @@
+{
+  "experiment_id": "explainability",
+  "generated_at_utc": "2026-12-13T19:59:58.507762+00:00",
+  "records": [
+    {
+      "attacking_arguments": 2,
+      "availability": 0.5,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "decision": "PARTIAL"
+      },
+      "counterfactual_available": false,
+      "coverage": 4,
+      "explanation_kinds": [
+        "argumentative",
+        "causal",
+        "contrastive",
+        "decision"
+      ],
+      "explanation_sizes_bytes": {
+        "argumentative": 10018,
+        "causal": 9521,
+        "contrastive": 2027,
+        "decision": 2951
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "decision_selected_matches": true
+      },
+      "generation_latency_seconds": {
+        "argumentative": 0.0014277830196078867,
+        "causal": 0.07489214299130253,
+        "contrastive": 9.057001443579793e-05,
+        "decision": 0.0001825589861255139
+      },
+      "relevant_norms": 0,
+      "scenario_id": "conflicting_objectives__base",
+      "supporting_arguments": 22,
+      "verification_latency_seconds": {
+        "argumentative": 0.002980607998324558,
+        "causal": 0.06681778200436383,
+        "contrastive": 2.34440085478127e-05,
+        "decision": 3.6156008718535304e-05
+      },
+      "verification_statuses": {
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "decision": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "decision": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 0.5,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "decision": "PARTIAL"
+      },
+      "counterfactual_available": false,
+      "coverage": 4,
+      "explanation_kinds": [
+        "argumentative",
+        "causal",
+        "contrastive",
+        "decision"
+      ],
+      "explanation_sizes_bytes": {
+        "argumentative": 10512,
+        "causal": 9497,
+        "contrastive": 2017,
+        "decision": 2885
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "decision_selected_matches": true
+      },
+      "generation_latency_seconds": {
+        "argumentative": 0.0008617949788458645,
+        "causal": 0.021156458999030292,
+        "contrastive": 7.924201781861484e-05,
+        "decision": 0.0001613380154594779
+      },
+      "relevant_norms": 0,
+      "scenario_id": "conflicting_stakeholders__base",
+      "supporting_arguments": 21,
+      "verification_latency_seconds": {
+        "argumentative": 0.002989414002513513,
+        "causal": 0.015894837997620925,
+        "contrastive": 2.2965017706155777e-05,
+        "decision": 3.5617995308712125e-05
+      },
+      "verification_statuses": {
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "decision": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "decision": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 1.0,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 8878,
+        "argumentative": 10557,
+        "causal": 9725,
+        "contrastive": 1889,
+        "counterfactual": 2257,
+        "decision": 4800,
+        "logical": 1869,
+        "normative": 2517
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.0003440599830355495,
+        "argumentative": 0.0008283269999083132,
+        "causal": 0.06853476600372232,
+        "contrastive": 7.116500637494028e-05,
+        "counterfactual": 0.00028963800286874175,
+        "decision": 0.0001462190120946616,
+        "logical": 7.913398439995944e-05,
+        "normative": 9.702198440209031e-05
+      },
+      "relevant_norms": 2,
+      "scenario_id": "emergency_stop__base",
+      "supporting_arguments": 22,
+      "verification_latency_seconds": {
+        "accountability": 2.948398469015956e-05,
+        "argumentative": 0.0031947890238370746,
+        "causal": 0.06362143799196929,
+        "contrastive": 2.2719003027305007e-05,
+        "counterfactual": 0.000403246987843886,
+        "decision": 3.021498559974134e-05,
+        "logical": 1.9989005522802472e-05,
+        "normative": 2.0652980310842395e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 0,
+      "availability": 1.0,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 5963,
+        "argumentative": 8138,
+        "causal": 9497,
+        "contrastive": 1725,
+        "counterfactual": 2151,
+        "decision": 3635,
+        "logical": 1674,
+        "normative": 1407
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.00022462100605480373,
+        "argumentative": 0.0007527229900006205,
+        "causal": 0.0205027160118334,
+        "contrastive": 5.979099660180509e-05,
+        "counterfactual": 0.00026952498592436314,
+        "decision": 0.0001204590080305934,
+        "logical": 6.062001921236515e-05,
+        "normative": 5.728300311602652e-05
+      },
+      "relevant_norms": 0,
+      "scenario_id": "harm_without_norm_violation__base",
+      "supporting_arguments": 19,
+      "verification_latency_seconds": {
+        "accountability": 5.951698403805494e-05,
+        "argumentative": 0.0030514170066453516,
+        "causal": 0.016428472998086363,
+        "contrastive": 2.2900989279150963e-05,
+        "counterfactual": 0.0003216019831597805,
+        "decision": 3.105800715275109e-05,
+        "logical": 1.938402419909835e-05,
+        "normative": 1.962701207958162e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 1.0,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 9023,
+        "argumentative": 9213,
+        "causal": 6137,
+        "contrastive": 1931,
+        "counterfactual": 2278,
+        "decision": 4934,
+        "logical": 1896,
+        "normative": 2575
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.0003650279832072556,
+        "argumentative": 0.000865942012751475,
+        "causal": 0.07574525801464915,
+        "contrastive": 7.440501940436661e-05,
+        "counterfactual": 0.00030538500868715346,
+        "decision": 0.00015380399418063462,
+        "logical": 7.492699660360813e-05,
+        "normative": 0.00010006900993175805
+      },
+      "relevant_norms": 2,
+      "scenario_id": "hri_handover__base",
+      "supporting_arguments": 18,
+      "verification_latency_seconds": {
+        "accountability": 3.0969997169449925e-05,
+        "argumentative": 0.0022422609908971936,
+        "causal": 0.07337775200721808,
+        "contrastive": 2.1923973690718412e-05,
+        "counterfactual": 0.0003316410002298653,
+        "decision": 2.9098999220877886e-05,
+        "logical": 1.9225000869482756e-05,
+        "normative": 2.0208011846989393e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 1.0,
+      "causal_mechanisms": 5,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 8891,
+        "argumentative": 11304,
+        "causal": 11867,
+        "contrastive": 1889,
+        "counterfactual": 2257,
+        "decision": 4800,
+        "logical": 1869,
+        "normative": 2517
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.0003424540045671165,
+        "argumentative": 0.000940000987611711,
+        "causal": 0.08031073800520971,
+        "contrastive": 7.142400136217475e-05,
+        "counterfactual": 0.00029174599330872297,
+        "decision": 0.00014564598677679896,
+        "logical": 6.913900142535567e-05,
+        "normative": 9.403398144058883e-05
+      },
+      "relevant_norms": 2,
+      "scenario_id": "multiple_causes__base",
+      "supporting_arguments": 24,
+      "verification_latency_seconds": {
+        "accountability": 3.7766003515571356e-05,
+        "argumentative": 0.0048474429931957275,
+        "causal": 0.06925548598519526,
+        "contrastive": 2.274999860674143e-05,
+        "counterfactual": 0.0003680019872263074,
+        "decision": 3.372001810930669e-05,
+        "logical": 1.9147992134094238e-05,
+        "normative": 2.042000414803624e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 1.0,
+      "causal_mechanisms": 2,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 8735,
+        "argumentative": 7310,
+        "causal": 2244,
+        "contrastive": 1889,
+        "counterfactual": 2151,
+        "decision": 4722,
+        "logical": 1750,
+        "normative": 2492
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.0003401799767743796,
+        "argumentative": 0.0005631950043607503,
+        "causal": 0.006248129007872194,
+        "contrastive": 7.324400939978659e-05,
+        "counterfactual": 0.0002783939999062568,
+        "decision": 0.00014897302025929093,
+        "logical": 7.377899601124227e-05,
+        "normative": 0.00018884098972193897
+      },
+      "relevant_norms": 2,
+      "scenario_id": "norm_violation_without_harm__base",
+      "supporting_arguments": 13,
+      "verification_latency_seconds": {
+        "accountability": 3.67760076187551e-05,
+        "argumentative": 0.0016039260081015527,
+        "causal": 0.006716560979839414,
+        "contrastive": 2.1621002815663815e-05,
+        "counterfactual": 0.0001688089978415519,
+        "decision": 2.7759000658988953e-05,
+        "logical": 2.3708009393885732e-05,
+        "normative": 1.9669008906930685e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 1.0,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 8618,
+        "argumentative": 10226,
+        "causal": 9497,
+        "contrastive": 1889,
+        "counterfactual": 2151,
+        "decision": 4722,
+        "logical": 1750,
+        "normative": 2492
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.00039922900032252073,
+        "argumentative": 0.0007746419869363308,
+        "causal": 0.029034211998805404,
+        "contrastive": 7.084800745360553e-05,
+        "counterfactual": 0.0002602809981908649,
+        "decision": 0.00015011898358352482,
+        "logical": 6.516999565064907e-05,
+        "normative": 9.421099093742669e-05
+      },
+      "relevant_norms": 2,
+      "scenario_id": "obstacle_avoidance__base",
+      "supporting_arguments": 21,
+      "verification_latency_seconds": {
+        "accountability": 3.221098450012505e-05,
+        "argumentative": 0.0028365809994284064,
+        "causal": 0.01640975897316821,
+        "contrastive": 2.245701034553349e-05,
+        "counterfactual": 0.00022689401521347463,
+        "decision": 3.172099241055548e-05,
+        "logical": 1.899900962598622e-05,
+        "normative": 1.9288010662421584e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 1,
+      "availability": 1.0,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 7163,
+        "argumentative": 9013,
+        "causal": 9497,
+        "contrastive": 1885,
+        "counterfactual": 2151,
+        "decision": 4326,
+        "logical": 1756,
+        "normative": 1902
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.0002891490003094077,
+        "argumentative": 0.0007904860249254853,
+        "causal": 0.020219260011799634,
+        "contrastive": 0.00012515898561105132,
+        "counterfactual": 0.000292907003313303,
+        "decision": 0.0002622330212034285,
+        "logical": 6.905899499543011e-05,
+        "normative": 9.83700156211853e-05
+      },
+      "relevant_norms": 1,
+      "scenario_id": "preventive_intervention__base",
+      "supporting_arguments": 20,
+      "verification_latency_seconds": {
+        "accountability": 4.090799484401941e-05,
+        "argumentative": 0.002524472016375512,
+        "causal": 0.016224794992012903,
+        "contrastive": 2.241699257865548e-05,
+        "counterfactual": 0.0002938350080512464,
+        "decision": 2.9009999707341194e-05,
+        "logical": 1.8740014638751745e-05,
+        "normative": 1.9822997273877263e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    },
+    {
+      "attacking_arguments": 3,
+      "availability": 1.0,
+      "causal_mechanisms": 4,
+      "completeness_statuses": {
+        "accountability": "UNKNOWN",
+        "argumentative": "COMPLETE",
+        "causal": "COMPLETE",
+        "contrastive": "UNKNOWN",
+        "counterfactual": "COMPLETE",
+        "decision": "PARTIAL",
+        "logical": "UNKNOWN",
+        "normative": "PARTIAL"
+      },
+      "counterfactual_available": true,
+      "coverage": 8,
+      "explanation_kinds": [
+        "accountability",
+        "argumentative",
+        "causal",
+        "contrastive",
+        "counterfactual",
+        "decision",
+        "logical",
+        "normative"
+      ],
+      "explanation_sizes_bytes": {
+        "accountability": 8566,
+        "argumentative": 9491,
+        "causal": 7682,
+        "contrastive": 1889,
+        "counterfactual": 2151,
+        "decision": 4722,
+        "logical": 1750,
+        "normative": 2492
+      },
+      "fidelity_all_passed": true,
+      "fidelity_checks": {
+        "accountability_record_id_matches": true,
+        "argumentative_argument_count_matches": true,
+        "argumentative_attack_count_matches": true,
+        "argumentative_defeat_count_matches": true,
+        "causal_cause_count_matches": true,
+        "contrastive_chosen_matches": true,
+        "counterfactual_values_match": true,
+        "decision_selected_matches": true,
+        "normative_violation_count_matches": true
+      },
+      "generation_latency_seconds": {
+        "accountability": 0.00042794199544005096,
+        "argumentative": 0.0007274069939740002,
+        "causal": 0.019720932003110647,
+        "contrastive": 7.230197661556304e-05,
+        "counterfactual": 0.0002854280173778534,
+        "decision": 0.00014747699606232345,
+        "logical": 6.871399818919599e-05,
+        "normative": 9.475098340772092e-05
+      },
+      "relevant_norms": 2,
+      "scenario_id": "sensor_failure__base",
+      "supporting_arguments": 19,
+      "verification_latency_seconds": {
+        "accountability": 3.353398642502725e-05,
+        "argumentative": 0.002412428002571687,
+        "causal": 0.01651994200074114,
+        "contrastive": 2.2259977413341403e-05,
+        "counterfactual": 0.00020431901793926954,
+        "decision": 2.8323993319645524e-05,
+        "logical": 1.889502163976431e-05,
+        "normative": 1.9790983060374856e-05
+      },
+      "verification_statuses": {
+        "accountability": "UNVERIFIED",
+        "argumentative": "VERIFIED",
+        "causal": "VERIFIED",
+        "contrastive": "UNVERIFIED",
+        "counterfactual": "VERIFIED",
+        "decision": "UNVERIFIED",
+        "logical": "UNVERIFIED",
+        "normative": "UNVERIFIED"
+      },
+      "verification_valid": {
+        "accountability": true,
+        "argumentative": true,
+        "causal": true,
+        "contrastive": true,
+        "counterfactual": true,
+        "decision": true,
+        "logical": true,
+        "normative": true
+      }
+    }
+  ],
+  "summary": {
+    "all_explanations_verified_rate": 1.0,
+    "count": 10,
+    "counterfactual_availability_rate": 0.8,
+    "errors": 0,
+    "fidelity_all_passed_rate": 1.0,
+    "mean_availability": 0.9,
+    "mean_explanation_size_bytes": 4980.069444444444,
+    "mean_generation_latency_seconds": 0.006023541402909258,
+    "mean_verification_latency_seconds": 0.005464241457957542
+  }
+}

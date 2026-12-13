@@ -1,0 +1,25 @@
+digraph "accountability_provenance" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "outcome:F" [label="Outcome: F=1", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:L" [label="Outcome: L=1", shape=diamond, color="#bcbd22", style="filled"];
+  "outcome:M" [label="Outcome: M=1", shape=diamond, color="#bcbd22", style="filled"];
+  "agent_id:multiple_causes:agent" [label="Evid: multiple_causes:agent", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:multiple_causes:decision" [label="Evid: decision multiple_causes:decision\n[VERIFIED]", shape=parallelogram, color="#aec7e8", style="filled,bold", penwidth="3"];
+  "event_id:multiple_causes:event" [label="Evid: multiple_causes:event", shape=parallelogram, color="#aec7e8", style="filled"];
+  "decision:multiple_causes:decision" -> "agent_id:multiple_causes:agent" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:multiple_causes:decision" -> "event_id:multiple_causes:event" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:multiple_causes:decision" -> "outcome:F" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:multiple_causes:decision" -> "outcome:L" [label="provenance", color="#7f7f7f", style="dotted"];
+  "decision:multiple_causes:decision" -> "outcome:M" [label="provenance", color="#7f7f7f", style="dotted"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Outcome: outcome", shape=diamond, color="#bcbd22", style="filled"];
+    "legend_node_1" [label="Evid: evidence", shape=parallelogram, color="#aec7e8", style="filled"];
+    "legend_edge_0" [label="provenance", shape=plaintext];
+    "legend_status_0" [label="VERIFIED", shape=plaintext];
+  }
+}

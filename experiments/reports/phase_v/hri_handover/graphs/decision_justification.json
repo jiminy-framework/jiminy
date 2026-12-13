@@ -1,0 +1,85 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "fast",
+      "target": "criteria:fast"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "",
+      "source": "slow",
+      "target": "criteria:slow"
+    },
+    {
+      "attributes": {},
+      "edge_type": "decision_justification",
+      "label": "outranks",
+      "source": "slow",
+      "target": "fast"
+    }
+  ],
+  "graph_id": "decision_justification",
+  "metadata": {
+    "abstained": false,
+    "pareto_frontier": [
+      "slow"
+    ],
+    "policy": "pareto_unique",
+    "unresolved": []
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 1.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "interventions": {
+          "robot_action": 0
+        }
+      },
+      "label": "fast",
+      "node_id": "fast",
+      "node_type": "candidate_action",
+      "status": "rejected"
+    },
+    {
+      "attributes": {
+        "criteria": {
+          "activated": 1,
+          "authority": 5.0,
+          "risk": 0.0,
+          "violations": 1
+        },
+        "interventions": {
+          "robot_action": 1
+        }
+      },
+      "label": "slow",
+      "node_id": "slow",
+      "node_type": "selected_action",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=1.0, risk=0.0, violations=1",
+      "node_id": "criteria:fast",
+      "node_type": "evidence",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "activated=1, authority=5.0, risk=0.0, violations=1",
+      "node_id": "criteria:slow",
+      "node_type": "evidence",
+      "status": null
+    }
+  ],
+  "view": "decision_justification"
+}
