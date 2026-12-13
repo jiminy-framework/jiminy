@@ -1,144 +1,107 @@
 # Jiminy Engine — GitHub Wiki
 
-This page is a GitHub-wiki-oriented summary of the Jiminy Engine. For the full detailed
-semantics see [`docs/JAIR_SEMANTICS.md`](docs/JAIR_SEMANTICS.md) and the worked examples in
-[`docs/`](docs/).
+This file mirrors the entry point of the project's GitHub Wiki. The comprehensive,
+page-per-topic documentation lives at:
 
-Jiminy Engine is a Python implementation of the **Jiminy Advisor**, a normative reasoning
-and argumentation framework for multi-stakeholder decision making:
+**https://github.com/jiminy-framework/jiminy/wiki**
 
-> Liao, Pardo, Slavkovik & van der Torre (2023), *The Jiminy Advisor: Moral Agreements among
-> Stakeholders Based on Norms and Argumentation*, JAIR.
+## Current stable release
 
----
+| Field | Value |
+|---|---|
+| Release | `v0.2.0-phase-v` |
+| Release commit | `6d93edfffb3b032ce1ba8aac0c66f79b20993425` |
+| Base commit | `c746c76a6d7e06850789e692f174588ee3dc2dc4` |
+| Executed-code SHA-256 | `8f137a8dc1d8513f89d0e36612aa65e71ac5c2ba52155c547034077f9d058585` |
+| Source-tree SHA-256 | `35b19428fbcb68a1d56e595608605f618e363b784b52ac9e719291148ad5416d` |
+| Verification | **496 passed, 0 skipped** |
 
-## 1. What it does
+- GitHub Release: https://github.com/jiminy-framework/jiminy/releases/tag/v0.2.0-phase-v
+- Release manifest: `docs/JIMINY_RELEASE_MANIFEST.json`
+- Reproduce the hash: `python scripts/release_code_hash.py`
 
-Jiminy turns context facts and normative rules into **explainable moral recommendations**
-combining normative systems, formal argumentation, stakeholder preferences and
-context-dependent reasoning.
+## Wiki pages
 
-```
-Context Facts
-    -> YAML Scenario Loader
-    -> Norm Representation  (body -> head, type, stakeholder)
-    -> Argument Generation  (normative detachment)
-    -> Argumentation Framework (arguments + attacks)
-    -> Semantics Evaluation  (naive / grounded / preferred / stable / priority / jiminy)
-    -> Accepted Arguments
-    -> Moral Recommendations (deontic actions)
-    -> Narrative Explanation
-```
+### Foundations
 
-## 2. Scenario structure (YAML)
+- [Jiminy Semantics](https://github.com/jiminy-framework/jiminy/wiki/Jiminy-Semantics)
+- [Causal Explanation](https://github.com/jiminy-framework/jiminy/wiki/Causal-Explanation)
+- [Jair Base Example](https://github.com/jiminy-framework/jiminy/wiki/Jair-Base-Example)
+- [Demo COMMA2026 Jair](https://github.com/jiminy-framework/jiminy/wiki/Demo-COMMA2026-Jair)
 
-| Section | Purpose |
-|---------|---------|
-| `context` | brute facts `K` in `{id, description}` |
-| `norms` | rules `(φ1..φn) ⇒^τ_s ψ` with `type` `c`/`r`/`p` and `stakeholder` |
-| `contrariness` | opposition relation `χ` (`opposes` or `contraries`) |
-| `priorities` | numeric urgency per conclusion (used by the `priority` semantics) |
-| `base_priorities` | default authority per stakeholder |
-| `meta_priorities` | context-dependent authority escalation `{if, stakeholder, value}` |
+### Reasoning subsystems
 
-Norm types: `c` = constitutive (institutional fact), `r` = regulative (obligation),
-`p` = permissive (permission).
+- [ASPIC Plus](https://github.com/jiminy-framework/jiminy/wiki/ASPIC-Plus)
+- [Causal Reasoning](https://github.com/jiminy-framework/jiminy/wiki/Causal-Reasoning)
+- [Formal Integration](https://github.com/jiminy-framework/jiminy/wiki/Formal-Integration)
 
-## 3. Semantics
+### Decision, explanation and accountability
 
-`compute_extension(arguments, semantics=...)`:
+- [Decision and Accountability](https://github.com/jiminy-framework/jiminy/wiki/Decision-and-Accountability)
+- [Explanation Schema](https://github.com/jiminy-framework/jiminy/wiki/Explanation-Schema)
+- [Verification](https://github.com/jiminy-framework/jiminy/wiki/Verification)
 
-| Semantics | Definition |
-|-----------|------------|
-| `grounded` | skeptical least fixed point (Dung 1995) |
-| `preferred` | maximal admissible set (Dung 1995) |
-| `stable` | admissible set attacking everything outside (Dung 1995) |
-| `naive` | maximal conflict-free set (ignores preferences) |
-| `priority` | defeat by per-conclusion priority (Prakken & Sartor 1997) |
-| `preferred_head` | preferred at the level of heads |
+### Presentation, scenarios and evaluation
 
-`compute_jiminy(context)` — classical two-phase **JAIR** semantics (Liao et al. 2023):
+- [Visualization](https://github.com/jiminy-framework/jiminy/wiki/Visualization)
+- [Scenarios and Reports](https://github.com/jiminy-framework/jiminy/wiki/Scenarios-and-Reports)
+- [CLI](https://github.com/jiminy-framework/jiminy/wiki/CLI)
+- [Evaluation](https://github.com/jiminy-framework/jiminy/wiki/Evaluation)
 
-1. **Institutional closure** (least fixed point of constitutive rules),
-2. **authority** from `base_priorities` + `meta_priorities`,
-3. **permissions** and **obligations** via greedy selection by stakeholder authority.
+### Project state
 
-Returns `(E, P, O)`; the recommendation is `P ∪ O`.
+- [Phase V Overview](https://github.com/jiminy-framework/jiminy/wiki/Phase-V-Overview)
+- [Project Status](https://github.com/jiminy-framework/jiminy/wiki/Project-Status)
+- [Release v0.2.0](https://github.com/jiminy-framework/jiminy/wiki/Release-v0.2.0)
 
-`compute_jiminy_bidirectional(context)` — same procedure but with a **bidirectional**
-contrariety filter: it also drops an obligation whose head *attacks* an active element, so
-every attack resolves to a single winner.
-
-## 4. Getting started
+## Quick start
 
 ```bash
 python3 -m venv venv && source venv/bin/activate
-pip install -r requirements.txt
+pip install -e ".[test,external,solvers,visualization]"
+
+jiminy --help
+jiminy scenario list
+jiminy --json decide scenarios/phase_v/obstacle_avoidance.yaml
+jiminy scenario report scenarios/phase_v/obstacle_avoidance.yaml --output-dir reports
+```
+
+The classic JAIR semantics remain available through the legacy CLI:
+
+```bash
 python -m cli.jiminy_cli --semantics jiminy scenarios/demo_COMMA2026_jair.yaml --facts w1 w2 w3 w4
 ```
 
-From Python:
+## Repository layout
 
-```python
-from jiminy.engine import Jiminy
-from jiminy.yaml_loader import load_scenario
-
-(pf, norms, cont, prio, cd, nd, contrd, pd, bp, mp) = load_scenario("scenarios/demo_COMMA2026_jair.yaml")
-jim = Jiminy(norms, cont, prio, cd, nd, contrd, pd, bp, mp)
-E, P, O = jim.compute_jiminy(["w1", "w2", "w3", "w4"])
-print(sorted(E), sorted(P), sorted(O))
+```
+jiminy/         core engine, ASPIC+, causal, decision, explanation, scenario, evaluation,
+                visualization
+cli/            consolidated CLI (main.py) and legacy ASPIC+/causal/jiminy CLIs
+scenarios/      classic YAML scenarios and scenarios/phase_v/ (ten persisted scenarios)
+notebooks/      Jupyter demonstrations
+tests/          unit, differential, regression and Phase V tests
+docs/           architecture, formal integration, explanation, visualization, scenario,
+                CLI, verification and requirements documents
+scripts/        benchmarks, correspondence checks, release hash generator
 ```
 
-## 5. Scenarios
-
-- `agrobot.yaml`, `candy_unified.yaml`, `smoke_alarm.yaml`, `jiminy.yaml` — base examples.
-- `jair.yaml`, `jair_base.yaml` — classical JAIR smart-speaker examples.
-- `demo_COMMA2026_jair.yaml` — COMMA 2026 demo (same three stakeholders: Law, Household, Manuf).
-- `jair_authority.yaml` — demonstrates that stakeholder authority decides a direct
-  regulative-vs-regulative conflict.
-- `turtlebot3_*.yaml` and `turtlebot3_*_jair.yaml` — TurtleBot3 obstacle avoidance and
-  multi-robot cybersecurity (original scenario by Diego Pastrana, University of Leon).
-
-## 6. Tests
+## Tests
 
 ```bash
-source venv/bin/activate
-python -m pytest
+python -m pytest -q
+# 496 passed, 0 skipped
 ```
 
-## 7. Documentation (Doxygen)
+## Non-claims
 
-The Python API is documented with Doxygen-style docstrings. To regenerate the HTML
-documentation locally:
+- Causal explanations are model-relative; they are not claims about the real world.
+- Argument acceptance is not proof of causation.
+- Scenario and evaluation outcomes are simulated, not empirical human-subject evidence.
+- No general equivalence between the three paradigms is claimed.
+- Remote CI success has not been observed.
 
-```bash
-doxygen Doxyfile      # output goes to doxygen/html/index.html
-```
+## Authors
 
-The generated `doxygen/` folder is git-ignored.
-
-### Automated publishing to GitHub Pages
-
-The workflow `.github/workflows/doxygen-pages.yml` builds the documentation with Doxygen
-and deploys it to **GitHub Pages** on every push to `main` (and on manual dispatch).
-
-One-time setup (repo settings): **Settings -> Pages -> Source = "GitHub Actions"**.
-
-After that, each push regenerates and publishes the docs; the site URL is shown in the
-deployment run of the `Deploy Doxygen docs to GitHub Pages` workflow.
-
-## 8. Repository layout
-
-```
-jiminy/         core engine (engine.py, norms.py, arguments.py, yaml_loader.py, visualization/)
-cli/            command-line interface
-scenarios/      YAML scenarios
-notebooks/      Jupyter demonstrations (incl. turtlebot3_*.ipynb, demo_COMMA2026_jair.ipynb)
-tests/          unit tests
-docs/           documentation (JAIR_SEMANTICS.md, worked examples + figures)
-```
-
-## 8. Authors
-
-- Francisco J. Rodríguez-Lera (University of León) — maintainer.
-- Diego Pastrana (University of León) — original TurtleBot3 scenarios.
+- **Francisco J. Rodríguez-Lera** (University of León) — maintainer.
+- **Diego Pastrana** (University of León) — original TurtleBot3 scenarios.
