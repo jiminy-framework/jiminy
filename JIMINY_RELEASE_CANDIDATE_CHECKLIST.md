@@ -1,4 +1,4 @@
-# JIMINY Release Candidate Checklist — Phase VI / VI-B
+# JIMINY Release Candidate Checklist — Phase VI / VI-B / VI-C
 
 > Release candidate: `v0.3.1-rc.1` (tagged and pushed).
 > Package version: `0.3.1` (PEP 440). This checklist records what was verified
@@ -169,6 +169,42 @@
 - No GitHub release was created.
 - Remediation actions for `v0.3.1-rc.1` are recorded in §10.
 
+### 8.9 Phase VI-C additions
+
+- [x] 24 executable notebooks in twelve capability directories, each with the
+  20-heading template and executable assertions.
+- [x] Fresh-kernel validation harness: `scripts/validate_notebooks.py`.
+- [x] Notebook validation: **24/24 verified, 0 failed**, 724 cells
+  (196 code + 528 markdown), 108.4 s total.
+- [x] Full regression suite: **553 passed, 0 skipped** (Phase VI-B 551 + 2
+  visualization regressions).
+- [x] Flagship accountability notebook:
+  `notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb`.
+- [x] Scientific-evaluation notebooks preserving historical artifacts and adding
+  bounded new runs.
+- [x] Reusable simulated multirobot scenario:
+  `notebooks/scenarios/multirobot_security.py`.
+- [x] Legacy notebooks preserved under `notebooks/legacy/` with updated relative
+  paths.
+- [x] Visualization consolidation and `p=0` correction; regression coverage in
+  `tests/test_visualization_graph.py`.
+- [x] Contribution matrix: `docs/JIMINY_CONTRIBUTION_MATRIX.md`.
+- [x] Notebook catalog, coverage matrix, validation report and demonstration
+  guide.
+- [x] Generated notebook assets ignored by Git; evaluation harness output moved
+  to temporary directories.
+- [x] Independent audit performed and blocking/major findings corrected.
+- [x] No commit, tag, push or release performed in Phase VI-C.
+- [x] No ROS 2 dependency added; no new reasoning paradigm; Phase VII not
+  started.
+
+Phase VI-C open items:
+
+- [ ] Real-world robot or ROS 2 validation (explicitly out of scope).
+- [ ] Population-level statistical evaluation on the larger scenario set.
+- [ ] Hard real-time guarantees (not claimed; budgets are cooperative).
+- [ ] Phase VII work (not started).
+
 ## 9. Release candidate preparation — v0.3.1-rc.1
 
 ### 9.1 Repository audit
@@ -241,6 +277,7 @@ found non-conforming. This section records the remediation.
   superseded note in `JIMINY_PRE_RELEASE_AUDIT.md`.
 - [x] Version bumped to `0.3.1`; release label/tag `v0.3.1-rc.1`.
 - [x] Withdrawn `v0.3.0-rc.1` tag deleted locally and remotely.
-- [x] Full suite re-run: **551 passed, 0 skipped**.
+- [x] Full suite re-run at the Phase VI-B tag: **551 passed, 0 skipped**.
+  Current Phase VI-C suite: **553 passed**; see §8.9.
 - [x] Annotated tag `v0.3.1-rc.1` created and pushed; branch pushed.
 - [ ] GitHub release creation (not requested; not created).

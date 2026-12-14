@@ -1,10 +1,10 @@
 # JIMINY Master Roadmap and Requirements Matrix
 
-> Phase VI-B consolidated roadmap. This is the single ordered plan for the
+> Phase VI-C consolidated roadmap. This is the single ordered plan for the
 > repository. It supersedes the per-phase roadmaps for *status*; the historical
 > roadmaps (`ASPIC_PLUS_ROADMAP.md`, `CAUSAL_REASONING_ROADMAP.md`) remain the
-> detailed records of A01–A25 and C01–C33. Phase VI results are preserved; Phase
-> VI-B adds VIB-01..VIB-20.
+> detailed records of A01–A25 and C01–C33. Phase VI and Phase VI-B results are
+> preserved; Phase VI-C adds VIC-01..VIC-15.
 >
 > States: TODO, IN_PROGRESS, IMPLEMENTED, VERIFIED, EXPERIMENTAL, BLOCKED,
 > DEFERRED. Implementation and independent verification are distinguished.
@@ -19,9 +19,11 @@
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
 | Release | `v0.3.1-rc.1` tagged; supersedes withdrawn `v0.3.0-rc.1` |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Test suite | 551 passed, 0 skipped (Phase VI-B) |
+| Test suite | 553 passed, 0 skipped (Phase VI-C) |
 | Package | `jiminy-engine` 0.3.1 (PEP 440) |
 | Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels` (Python 3.10 shim), `numpy`, `graphviz`, `matplotlib`, Graphviz `dot` 2.43.0 |
+| Notebook validation | 24/24 verified; 724 cells (196 code); 108.4 s |
+| Working tree | Phase VI-C notebook/documentation changes uncommitted; no commit/tag/push |
 
 ## 2. Inherited subsystems (summary)
 
@@ -261,13 +263,45 @@ Frozen protocol: `experiments/protocols/phase_vib_protocol.md`.
 8. Commit, tag, release and push only with explicit user authorization (granted
    for the `v0.3.1-rc.1` remediation).
 
-## 9. Release candidate (v0.3.1-rc.1)
+## 9. Phase VI-C roadmap (VIC-01–VIC-15)
+
+| ID | Priority | Item | Status | Evidence |
+|---|---|---|---|---|
+| VIC-01 | P0 | Baseline verification | COMPLETE | 553 passed, 0 skipped |
+| VIC-02 | P0 | Notebook architecture and 20-heading template | COMPLETE | `notebooks/README.md`; 24 notebooks |
+| VIC-03 | P0 | Shared presentation/reproducibility utilities | COMPLETE | `notebooks/common/jiminy_notebook.py` |
+| VIC-04 | P0 | Reusable simulated multirobot scenario | COMPLETE | `notebooks/scenarios/multirobot_security.py` |
+| VIC-05 | P0 | Core notebooks 00–09 | COMPLETE | 17 notebooks; 24/24 verified |
+| VIC-06 | P0 | Four case studies | COMPLETE | `notebooks/10_case_studies/01`–`04` |
+| VIC-07 | P0 | Flagship accountability notebook | COMPLETE | `notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb` |
+| VIC-08 | P1 | Scientific-evaluation notebooks | COMPLETE | `notebooks/11_scientific_evaluation/01`–`02` |
+| VIC-09 | P0 | Legacy preservation and path migration | COMPLETE | `notebooks/legacy/`; README |
+| VIC-10 | P0 | Visualization consolidation and `p=0` correction | COMPLETE | `jiminy/visualization/views.py`; `tests/test_visualization_graph.py` |
+| VIC-11 | P0 | Fresh-kernel notebook validation harness | COMPLETE | `scripts/validate_notebooks.py`; 24/24 verified |
+| VIC-12 | P0 | Persistent Phase VI-C deliverables | COMPLETE | `JIMINY_PHASE_VIC_REPORT.md` and companion reports |
+| VIC-13 | P0 | Contribution matrix and non-substitutability | COMPLETE | `docs/JIMINY_CONTRIBUTION_MATRIX.md` |
+| VIC-14 | P1 | Independent notebook audit and corrections | COMPLETE | Audit findings and corrections in Phase VI-C report |
+| VIC-15 | P0 | Final validation and regression | COMPLETE | 24/24 notebooks; 553 tests |
+
+### 9.1 Next actions
+
+1. Maintain the notebooks and rerun `scripts/validate_notebooks.py` when APIs
+   change.
+2. Extend the scientific-evaluation notebooks to the larger generated scenario
+   set under a pre-registered protocol.
+3. Measure runtime on target hardware with repetitions, jitter and process
+   isolation before deployment claims.
+4. Keep Phase VI, Phase VI-B and Phase VI-C artifacts separate and immutable.
+5. Do not start Phase VII, add ROS 2 dependencies, or commit/tag/push/release
+   without explicit authorization.
+
+## 10. Release candidate (v0.3.1-rc.1)
 
 | Item | Status | Evidence |
 |---|---|---|
 | Package version `0.3.1` | VERIFIED | `pyproject.toml`, `jiminy.version`, `jiminy.__version__` |
 | Release label/tag `v0.3.1-rc.1` | TAGGED | annotated tag created and pushed |
-| Full regression suite | VERIFIED | 551 passed, 0 skipped |
+| Full regression suite at tag | VERIFIED | 551 passed, 0 skipped; current suite 553 passed |
 | Wheel build | VERIFIED | `jiminy_engine-0.3.1-py3-none-any.whl` |
 | Clean install | VERIFIED | isolated venv, only `pyyaml`; CLI smoke |
 | Repository hygiene | IMPLEMENTED | `.gitignore` updated; user files untracked; scientific artifacts preserved |

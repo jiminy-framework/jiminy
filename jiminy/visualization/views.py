@@ -147,11 +147,22 @@ def stakeholder_preference_graph(
     arguments: Sequence[Any],
     priorities: Optional[Mapping[str, float]] = None,
     graph_id: Optional[str] = None,
+    *,
+    authority: Optional[Mapping[str, float]] = None,
 ) -> ReasoningGraph:
-    priorities = (
+    # Head priorities drive preference edges.  Stakeholder authority is a
+    # different quantity (``base_priorities`` plus optional context escalation);
+    # reading one as the other produced spurious ``p=0`` labels.  Missing values
+    # are left explicit rather than fabricated as zero.
+    head_priorities = (
         dict(priorities)
         if priorities is not None
         else dict(getattr(jim, "priorities", {}) or {})
+    )
+    authority = (
+        dict(authority)
+        if authority is not None
+        else dict(getattr(jim, "base_priorities", {}) or {})
     )
     contrariness = getattr(jim, "contrariness", {}) or {}
     graph = _graph("stakeholder_preference", graph_id)
@@ -160,13 +171,18 @@ def stakeholder_preference_graph(
     for argument in arguments:
         norm = argument.origin_norm
         stakeholder_id = f"stakeholder:{norm.stakeholder}"
+        stakeholder_attributes: Dict[str, Any] = {}
+        if norm.stakeholder in authority:
+            stakeholder_attributes["authority"] = authority[norm.stakeholder]
+        else:
+            stakeholder_attributes["authority"] = "UNAVAILABLE"
         _add(
             graph,
             GraphNode(
                 stakeholder_id,
                 NodeType.STAKEHOLDER,
                 str(norm.stakeholder),
-                attributes={"authority": priorities.get(norm.stakeholder, 0)},
+                attributes=stakeholder_attributes,
             ),
         )
         norm_id = f"norm:{norm.id or norm.head}"
@@ -194,8 +210,10 @@ def stakeholder_preference_graph(
             right_norm = f"norm:{right.origin_norm.id or right.hd}"
             if left_norm not in norm_ids or right_norm not in norm_ids:
                 continue
-            left_priority = priorities.get(left.hd, 0)
-            right_priority = priorities.get(right.hd, 0)
+            if left.hd not in head_priorities or right.hd not in head_priorities:
+                continue
+            left_priority = head_priorities[left.hd]
+            right_priority = head_priorities[right.hd]
             if left_priority <= right_priority:
                 continue
             contrary = (

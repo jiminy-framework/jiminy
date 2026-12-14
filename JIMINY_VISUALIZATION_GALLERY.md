@@ -1,8 +1,11 @@
-# JIMINY Phase VI-B — Visualization Gallery
+# JIMINY Visualization Gallery — Phase VI-C
 
 > Representative visualization artifacts for every supported view, including
-> abstention, incomplete, failed and inconclusive reasoning. The gallery index is
-> `experiments/figures/gallery/index.json`; JSON is the authoritative artifact.
+> abstention, incomplete, failed and inconclusive reasoning.  Phase VI-C adds the
+> executable notebook gallery and the authority-aware stakeholder view; the
+> Phase VI-B artifact gallery index remains
+> `experiments/figures/gallery/index.json` and JSON is the authoritative
+> artifact.
 
 ## 1. Entry-point audit
 
@@ -13,7 +16,8 @@
 | Public Python API (`jiminy.visualization`) | `ReasoningGraph`, `views`, `render_graph` | unified engine |
 | Legacy CLI (`cli/jiminy_cli.py`) | `GraphVisualizer`, `ArgumentationVisualizer` | preserved for backwards compatibility and publication reproduction |
 | TUI (`tui/app/controller.py`) | `ArgumentationVisualizer`, ASCII renderers | preserved; separate presentation backend |
-| Notebooks (`notebooks/*.ipynb`) | `ArgumentationVisualizer`, `GraphVisualizer` | preserved for publication reproduction |
+| Phase VI-C notebooks (`notebooks/00`–`11`) | unified `jiminy.visualization` views | **primary executable gallery** |
+| Legacy notebooks (`notebooks/legacy/*.ipynb`) | `ArgumentationVisualizer`, `GraphVisualizer` | preserved for historical reproduction |
 | Examples (`Example.md`, notebooks) | legacy renderers | preserved |
 
 The unified engine is the default for the consolidated CLI and scenario reports.
@@ -78,7 +82,31 @@ The script copies Phase V report artifacts into
 examples into `experiments/figures/gallery/examples/<name>/`. It writes
 `index.json` with every artifact path and the backend errors, if any.
 
-## 6. Verification and limitations
+## 6. Phase VI-C notebook gallery
+
+`notebooks/09_visualization/01_unified_visualization_gallery.ipynb` renders all
+twelve views from actual reasoning records, validates the graph data and exports
+SVG/PNG under `notebooks/assets/generated/09_visualization/`.  The gallery is
+executed by the validation harness with isolated temporary assets.
+
+The stakeholder view is authority-aware:
+
+- base authority comes from `jim.base_priorities`;
+- effective authority can be supplied explicitly (for example, after
+  meta-priority escalation);
+- missing authority is labeled `UNAVAILABLE`, not `p=0`;
+- preference edges are drawn only when actual head priorities exist.
+
+The historical `p=0` labels were a legacy-renderer default caused by reading an
+empty head-priority mapping.  They were not declared priorities.  Regression
+coverage is in `tests/test_visualization_graph.py`, and the correction is
+demonstrated in `notebooks/01_normative_reasoning/02_stakeholder_priority_authority.ipynb`.
+
+Generated notebook assets are ignored by Git by default and can be regenerated
+with the notebook or `scripts/validate_notebooks.py`.  Selected showcase assets
+may be curated separately; see `notebooks/assets/README.md`.
+
+## 7. Verification and limitations
 
 - Graph data is validated (`ReasoningGraph.validate()`), including edge
   references and duplicate node ids.

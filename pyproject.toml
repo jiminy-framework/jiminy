@@ -14,10 +14,11 @@ dependencies = ["pyyaml"]
 
 [project.optional-dependencies]
 visualization = ["graphviz", "matplotlib"]
+notebooks = ["jupyterlab", "nbformat", "nbclient", "nbconvert", "matplotlib", "graphviz"]
 solvers = ["python-sat"]
 external = ["causalgraphicalmodels", "numpy"]
 test = ["pytest"]
-all = ["graphviz", "matplotlib", "python-sat", "causalgraphicalmodels", "numpy", "pytest"]
+all = ["graphviz", "matplotlib", "jupyterlab", "nbformat", "nbclient", "nbconvert", "python-sat", "causalgraphicalmodels", "numpy", "pytest"]
 
 [project.scripts]
 jiminy = "cli.main:main"

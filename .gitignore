@@ -32,6 +32,10 @@ htmlcov/
 .tox/
 .nox/
 
+# Notebook generated assets (regenerable; selected showcase assets may be
+# exempted explicitly later)
+notebooks/assets/generated/
+
 # Graphviz outputs are generated, but scientific and documentation figures
 # are preserved (do not hide experimental evidence).
 *.png

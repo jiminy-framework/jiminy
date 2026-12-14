@@ -10,3 +10,6 @@ graphviz
 matplotlib
 jupyter
 notebook
+nbformat
+nbclient
+nbconvert

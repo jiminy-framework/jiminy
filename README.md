@@ -64,12 +64,14 @@ authoritative per-item evidence is in the roadmaps and implementation reports.
 | ASPIC+ | A01–A21 and A24–A25 verified; A22–A23 experimental | `ASPIC_PLUS_ROADMAP.md`, `ASPIC_PLUS_IMPLEMENTATION_REPORT.md` |
 | Causal reasoning | C01–C29, C30 and C31 verified; C32 documented only; C33 blocked (needs human-subject data) | `CAUSAL_REASONING_ROADMAP.md`, `CAUSAL_REASONING_IMPLEMENTATION_REPORT.md` |
 | TUI | ASPIC+/causal text panels and headless smoke tests | `tui/app/aspic_causal_*.py` |
+| Phase VI-C notebooks | 24 executable notebooks; 24/24 verified with fresh kernels | `notebooks/README.md`, `JIMINY_NOTEBOOK_VALIDATION_REPORT.md` |
 
 Test suite (Python 3.10, `.venv`):
 
-- full suite: **300 passed, 4 skipped**
-- ASPIC+ subset (`tests/test_aspic_*.py`): **139 passed, 1 skipped**
-- causal subset (`tests/test_causal_*.py`): **121 passed, 3 skipped**
+- full suite: **553 passed, 0 skipped**
+- notebook suite: **24/24 verified**, 724 cells (196 code), 108.4 s total
+- ASPIC+ subset (`tests/test_aspic_*.py`): 139 passed
+- causal subset (`tests/test_causal_*.py`): 121 passed
 
 Highlights added in this phase:
 
@@ -83,6 +85,34 @@ Highlights added in this phase:
 
 The implementation plan used for this phase is
 [`docs/superpowers/plans/2026-12-12-causal-reasoning-phase-iii.md`](docs/superpowers/plans/2026-12-12-causal-reasoning-phase-iii.md).
+
+---
+
+# Executable Notebooks
+
+Phase VI-C provides an executable demonstration and validation layer under
+[`notebooks/`](notebooks/README.md).  The suite covers normative reasoning,
+ASPIC+ argumentation, causal reasoning, integration, decision-making, runtime
+reasoning, accountability, explainability, verification, visualization, five
+case studies and two scientific-evaluation notebooks.
+
+Start here:
+
+- [`notebooks/README.md`](notebooks/README.md) — layout, learning paths and quick start.
+- [`JIMINY_NOTEBOOK_CATALOG.md`](JIMINY_NOTEBOOK_CATALOG.md) — notebook index and prerequisites.
+- [`JIMINY_DEMONSTRATION_GUIDE.md`](JIMINY_DEMONSTRATION_GUIDE.md) — setup, validation and reproduction.
+- [`JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](JIMINY_NOTEBOOK_VALIDATION_REPORT.md) — execution evidence.
+- [`docs/JIMINY_CONTRIBUTION_MATRIX.md`](docs/JIMINY_CONTRIBUTION_MATRIX.md) — contribution and non-substitutability map.
+
+Run a notebook validation tier:
+
+```bash
+python scripts/validate_notebooks.py --category smoke
+python scripts/validate_notebooks.py --category all
+```
+
+The mandatory end-to-end demonstration is
+[`notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb`](notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb).
 
 ---
 
@@ -240,7 +270,7 @@ python -m cli.causal_cli sensitivity model.json --exogenous L=1 M=1 --outcome F
 │
 ├── tests                 # Unit tests
 │
-├── notebooks             # Demonstrations
+├── notebooks             # Executable Phase VI-C demonstrations and legacy notebooks
 │
 ├── experiments           # Research experiments
 │
@@ -281,8 +311,12 @@ scripts:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -e ".[test]"
+pip install -e ".[test,notebooks]"
 ```
+
+The `notebooks` extra installs JupyterLab, nbformat, nbclient, nbconvert,
+matplotlib and graphviz.  Use `pip install -e ".[test]"` if you only need the
+regression suite.
 
 Jiminy requires Python 3.9 or newer (the current suite is validated on
 Python 3.10).
@@ -685,7 +719,7 @@ jiminy/
 │
 ├── scenarios/           example normative scenarios
 ├── tests/               automated test suite
-├── notebooks/           experimental notebooks
+├── notebooks/           executable Phase VI-C notebooks, scenarios, assets and legacy notebooks
 └── docs/                documentation
 ```
 

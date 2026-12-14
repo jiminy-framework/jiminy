@@ -207,10 +207,47 @@ def test_stakeholder_identity_is_preserved():
         if node.node_type is NodeType.STAKEHOLDER
     }
     assert stakeholder_labels == {"Safety", "Navigation"}
+    authority = {
+        node.label: node.attributes["authority"]
+        for node in graph.nodes
+        if node.node_type is NodeType.STAKEHOLDER
+    }
+    assert authority == {"Safety": 5, "Navigation": 1}
     ownership = [
         edge for edge in graph.edges if edge.edge_type is EdgeType.STAKEHOLDER_OWNERSHIP
     ]
     assert ownership
+
+
+def test_stakeholder_graph_accepts_effective_authority():
+    jim = demo_jiminy()
+    arguments = jim.generate_arguments(["danger=1"])
+    graph = views.stakeholder_preference_graph(
+        jim, arguments, authority={"Safety": 10, "Navigation": 2}
+    )
+    authority = {
+        node.label: node.attributes["authority"]
+        for node in graph.nodes
+        if node.node_type is NodeType.STAKEHOLDER
+    }
+    assert authority == {"Safety": 10, "Navigation": 2}
+
+
+def test_stakeholder_graph_does_not_fabricate_missing_priorities():
+    jim = demo_jiminy()
+    arguments = jim.generate_arguments(["danger=1"])
+    graph = views.stakeholder_preference_graph(jim, arguments)
+    preference_edges = [
+        edge for edge in graph.edges if edge.edge_type is EdgeType.PREFERENCE
+    ]
+    # ``jim.priorities`` is empty: no head-priority preference edge may be
+    # invented from a zero default, and stakeholder authority is not p=0.
+    assert preference_edges == []
+    assert all(
+        node.attributes["authority"] != 0
+        for node in graph.nodes
+        if node.node_type is NodeType.STAKEHOLDER
+    )
 
 
 def test_normative_graph_reflects_reasoning_results():

@@ -1,17 +1,18 @@
 # JIMINY Project Status — Consolidated Source of Truth
 
-> Phase VI-B (scientific hardening, decision architecture and runtime readiness).
+> Phase VI-C (executable documentation, demonstration and validation).
+> Phase VI-B (scientific hardening, decision architecture and runtime readiness)
+> is preserved as historical engineering evidence.
 > This document is the **consolidated source of truth** for the current state of
 > the repository. Previous reports are preserved as historical engineering
 > records (see §7). They are *claims*, not ground truth, and several of their
 > numbers are stale; this document supersedes them for status purposes.
 >
-> Phase VI-B adds corrected decision metrics, an explicit candidate-evaluation and
-> versioned-policy architecture, decision verification, an observation-quality
-> model, a budgeted fast/deep reasoning coordinator, causal caching, a verification
-> taxonomy, expanded certificate robustness, a controlled ablation, runtime
-> evaluation, a visualization gallery and a single versioning policy. Phase VI
-> results are preserved unchanged. The baseline was verified, not assumed.
+> Phase VI-C adds a 24-notebook executable suite, a fresh-kernel validation
+> harness, a reusable simulated multirobot scenario, a flagship accountability
+> notebook, scientific-evaluation notebooks, a contribution matrix, a notebook
+> catalog/coverage matrix and a demonstration guide.  Phase VI and Phase VI-B
+> results are preserved unchanged.  The baseline was verified, not assumed.
 
 ## 1. Snapshot metadata
 
@@ -24,9 +25,10 @@
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
 | Release | `v0.3.1-rc.1` **tagged**; supersedes the withdrawn `v0.3.0-rc.1` |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Working tree | Clean: Phase VI/VI-B deliverables committed. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) are kept locally but untracked and ignored. |
+| Working tree | Phase VI-C notebook/documentation changes are uncommitted. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) remain local, untracked and ignored. No commit, tag, push or release was performed in Phase VI-C. |
 | Python | 3.10.12 |
 | pytest | 9.0.2 |
+| Notebook stack | nbformat 5.10.4, nbclient 0.10.4, nbconvert 7.17.0 |
 | Platform | Linux `odiseoBot` 6.8.0-149-generic, x86_64 (Ubuntu 22.04 base), 12 cores, 31 GiB RAM |
 | Package | `jiminy-engine` **0.3.1** (`pyproject.toml` and `jiminy.version.PACKAGE_VERSION`, authoritative) |
 | Install | editable for development; wheel built and clean-install verified |
@@ -38,8 +40,15 @@
 Command: `.venv/bin/python -m pytest -q`
 
 ```
-551 passed in ~47 s
+553 passed in 47.52 s
 ```
+
+Notebook validation (Phase VI-C): 24/24 verified, 0 failed, 724 cells
+(196 code + 528 markdown), 108.4 s total wall-clock.  Evidence:
+`experiments/reproducibility/notebook_validation.json`.
+
+Phase VI-C adds 2 visualization regression tests on top of the Phase VI-B 551,
+for a current total of 553.
 
 Phase VI-B adds 43 regression tests on top of the Phase VI 508: 28 for decision
 policies/evaluation/verification, observation quality, reasoning coordinator,
@@ -230,6 +239,23 @@ Phase V persistent deliverables: `JIMINY_PHASE_V_REPORT.md`,
 `docs/JIMINY_VISUAL_GRAMMAR.md`,
 `docs/JIMINY_SCENARIO_SCHEMA.md`, `docs/JIMINY_CLI.md`.
 
+### 3.7 Phase VI-C notebooks and deliverables
+
+| Path | Responsibility | Status |
+|---|---|---|
+| `notebooks/00_getting_started` … `notebooks/11_scientific_evaluation` | 24 executable notebooks in twelve capability directories | Implemented, 24/24 verified |
+| `notebooks/common/jiminy_notebook.py` | presentation/reproducibility helpers; no reasoning logic | Implemented |
+| `notebooks/common/build_notebooks.py` | notebook generator with 20-heading template and metadata | Implemented |
+| `notebooks/scenarios/multirobot_security.py` | reusable deterministic simulated multirobot scenario | Implemented |
+| `notebooks/legacy/` | nine preserved pre-Phase VI-C notebooks | Preserved, not in validation tiers |
+| `scripts/validate_notebooks.py` | fresh-kernel notebook validation with assertion and asset checks | Implemented |
+| `JIMINY_NOTEBOOK_CATALOG.md` | notebook index, learning paths and limitations | Implemented |
+| `JIMINY_NOTEBOOK_COVERAGE_MATRIX.md` | capability-to-notebook evidence mapping | Implemented |
+| `JIMINY_NOTEBOOK_VALIDATION_REPORT.md` | execution evidence and defect history | Implemented |
+| `JIMINY_DEMONSTRATION_GUIDE.md` | setup, validation, demonstration and reproduction guide | Implemented |
+| `docs/JIMINY_CONTRIBUTION_MATRIX.md` | contribution inventory and non-substitutability | Implemented |
+| `JIMINY_PHASE_VIC_REPORT.md` | Phase VI-C report and persistent task matrix | Implemented |
+
 ## 4. Functionality classification
 
 ### 4.1 Implemented and independently verified
@@ -369,7 +395,7 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
 - ASPIC+ and causal cores are independently audited.
 - Phase IV-B resolved H01–H04, H07 and H08; H05 is substantially improved; H06
   is addressed by updated persistent documents.
-- The suite is **green** (508 passed, 0 skipped with optional deps).
+- The suite is **green** (553 passed, 0 skipped with optional deps).
 - Phase IV-B added: certificate generation/verification for causal and ASPIC+
   results, independent witness checks in the causal explanation verifier,
   exhaustive A23 checks (R/R′ 3–4 heads; general case refuted), a separated
@@ -392,6 +418,11 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
   certificate evaluation (149 certificates, all tampering detected),
   explainability and decision evaluations; figures/tables; and a clean-install
   reproducibility package.
+- Phase VI-C added: a 24-notebook executable suite with fresh-kernel validation,
+  a reusable simulated multirobot scenario, a flagship accountability notebook,
+  scientific-evaluation notebooks, notebook catalog/coverage/validation reports,
+  a demonstration guide, a contribution matrix and the `p=0` visualization
+  correction.  Notebook validation: 24/24 verified.
 - Remaining gaps are **design-only or blocked**: composed C32 semantics,
   packaged ROS 2 node, arbitrary-size A23 proof, systematic literature review,
   HRI study, remote CI verification, proof-complexity certificates and
@@ -413,6 +444,9 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
    claim premise removal ≡ structural intervention.
 7. Conduct a systematic literature review before any novelty claim.
 8. Run the HRI study only with ethics approval (C33, blocked).
+9. Maintain the Phase VI-C notebooks and rerun
+   `scripts/validate_notebooks.py` when APIs change.
+10. Do not start Phase VII or add ROS 2 dependencies without explicit approval.
 
 ## 10. Phase VI — scientific evaluation, reproducibility and validation
 
@@ -476,7 +510,7 @@ JIMINY–ASPIC+ equivalence is claimed (the general case is refuted); composed C
 semantics, proof-complexity certificates, cryptographic authentication and the
 packaged ROS 2 node remain open.
 
-## 11. Phase VI-B (current)
+## 11. Phase VI-B (completed)
 
 ### 11.1 Methodological audit
 
@@ -567,14 +601,85 @@ belong to the release label only. No self-referential fingerprint problem.
   authentication claim.
 - No ROS 2 integration in this phase.
 
-## 12. Release candidate (v0.3.1-rc.1)
+## 12. Phase VI-C (current)
+
+### 12.1 Mission and scope
+
+Phase VI-C consolidated, demonstrated and validated the existing framework
+through executable notebooks.  It did not add a new reasoning paradigm, did not
+add a ROS 2 dependency, did not start Phase VII and did not commit, tag, push or
+release.
+
+### 12.2 Deliverables
+
+- 24 notebooks in twelve capability directories, each with the 20-heading
+  template and executable assertions.
+- Shared notebook utilities and a deterministic multirobot scenario.
+- A fresh-kernel validation harness with assertion-presence, asset-isolation and
+  tier checks.
+- The mandatory flagship accountability notebook.
+- Scientific-evaluation notebooks preserving historical artifacts and adding
+  bounded new runs.
+- Notebook catalog, coverage matrix, validation report, demonstration guide,
+  contribution matrix and this Phase VI-C section.
+
+### 12.3 Validation
+
+| Check | Result |
+|---|---|
+| Notebooks verified | 24/24 |
+| Notebooks failed | 0 |
+| Cells (code + markdown) | 724 (196 code + 528 markdown) |
+| Wall-clock | 108.4 s |
+| Regression suite | 553 passed in 47.52 s |
+| Fresh kernel per notebook | Yes |
+| Assertions present and executed | Yes |
+| Generated assets isolated per notebook | Yes |
+| Raw evidence | `experiments/reproducibility/notebook_validation.json` |
+
+An independent audit found and corrected blocking and major issues: the section
+template was completed, the flagship non-substitutability summary was added,
+coverage matrices were corrected, the validation harness gained assertion and
+asset-isolation checks, and generated evaluation artifacts were redirected to
+temporary directories.  See `JIMINY_PHASE_VIC_REPORT.md`.
+
+### 12.4 Visualization correction
+
+The historical `stakeholder_preference_graph` fabricated `p=0` labels when the
+head-priority map was empty.  The unified view now accepts explicit authority,
+uses effective/base priorities when available, labels missing authority
+`UNAVAILABLE`, and does not invent preference edges.  Regression coverage is in
+`tests/test_visualization_graph.py`.
+
+### 12.5 Legacy preservation
+
+The nine pre-Phase VI-C notebooks were moved to `notebooks/legacy/`, their
+relative paths were updated, and they are preserved for historical reproduction.
+They are not the primary learning path and are not in the smoke/standard tiers.
+
+### 12.6 Remaining gaps and next actions
+
+- The notebooks use deterministic simulated scenarios; no real-world robot or
+  ROS 2 validation is claimed.
+- The new scientific runs use ten persisted scenarios, not the historical
+  90-scenario generated set; no population-level significance is claimed.
+- Runtime measurements are single-machine and descriptive; no hard real-time
+  guarantee is claimed.
+- The merged ASPIC+ theory uses grounded semantics because preferred enumeration
+  is exponential.
+- Maintain the notebooks and rerun `scripts/validate_notebooks.py` when APIs
+  change.
+- Do not start Phase VII or add ROS 2 dependencies without explicit approval.
+- Do not commit, tag, push or release without explicit approval.
+
+## 13. Release candidate (v0.3.1-rc.1)
 
 - Package version `0.3.1`; release candidate label/tag `v0.3.1-rc.1`.
 - The withdrawn `v0.3.0-rc.1` commit was found non-conforming against
   `JIMINY_PRE_RELEASE_AUDIT.md`: it included the pre-existing user files and the
   release manifest was not regenerated before tagging. The tag was deleted
   locally and remotely and replaced by `v0.3.1-rc.1`.
-- Full suite: **551 passed, 0 skipped** (fresh run after the version bump).
+- Full suite at the Phase VI-B release: **551 passed, 0 skipped** (fresh run after the version bump).
 - Wheel `jiminy_engine-0.3.1-py3-none-any.whl` built; clean install verified in
   an isolated venv with only `pyyaml`; CLI smoke passed.
 - Release manifest `docs/JIMINY_RELEASE_MANIFEST.*` regenerated to record the
