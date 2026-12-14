@@ -63,7 +63,13 @@ def discover(category: str) -> List[Path]:
     for directory in directories:
         if directory.exists():
             if directory.name == "12_scenario_gallery":
-                paths.extend(sorted(directory.rglob("*.ipynb")))
+                paths.extend(
+                    sorted(
+                        path
+                        for path in directory.rglob("*.ipynb")
+                        if ".ipynb_checkpoints" not in path.parts
+                    )
+                )
             else:
                 paths.extend(sorted(directory.glob("*.ipynb")))
     return paths

@@ -65,6 +65,7 @@ while not (ROOT / "pyproject.toml").is_file():
     ROOT = ROOT.parent
 sys.path.insert(0, str(ROOT / "notebooks" / "common"))
 sys.path.insert(0, str(ROOT / "notebooks" / "12_scenario_gallery"))
+sys.path.insert(0, str(ROOT))
 
 from jiminy.engine import Jiminy
 from jiminy.aspic.integration import from_jiminy
