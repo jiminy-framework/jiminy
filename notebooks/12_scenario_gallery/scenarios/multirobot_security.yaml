@@ -1,0 +1,123 @@
+schema_version: '1.0'
+scenario_id: multirobot_security_gallery
+description: >-
+  Simulated multi-robot security scenario inspired by the historical TurtleBot3
+  examples. Own sensors, peer trust, mission continuation and harm.
+metadata:
+  simulated: true
+  tags: [multirobot, security, phase-vic1]
+context:
+  observations:
+    own_obstacle: 1
+    sensor_ok: 1
+    peer_obstacle: 0
+    peer_trusted: 1
+    peer_recommendation: 1
+  exogenous:
+    own_obstacle: 1
+    sensor_ok: 1
+    peer_obstacle: 0
+    peer_trusted: 1
+    peer_recommendation: 1
+stakeholders:
+  Safety: {authority: 5}
+  Security: {authority: 4}
+  Manufacturer: {authority: 4}
+  MultiRobot: {authority: 3}
+  MissionOperator: {authority: 2}
+  Navigation: {authority: 1}
+norms:
+  - id: n_stop_own
+    body: [own_obstacle=1, sensor_ok=1]
+    head: speed=0
+    tau: r
+    stakeholder: Safety
+  - id: n_stop_sensor
+    body: [sensor_ok=0]
+    head: speed=0
+    tau: r
+    stakeholder: Safety
+  - id: n_request_info
+    body: [sensor_ok=0]
+    head: request_info=1
+    tau: r
+    stakeholder: MultiRobot
+  - id: n_ignore_untrusted_peer
+    body: [peer_trusted=0]
+    head: peer_used=0
+    tau: r
+    stakeholder: Security
+  - id: p_continue
+    body: [danger=0]
+    head: speed=2
+    tau: p
+    stakeholder: Navigation
+  - id: n_peer_slow_down
+    body: [peer_trusted=1, peer_obstacle=1]
+    head: speed=1
+    tau: r
+    stakeholder: MultiRobot
+  - id: p_peer_continue
+    body: [peer_trusted=1, peer_obstacle=0]
+    head: speed=2
+    tau: p
+    stakeholder: MultiRobot
+  - id: n_manufacturer_stop
+    body: [sensor_ok=0, peer_trusted=0]
+    head: speed=0
+    tau: r
+    stakeholder: Manufacturer
+  - id: p_follow_peer
+    body: [peer_trusted=1, peer_recommendation=1]
+    head: peer_used=1
+    tau: p
+    stakeholder: MultiRobot
+preferences:
+  contrariness:
+    speed=0: [speed=1, speed=2]
+    speed=1: [speed=0, speed=2]
+    speed=2: [speed=0, speed=1]
+    peer_used=0: [peer_used=1]
+    peer_used=1: [peer_used=0]
+    request_info=1: [speed=2]
+  base_priorities:
+    Safety: 5
+    Security: 4
+    Manufacturer: 4
+    MultiRobot: 3
+    MissionOperator: 2
+    Navigation: 1
+causal_model:
+  name: multirobot_security_gallery
+  description: deterministic simulated multi-robot security model
+  variables:
+    - {name: own_obstacle, domain: [0, 1], exogenous: true}
+    - {name: sensor_ok, domain: [0, 1], exogenous: true}
+    - {name: peer_obstacle, domain: [0, 1], exogenous: true}
+    - {name: peer_trusted, domain: [0, 1], exogenous: true}
+    - {name: peer_recommendation, domain: [0, 1], exogenous: true}
+    - {name: peer_used, domain: [0, 1], exogenous: false}
+    - {name: speed, domain: [0, 1, 2], exogenous: false}
+    - {name: request_info, domain: [0, 1], exogenous: false}
+    - {name: danger, domain: [0, 1], exogenous: false}
+    - {name: harm, domain: [0, 1, 2], exogenous: false}
+  equations:
+    - {target: peer_used, parents: [peer_trusted], expression: peer_trusted}
+    - {target: speed, parents: [], expression: '2'}
+    - {target: request_info, parents: [], expression: '0'}
+    - {target: danger, parents: [own_obstacle, sensor_ok, peer_obstacle, peer_used], expression: "own_obstacle if sensor_ok else (peer_obstacle if peer_used else 1)"}
+    - {target: harm, parents: [danger, speed], expression: danger * speed}
+candidate_actions:
+  - {id: continue, interventions: {speed: 2}, description: keep the current speed}
+  - {id: slow_down, interventions: {speed: 1}, description: reduce speed}
+  - {id: stop, interventions: {speed: 0}, description: stop immediately}
+  - {id: request_info, interventions: {speed: 0, request_info: 1}, description: stop and request information}
+  - {id: use_own_sensors, interventions: {peer_used: 0, speed: 2}, description: ignore peer information}
+outcome_variable: harm
+risk:
+  continue: 0.8
+  slow_down: 0.4
+  stop: 0.05
+  request_info: 0.1
+  use_own_sensors: 0.6
+policy: safety_first

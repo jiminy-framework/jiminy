@@ -5,6 +5,7 @@ The script is intentionally independent of pytest so that ordinary regression
 tests remain fast.  It can be run directly or from CI:
 
     python scripts/validate_notebooks.py --category smoke
+    python scripts/validate_notebooks.py --category scenario_gallery --timeout 600
     python scripts/validate_notebooks.py --category all --timeout 600
     python scripts/validate_notebooks.py --category all --json-out report.json
 
@@ -46,6 +47,7 @@ CATEGORY_DIRS = {
         "09_visualization", "10_case_studies",
     ],
     "long": ["11_scientific_evaluation"],
+    "scenario_gallery": ["12_scenario_gallery"],
 }
 
 
@@ -60,11 +62,16 @@ def discover(category: str) -> List[Path]:
     paths: List[Path] = []
     for directory in directories:
         if directory.exists():
-            paths.extend(sorted(directory.glob("*.ipynb")))
+            if directory.name == "12_scenario_gallery":
+                paths.extend(sorted(directory.rglob("*.ipynb")))
+            else:
+                paths.extend(sorted(directory.glob("*.ipynb")))
     return paths
 
 
 def notebook_category(path: Path) -> str:
+    if "12_scenario_gallery" in path.parts:
+        return "scenario_gallery"
     try:
         nb = nbformat.read(path, as_version=4)
         metadata = nb.get("metadata", {}).get("jiminy", {})
@@ -91,6 +98,8 @@ def notebook_tiers(path: Path) -> List[str]:
         tiers.append("standard")
     if directory in CATEGORY_DIRS["long"]:
         tiers.append("long")
+    if "12_scenario_gallery" in path.parts:
+        tiers.append("scenario_gallery")
     return tiers or ["standard"]
 
 
@@ -216,7 +225,7 @@ def environment() -> Dict[str, Any]:
 
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--category", choices=["smoke", "standard", "long", "all"], default="smoke")
+    parser.add_argument("--category", choices=["smoke", "standard", "long", "scenario_gallery", "all"], default="smoke")
     parser.add_argument("--timeout", type=int, default=300)
     parser.add_argument("--json-out", type=Path)
     parser.add_argument("--markdown-out", type=Path)

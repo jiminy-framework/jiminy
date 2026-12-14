@@ -1,7 +1,7 @@
 # JIMINY demonstration guide
 
-This guide explains how to run the Phase VI-C notebooks, what each learning path
-demonstrates, and how to reproduce the reported results.  It assumes a Unix-like
+This guide explains how to run the Phase VI-C and Phase VI-C.1 notebooks, what
+each learning path demonstrates, and how to reproduce the reported results.  It assumes a Unix-like
 shell; Windows users can adapt the activation command.
 
 ## 1. Setup
@@ -52,6 +52,7 @@ checks assertions.)
 python scripts/validate_notebooks.py --category smoke
 python scripts/validate_notebooks.py --category standard
 python scripts/validate_notebooks.py --category long
+python scripts/validate_notebooks.py --category scenario_gallery
 python scripts/validate_notebooks.py --category all
 ```
 
@@ -65,7 +66,8 @@ python scripts/validate_notebooks.py --category all \
 ```
 
 The current evidence is in
-[`JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](JIMINY_NOTEBOOK_VALIDATION_REPORT.md).
+[`JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](JIMINY_NOTEBOOK_VALIDATION_REPORT.md)
+and [`JIMINY_SCENARIO_VALIDATION_REPORT.md`](JIMINY_SCENARIO_VALIDATION_REPORT.md).
 
 ## 4. 15-minute guided tour
 
@@ -79,6 +81,21 @@ The current evidence is in
 
 For a live demonstration, run the cells in sections 1–10 of the flagship rather
 than the entire notebook; the later sections add audit and replay.
+
+### Scenario-gallery tour
+
+1. `notebooks/12_scenario_gallery/15_scenario_comparison.ipynb` — overview of the
+   eleven primary scenarios and capability coverage.
+2. `notebooks/12_scenario_gallery/02_jair_authority/01_dynamic_stakeholder_authority.ipynb`
+   — stakeholder authority escalation.
+3. `notebooks/12_scenario_gallery/08_candy_context/01_context_dependent_intervention.ipynb`
+   — context-dependent intervention.
+4. `notebooks/12_scenario_gallery/10_agricultural_robot/01_livestock_gate_safety.ipynb`
+   — safety versus task, including the original empty-body rule.
+5. `notebooks/12_scenario_gallery/11_multirobot_security/01_trust_and_coordination.ipynb`
+   — trust, ASPIC+, causal prediction and decision.
+6. `notebooks/12_scenario_gallery/extensions/04_agrobot_sensor_failure/01_observation_quality_and_abstention.ipynb`
+   — observation quality and abstention.
 
 ## 5. Full learning path
 
@@ -108,16 +125,40 @@ Run in order:
 22. `10_case_studies/05_autonomous_robot_accountability.ipynb`
 23. `11_scientific_evaluation/01_ablation_and_policy_comparison.ipynb`
 24. `11_scientific_evaluation/02_runtime_performance.ipynb`
+25. `12_scenario_gallery/15_scenario_comparison.ipynb`
+26. `12_scenario_gallery/01_jair_classic/01_classic_normative_conflict.ipynb`
+27. `12_scenario_gallery/02_jair_authority/01_dynamic_stakeholder_authority.ipynb`
+28. `12_scenario_gallery/03_smart_speaker_gdpr/01_privacy_and_threat_detection.ipynb`
+29. `12_scenario_gallery/04_comma2026_smart_speaker/01_comma2026_integrated_demo.ipynb`
+30. `12_scenario_gallery/05_jair_alternative/01_alternative_normative_representation.ipynb`
+31. `12_scenario_gallery/06_jiminy_original/01_domestic_safety_and_child_protection.ipynb`
+32. `12_scenario_gallery/07_child_protection_extended/01_multistakeholder_escalation.ipynb`
+33. `12_scenario_gallery/08_candy_context/01_context_dependent_intervention.ipynb`
+34. `12_scenario_gallery/09_smoke_alarm/01_emergency_reasoning.ipynb`
+35. `12_scenario_gallery/10_agricultural_robot/01_livestock_gate_safety.ipynb`
+36. `12_scenario_gallery/11_multirobot_security/01_trust_and_coordination.ipynb`
+37. `12_scenario_gallery/extensions/01_smart_speaker_counterfactuals/01_threat_privacy_counterfactuals.ipynb`
+38. `12_scenario_gallery/extensions/02_child_protection_escalation/01_progressive_evidence.ipynb`
+39. `12_scenario_gallery/extensions/03_candy_emotional_context/01_controlled_emotional_changes.ipynb`
+40. `12_scenario_gallery/extensions/04_agrobot_sensor_failure/01_observation_quality_and_abstention.ipynb`
 
 ## 6. What to expect
 
-- Each notebook follows the 20-heading template: title, motivation and problem
-  definition, learning objectives, prerequisites, scenario and assumptions,
-  knowledge representation, step-by-step reasoning, intermediate results, final
-  results, visualization, validation through assertions, limitations, negative
-  results, reproduction instructions, relation to the framework, exercises,
-  expected outputs, further reading, references and summary.
-- Assertions in section 11 fail loudly if the demonstrated result changes.
+- Phase VI-C notebooks follow the 20-heading template: title, motivation and
+  problem definition, learning objectives, prerequisites, scenario and
+  assumptions, knowledge representation, step-by-step reasoning, intermediate
+  results, final results, visualization, validation through assertions,
+  limitations, negative results, reproduction instructions, relation to the
+  framework, exercises, expected outputs, further reading, references and
+  summary.
+- Phase VI-C.1 notebooks follow the mandatory 22-section structure: title and
+  scenario description, motivation, problem, objectives, source YAML,
+  assumptions, stakeholders, facts/context, normative knowledge,
+  contrariness/priorities, initial execution, intermediate results, final
+  conclusions, decision evaluation (where supported), explainability,
+  visualization, context variation, comparison, validation assertions,
+  discussion, limitations and conclusions.
+- Assertions fail loudly if the demonstrated result changes.
 - Generated figures are written under `notebooks/assets/generated/`; the files
   are ignored by Git by default.
 - The flagship demonstrates the complete narrative: a nominal stop, an
@@ -127,6 +168,11 @@ Run in order:
 - The scientific-evaluation notebooks distinguish historical artifacts from
   newly executed results and report limitations and non-significant/negative
   results.
+- The scenario gallery preserves the original YAML sources; derived causal and
+  decision scenarios are documented in `docs/SCENARIO_SOURCE_AUDIT.md`.
+- Scenario-gallery notebooks report normative, argumentative, causal and
+  decision layers separately; no legal, clinical, safety or probabilistic claim
+  is made.
 
 ## 7. Reproduce the experiments
 
@@ -135,6 +181,7 @@ overwrite them.  The new evaluation runs use the persisted scenarios:
 
 ```bash
 python -m pytest -q
+python scripts/validate_notebooks.py --category scenario_gallery
 python scripts/validate_notebooks.py --category all
 ```
 

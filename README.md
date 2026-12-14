@@ -65,11 +65,13 @@ authoritative per-item evidence is in the roadmaps and implementation reports.
 | Causal reasoning | C01–C29, C30 and C31 verified; C32 documented only; C33 blocked (needs human-subject data) | `CAUSAL_REASONING_ROADMAP.md`, `CAUSAL_REASONING_IMPLEMENTATION_REPORT.md` |
 | TUI | ASPIC+/causal text panels and headless smoke tests | `tui/app/aspic_causal_*.py` |
 | Phase VI-C notebooks | 24 executable notebooks; 24/24 verified with fresh kernels | `notebooks/README.md`, `JIMINY_NOTEBOOK_VALIDATION_REPORT.md` |
+| Phase VI-C.1 scenario gallery | 16 scenario notebooks; 16/16 verified; full suite 40/40 | `notebooks/12_scenario_gallery/README.md`, `JIMINY_SCENARIO_VALIDATION_REPORT.md` |
 
 Test suite (Python 3.10, `.venv`):
 
 - full suite: **553 passed, 0 skipped**
-- notebook suite: **24/24 verified**, 724 cells (196 code), 108.4 s total
+- notebook suite: **40/40 verified**, 1289 cells (409 code), 136.91 s total
+- scenario gallery: **16/16 verified**, 565 cells (213 code), 29.65 s total
 - ASPIC+ subset (`tests/test_aspic_*.py`): 139 passed
 - causal subset (`tests/test_causal_*.py`): 121 passed
 
@@ -96,6 +98,13 @@ ASPIC+ argumentation, causal reasoning, integration, decision-making, runtime
 reasoning, accountability, explainability, verification, visualization, five
 case studies and two scientific-evaluation notebooks.
 
+Phase VI-C.1 extends that layer with a scenario gallery under
+[`notebooks/12_scenario_gallery/`](notebooks/12_scenario_gallery/README.md).
+It contains eleven primary notebooks built from the original YAML sources, four
+extension notebooks and a cross-scenario comparison.  The original YAML files
+are preserved; derived scenarios and semantic defects are documented in
+[`docs/SCENARIO_SOURCE_AUDIT.md`](docs/SCENARIO_SOURCE_AUDIT.md).
+
 Start here:
 
 - [`notebooks/README.md`](notebooks/README.md) — layout, learning paths and quick start.
@@ -103,16 +112,23 @@ Start here:
 - [`JIMINY_DEMONSTRATION_GUIDE.md`](JIMINY_DEMONSTRATION_GUIDE.md) — setup, validation and reproduction.
 - [`JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](JIMINY_NOTEBOOK_VALIDATION_REPORT.md) — execution evidence.
 - [`docs/JIMINY_CONTRIBUTION_MATRIX.md`](docs/JIMINY_CONTRIBUTION_MATRIX.md) — contribution and non-substitutability map.
+- [`JIMINY_SCENARIO_CATALOG.md`](JIMINY_SCENARIO_CATALOG.md) — Phase VI-C.1 scenario catalog.
+- [`JIMINY_SCENARIO_VALIDATION_REPORT.md`](JIMINY_SCENARIO_VALIDATION_REPORT.md) — scenario-gallery execution evidence.
+- [`JIMINY_SCENARIO_COVERAGE_MATRIX.md`](JIMINY_SCENARIO_COVERAGE_MATRIX.md) — capability-to-scenario coverage.
+- [`JIMINY_PHASE_VIC1_REPORT.md`](JIMINY_PHASE_VIC1_REPORT.md) — Phase VI-C.1 report.
 
 Run a notebook validation tier:
 
 ```bash
 python scripts/validate_notebooks.py --category smoke
+python scripts/validate_notebooks.py --category scenario_gallery
 python scripts/validate_notebooks.py --category all
 ```
 
 The mandatory end-to-end demonstration is
 [`notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb`](notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb).
+The scenario-gallery overview is
+[`notebooks/12_scenario_gallery/15_scenario_comparison.ipynb`](notebooks/12_scenario_gallery/15_scenario_comparison.ipynb).
 
 ---
 
@@ -270,7 +286,7 @@ python -m cli.causal_cli sensitivity model.json --exogenous L=1 M=1 --outcome F
 │
 ├── tests                 # Unit tests
 │
-├── notebooks             # Executable Phase VI-C demonstrations and legacy notebooks
+├── notebooks             # Executable Phase VI-C and VI-C.1 demonstrations, scenarios and legacy notebooks
 │
 ├── experiments           # Research experiments
 │
@@ -719,7 +735,7 @@ jiminy/
 │
 ├── scenarios/           example normative scenarios
 ├── tests/               automated test suite
-├── notebooks/           executable Phase VI-C notebooks, scenarios, assets and legacy notebooks
+├── notebooks/           executable Phase VI-C and VI-C.1 notebooks, scenarios, assets and legacy notebooks
 └── docs/                documentation
 ```
 

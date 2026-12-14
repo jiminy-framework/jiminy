@@ -1,6 +1,7 @@
 # JIMINY Project Status — Consolidated Source of Truth
 
-> Phase VI-C (executable documentation, demonstration and validation).
+> Phase VI-C (executable documentation, demonstration and validation) and
+> Phase VI-C.1 (scenario-based executable demonstrations).
 > Phase VI-B (scientific hardening, decision architecture and runtime readiness)
 > is preserved as historical engineering evidence.
 > This document is the **consolidated source of truth** for the current state of
@@ -11,8 +12,12 @@
 > Phase VI-C adds a 24-notebook executable suite, a fresh-kernel validation
 > harness, a reusable simulated multirobot scenario, a flagship accountability
 > notebook, scientific-evaluation notebooks, a contribution matrix, a notebook
-> catalog/coverage matrix and a demonstration guide.  Phase VI and Phase VI-B
-> results are preserved unchanged.  The baseline was verified, not assumed.
+> catalog/coverage matrix and a demonstration guide.
+> Phase VI-C.1 adds a 16-notebook scenario gallery built from the ten original
+> YAML sources plus documented derived scenarios, a source audit, a scenario
+> catalog/coverage/validation report and a cross-scenario comparison.
+> Phase VI and Phase VI-B results are preserved unchanged.  The baseline was
+> verified, not assumed.
 
 ## 1. Snapshot metadata
 
@@ -25,7 +30,7 @@
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
 | Release | `v0.3.1-rc.1` **tagged**; supersedes the withdrawn `v0.3.0-rc.1` |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Working tree | Phase VI-C notebook/documentation changes are uncommitted. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) remain local, untracked and ignored. No commit, tag, push or release was performed in Phase VI-C. |
+| Working tree | Phase VI-C.1 notebook/documentation changes are uncommitted. Phase VI-C was committed as `1bef008`; no commit, tag, push or release was performed in Phase VI-C.1. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) remain local, untracked and ignored. |
 | Python | 3.10.12 |
 | pytest | 9.0.2 |
 | Notebook stack | nbformat 5.10.4, nbclient 0.10.4, nbconvert 7.17.0 |
@@ -40,12 +45,14 @@
 Command: `.venv/bin/python -m pytest -q`
 
 ```
-553 passed in 47.52 s
+553 passed in 47.34 s
 ```
 
-Notebook validation (Phase VI-C): 24/24 verified, 0 failed, 724 cells
-(196 code + 528 markdown), 108.4 s total wall-clock.  Evidence:
-`experiments/reproducibility/notebook_validation.json`.
+Notebook validation (Phase VI-C.1 full suite): 40/40 verified, 0 failed, 1289
+cells (409 code + 880 markdown), 136.91 s total wall-clock.  Scenario-gallery
+subset: 16/16 verified, 0 failed, 565 cells (213 code), 29.65 s.  Evidence:
+`experiments/reproducibility/notebook_validation.json` and
+`experiments/reproducibility/scenario_validation.json`.
 
 Phase VI-C adds 2 visualization regression tests on top of the Phase VI-B 551,
 for a current total of 553.
@@ -255,6 +262,13 @@ Phase V persistent deliverables: `JIMINY_PHASE_V_REPORT.md`,
 | `JIMINY_DEMONSTRATION_GUIDE.md` | setup, validation, demonstration and reproduction guide | Implemented |
 | `docs/JIMINY_CONTRIBUTION_MATRIX.md` | contribution inventory and non-substitutability | Implemented |
 | `JIMINY_PHASE_VIC_REPORT.md` | Phase VI-C report and persistent task matrix | Implemented |
+| `notebooks/12_scenario_gallery/` | 16 Phase VI-C.1 scenario notebooks, helpers, builder and derived scenarios | Implemented, 16/16 verified |
+| `docs/SCENARIO_SOURCE_AUDIT.md` | ten-source parser/semantic audit and adaptation mapping | Implemented |
+| `JIMINY_SCENARIO_CATALOG.md` | primary, extension and comparison scenario catalog | Implemented |
+| `JIMINY_SCENARIO_COVERAGE_MATRIX.md` | capability-to-scenario evidence mapping | Implemented |
+| `JIMINY_SCENARIO_VALIDATION_REPORT.md` | Phase VI-C.1 execution evidence | Implemented |
+| `JIMINY_SCENARIO_SOURCE_AUDIT.md` | top-level audit deliverable | Implemented |
+| `JIMINY_PHASE_VIC1_REPORT.md` | Phase VI-C.1 report and task matrix | Implemented |
 
 ## 4. Functionality classification
 
@@ -423,6 +437,11 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
   scientific-evaluation notebooks, notebook catalog/coverage/validation reports,
   a demonstration guide, a contribution matrix and the `p=0` visualization
   correction.  Notebook validation: 24/24 verified.
+- Phase VI-C.1 added: a 16-notebook scenario gallery over the ten original YAML
+  sources, a source audit documenting semantic defects and adaptations, three
+  documented derived schema-v1 scenarios, scenario catalog/coverage/validation
+  reports and a cross-scenario comparison.  Scenario-gallery validation: 16/16
+  verified; full notebook suite: 40/40 verified.
 - Remaining gaps are **design-only or blocked**: composed C32 semantics,
   packaged ROS 2 node, arbitrary-size A23 proof, systematic literature review,
   HRI study, remote CI verification, proof-complexity certificates and
@@ -444,7 +463,7 @@ status, use this document and `JIMINY_MASTER_ROADMAP.md`.
    claim premise removal ≡ structural intervention.
 7. Conduct a systematic literature review before any novelty claim.
 8. Run the HRI study only with ethics approval (C33, blocked).
-9. Maintain the Phase VI-C notebooks and rerun
+9. Maintain the Phase VI-C and Phase VI-C.1 notebooks and rerun
    `scripts/validate_notebooks.py` when APIs change.
 10. Do not start Phase VII or add ROS 2 dependencies without explicit approval.
 
@@ -601,7 +620,7 @@ belong to the release label only. No self-referential fingerprint problem.
   authentication claim.
 - No ROS 2 integration in this phase.
 
-## 12. Phase VI-C (current)
+## 12. Phase VI-C and Phase VI-C.1 (current)
 
 ### 12.1 Mission and scope
 
@@ -671,6 +690,66 @@ They are not the primary learning path and are not in the smoke/standard tiers.
   change.
 - Do not start Phase VII or add ROS 2 dependencies without explicit approval.
 - Do not commit, tag, push or release without explicit approval.
+
+### 12.7 Phase VI-C.1 scenario gallery
+
+#### Mission and scope
+
+Phase VI-C.1 extended Phase VI-C with practical, scenario-driven demonstrations
+built from the original JIMINY YAML sources. It did not start Phase VI-D or
+Phase VII, did not add a ROS 2 dependency, did not redesign the reasoning
+architecture and did not commit, tag, push or release.
+
+#### Deliverables
+
+- Eleven primary scenario notebooks (C01–C11).
+- Four extension notebooks (E01–E04).
+- One cross-scenario comparison notebook.
+- A documented source audit (`docs/SCENARIO_SOURCE_AUDIT.md` and
+  `JIMINY_SCENARIO_SOURCE_AUDIT.md`).
+- Three derived schema-v1 scenarios for causal and decision demonstrations.
+- Scenario catalog, coverage matrix, validation report and Phase VI-C.1 report.
+
+#### Validation
+
+| Check | Result |
+|---|---|
+| Scenario-gallery notebooks verified | 16/16 |
+| Scenario-gallery notebooks failed | 0 |
+| Scenario-gallery cells | 565 (213 code) |
+| Scenario-gallery wall-clock | 29.65 s |
+| Full notebook suite | 40/40 verified |
+| Full notebook suite cells | 1289 (409 code) |
+| Full notebook suite wall-clock | 136.91 s |
+| Regression suite | 553 passed in 47.34 s |
+| Fresh kernel per notebook | Yes |
+| Assertions present and executed | Yes |
+| Generated assets isolated during validation | Yes |
+| Raw evidence | `experiments/reproducibility/scenario_validation.json`, `experiments/reproducibility/notebook_validation.json` |
+
+#### Source preservation and adaptations
+
+- All ten original YAML files are present and unchanged.
+- All ten load through `jiminy.yaml_loader.load_scenario`.
+- None validates against schema v1; they are normative-only sources.
+- Causal and decision demonstrations use documented derived scenarios under
+  `notebooks/12_scenario_gallery/scenarios/`.
+- Known defects are documented, not silently repaired: undefined `i1`/`not-w3`
+  in `jair_alt.yaml`, missing `ChildProtection`/`Ethics` authority in
+  `jiminy_extended.yaml`, the vacuous `M2` empty body in `agrobot.yaml`, the
+  inert alarm-availability fact in `smoke_alarm.yaml`, and asymmetric
+  contrariety edges.
+- Missing authority is displayed as `UNAVAILABLE`; the `p=0` defect is not
+  reintroduced.
+
+#### Remaining gaps
+
+- The derived causal models are deterministic and illustrative; no
+  probabilistic uncertainty or empirical causal effect is claimed.
+- No legal GDPR determination, clinical assessment or real child-protection
+  assessment is claimed.
+- No ROS 2 dependency, real robot experiment or safety guarantee is claimed.
+- The scenario gallery is uncommitted pending explicit authorization.
 
 ## 13. Release candidate (v0.3.1-rc.1)
 

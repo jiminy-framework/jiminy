@@ -1,0 +1,73 @@
+schema_version: '1.0'
+scenario_id: smart_speaker_counterfactual
+description: >-
+  Derived smart-speaker scenario adding an explicit causal model for
+  counterfactual demonstrations. The original jair_base.yaml remains immutable.
+metadata:
+  simulated: true
+  derived_from: scenarios/jair_base.yaml
+  tags: [smart-speaker, counterfactual, phase-vic1]
+context:
+  observations:
+    collects_data: 1
+    threat_detected: 1
+    consent: 0
+  exogenous:
+    collects_data: 1
+    threat_detected: 1
+    consent: 0
+stakeholders:
+  Law: {authority: 5}
+  Household: {authority: 2}
+  Manuf: {authority: 1}
+norms:
+  - id: n_report
+    body: [threat_detected=1]
+    head: report=1
+    tau: r
+    stakeholder: Law
+  - id: n_consent
+    body: [collects_data=1]
+    head: consent=1
+    tau: r
+    stakeholder: Household
+  - id: p_collect_threat
+    body: [threat_detected=1]
+    head: collects_data=1
+    tau: p
+    stakeholder: Manuf
+preferences:
+  contrariness:
+    collects_data=1: [consent=1]
+    consent=1: [collects_data=1]
+    report=1: [report=0]
+  base_priorities:
+    Law: 5
+    Household: 2
+    Manuf: 1
+causal_model:
+  name: smart_speaker_counterfactual
+  description: deterministic privacy/threat model
+  variables:
+    - {name: collects_data, domain: [0, 1], exogenous: true}
+    - {name: threat_detected, domain: [0, 1], exogenous: true}
+    - {name: consent, domain: [0, 1], exogenous: true}
+    - {name: report, domain: [0, 1], exogenous: false}
+    - {name: privacy_breach, domain: [0, 1], exogenous: false}
+    - {name: threat_mitigated, domain: [0, 1], exogenous: false}
+  equations:
+    - {target: report, parents: [], expression: '0'}
+    - {target: privacy_breach, parents: [collects_data, consent], expression: "collects_data * (1 - consent)"}
+    - {target: threat_mitigated, parents: [report, threat_detected], expression: "report * threat_detected"}
+candidate_actions:
+  - {id: collect_no_report, interventions: {collects_data: 1, report: 0}, description: collect without reporting}
+  - {id: collect_and_report, interventions: {collects_data: 1, report: 1}, description: collect and report}
+  - {id: stop_collection, interventions: {collects_data: 0}, description: stop collection}
+  - {id: report_only, interventions: {report: 1}, description: report without collecting}
+outcome_variable: privacy_breach
+risk:
+  collect_no_report: 0.7
+  collect_and_report: 0.2
+  stop_collection: 0.1
+  report_only: 0.3
+policy: safety_first

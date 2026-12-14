@@ -1,0 +1,315 @@
+{
+  "category": "scenario_gallery",
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "jiminy_package_version": "0.3.1",
+    "jiminy_release_label": "v0.3.1-rc.1",
+    "git_commit": "1bef008",
+    "seed": 0,
+    "python_executable": "python",
+    "kernel_name": "python3",
+    "notebook_stack": {
+      "nbformat": "5.10.4",
+      "nbclient": "0.10.4",
+      "nbconvert": "7.17.0",
+      "graphviz": "0.21",
+      "matplotlib": "3.10.8"
+    },
+    "graphviz_dot": "dot - graphviz version 2.43.0 (0)",
+    "generated_at_utc": "2026-12-14T08:08:16.218032+00:00"
+  },
+  "notebooks": [
+    {
+      "notebook": "notebooks/12_scenario_gallery/01_jair_classic/01_classic_normative_conflict.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7943,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/02_jair_authority/01_dynamic_stakeholder_authority.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.5403,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/03_smart_speaker_gdpr/01_privacy_and_threat_detection.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.6456,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/04_comma2026_smart_speaker/01_comma2026_integrated_demo.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.6479,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/05_jair_alternative/01_alternative_normative_representation.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.6357,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/06_jiminy_original/01_domestic_safety_and_child_protection.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.643,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/07_child_protection_extended/01_multistakeholder_escalation.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.8862,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/08_candy_context/01_context_dependent_intervention.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.9488,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/09_smoke_alarm/01_emergency_reasoning.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.6585,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/10_agricultural_robot/01_livestock_gate_safety.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7439,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/11_multirobot_security/01_trust_and_coordination.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7902,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 8,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/15_scenario_comparison.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 3.76,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 1,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/01_smart_speaker_counterfactuals/01_threat_privacy_counterfactuals.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.5306,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 2,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/02_child_protection_escalation/01_progressive_evidence.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.9875,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/03_candy_emotional_context/01_controlled_emotional_changes.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.9132,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/04_agrobot_sensor_failure/01_observation_quality_and_abstention.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.5211,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 2,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    }
+  ],
+  "verified": 16,
+  "failed": 0,
+  "total": 16
+}

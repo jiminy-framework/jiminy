@@ -5,7 +5,7 @@
     "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
     "jiminy_package_version": "0.3.1",
     "jiminy_release_label": "v0.3.1-rc.1",
-    "git_commit": "d48a664",
+    "git_commit": "1bef008",
     "seed": 0,
     "python_executable": "python",
     "kernel_name": "python3",
@@ -17,7 +17,7 @@
       "matplotlib": "3.10.8"
     },
     "graphviz_dot": "dot - graphviz version 2.43.0 (0)",
-    "generated_at_utc": "2026-12-14T02:34:49.862572+00:00"
+    "generated_at_utc": "2026-12-14T08:11:43.952558+00:00"
   },
   "notebooks": [
     {
@@ -28,7 +28,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2647,
+      "duration_seconds": 1.2937,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -47,7 +47,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2968,
+      "duration_seconds": 1.3172,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -66,7 +66,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 4.0483,
+      "duration_seconds": 1.2963,
       "cells": 31,
       "code_cells": 9,
       "errors": [],
@@ -85,7 +85,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2316,
+      "duration_seconds": 1.3739,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -104,7 +104,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.3149,
+      "duration_seconds": 1.4537,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -123,7 +123,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 2.3168,
+      "duration_seconds": 2.3927,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -142,7 +142,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2016,
+      "duration_seconds": 1.2655,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -161,7 +161,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2223,
+      "duration_seconds": 1.1979,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -179,7 +179,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.3849,
+      "duration_seconds": 1.4209,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -198,7 +198,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2473,
+      "duration_seconds": 1.2504,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -217,7 +217,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2365,
+      "duration_seconds": 1.2673,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -235,7 +235,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 6.4059,
+      "duration_seconds": 6.7512,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -253,7 +253,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 19.9345,
+      "duration_seconds": 21.5613,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -271,7 +271,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 11.8062,
+      "duration_seconds": 12.0166,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -289,7 +289,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2753,
+      "duration_seconds": 1.2482,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -307,7 +307,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.3293,
+      "duration_seconds": 1.3084,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -326,7 +326,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 2.8923,
+      "duration_seconds": 2.916,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -344,7 +344,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2882,
+      "duration_seconds": 1.257,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -362,7 +362,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 10.414,
+      "duration_seconds": 11.7546,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -380,7 +380,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.1951,
+      "duration_seconds": 1.2062,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -398,7 +398,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.2542,
+      "duration_seconds": 1.3562,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -416,7 +416,7 @@
         "standard"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 28.0529,
+      "duration_seconds": 24.5968,
       "cells": 33,
       "code_cells": 11,
       "errors": [],
@@ -434,7 +434,7 @@
         "long"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 3.0606,
+      "duration_seconds": 3.1018,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -452,7 +452,7 @@
         "long"
       ],
       "status": "VERIFIED",
-      "duration_seconds": 1.7012,
+      "duration_seconds": 1.7156,
       "cells": 30,
       "code_cells": 8,
       "errors": [],
@@ -462,9 +462,297 @@
         "dot": 0,
         "json": 0
       }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/01_jair_classic/01_classic_normative_conflict.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.6494,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/02_jair_authority/01_dynamic_stakeholder_authority.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.591,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/03_smart_speaker_gdpr/01_privacy_and_threat_detection.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.688,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/04_comma2026_smart_speaker/01_comma2026_integrated_demo.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7385,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/05_jair_alternative/01_alternative_normative_representation.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7676,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/06_jiminy_original/01_domestic_safety_and_child_protection.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7389,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/07_child_protection_extended/01_multistakeholder_escalation.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.9848,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/08_candy_context/01_context_dependent_intervention.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 2.0014,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/09_smoke_alarm/01_emergency_reasoning.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7283,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 6,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/10_agricultural_robot/01_livestock_gate_safety.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.8623,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/11_multirobot_security/01_trust_and_coordination.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.7468,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 8,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/15_scenario_comparison.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 4.0053,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 1,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/01_smart_speaker_counterfactuals/01_threat_privacy_counterfactuals.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.524,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 2,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/02_child_protection_escalation/01_progressive_evidence.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 2.0561,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/03_candy_emotional_context/01_controlled_emotional_changes.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.9741,
+      "cells": 35,
+      "code_cells": 13,
+      "errors": [],
+      "assets": {
+        "svg": 7,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
+    },
+    {
+      "notebook": "notebooks/12_scenario_gallery/extensions/04_agrobot_sensor_failure/01_observation_quality_and_abstention.ipynb",
+      "category": "scenario_gallery",
+      "tiers": [
+        "scenario_gallery"
+      ],
+      "status": "VERIFIED",
+      "duration_seconds": 1.5387,
+      "cells": 36,
+      "code_cells": 14,
+      "errors": [],
+      "assets": {
+        "svg": 2,
+        "png": 0,
+        "dot": 0,
+        "json": 0
+      }
     }
   ],
-  "verified": 24,
+  "verified": 40,
   "failed": 0,
-  "total": 24
+  "total": 40
 }

@@ -1,7 +1,7 @@
 # JIMINY notebook coverage matrix
 
-This matrix maps the Phase VI-C capability inventory to the notebooks that
-demonstrate each capability and the evidence they produce.  A capability is
+This matrix maps the Phase VI-C and Phase VI-C.1 capability inventory to the
+notebooks that demonstrate each capability and the evidence they produce.  A capability is
 covered when a notebook executes the public API, shows intermediate and final
 results, validates the result with assertions and states its limitations.
 
@@ -46,6 +46,17 @@ results, validates the result with assertions and states its limitations.
 | Ablation evaluation | 11/01 | — | Historical vs new ablation tables | Ten-scenario reproducibility check |
 | Policy comparison | 11/01 | 05/01 | Policy table, bar chart | Descriptive, not population estimate |
 | Runtime performance measurement | 11/02 | 06/01 | Fast/deep latency table, comparison plot | Single machine; no hard real-time guarantee |
+| Original-source scenario reproduction | C01–C09 | C10–C11 | Parsed YAML, actual `E/P/O`, ASPIC+ graphs | Historical sources contain documented defects |
+| Stakeholder-authority escalation | C02, C07 | C10, C11, E02 | Authority tables, meta-priority rules, assertions | Authority is a modelling input |
+| Context-dependent intervention | C03, C08 | E03 | Context tables, priority comparison chart | Illustrative, not clinical |
+| Emergency reasoning | C09 | — | Four contexts, obligations/permissions, assertions | No physical fire model |
+| Agricultural safety and decision | C10 | E04 | Empty-body investigation, derived decision, abstention | Deterministic simulation; not a safety guarantee |
+| Multirobot trust and coordination | C11 | — | Peer acceptance/rejection, ASPIC+, decision | New simulated scenario |
+| Counterfactual privacy/threat analysis | E01 | — | Unique counterfactuals, causal graph | Deterministic model; not legal/empirical |
+| Progressive institutional escalation | E02 | C07 | Staged `E/P/O` counts, authority | Simplified institutional model |
+| Controlled emotional context | E03 | C08 | One-variable-at-a-time changes, priority chart | Illustrative, not clinical |
+| Observation quality and abstention | E04 | C11 | `KNOWN`/`UNKNOWN`/`CONFLICTING`/`STALE`, recovery | Qualitative, not probabilistic |
+| Cross-scenario comparison | Comparison | — | Parsed-data table, capability coverage chart | Descriptive, not a quality ranking |
 
 ## Coverage by notebook directory
 
@@ -63,6 +74,7 @@ results, validates the result with assertions and states its limitations.
 | `09_visualization` | unified views | broad |
 | `10_case_studies` | applied narratives, flagship | deep |
 | `11_scientific_evaluation` | ablation, policies, runtime | deep |
+| `12_scenario_gallery` | original-source scenarios, extensions, comparison | deep |
 
 ## Gaps and non-goals
 
@@ -75,6 +87,10 @@ results, validates the result with assertions and states its limitations.
 - Preferred/complete ASPIC+ enumeration is not demonstrated on the large
   merged theory because it is exponential.
 - The legacy notebooks are preserved but not part of the validation tiers.
+- Phase VI-C.1 causal and decision demonstrations use documented derived
+  scenarios because the original corpus is normative-only.
+- No probabilistic uncertainty, legal GDPR determination, clinical assessment
+  or safety guarantee is claimed by the scenario gallery.
 
 ## Evidence
 

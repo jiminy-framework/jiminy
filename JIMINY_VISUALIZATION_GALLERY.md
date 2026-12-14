@@ -17,11 +17,14 @@
 | Legacy CLI (`cli/jiminy_cli.py`) | `GraphVisualizer`, `ArgumentationVisualizer` | preserved for backwards compatibility and publication reproduction |
 | TUI (`tui/app/controller.py`) | `ArgumentationVisualizer`, ASCII renderers | preserved; separate presentation backend |
 | Phase VI-C notebooks (`notebooks/00`–`11`) | unified `jiminy.visualization` views | **primary executable gallery** |
+| Phase VI-C.1 scenario gallery (`notebooks/12_scenario_gallery`) | unified views | scenario-based gallery; 89 generated SVG assets in validation |
 | Legacy notebooks (`notebooks/legacy/*.ipynb`) | `ArgumentationVisualizer`, `GraphVisualizer` | preserved for historical reproduction |
 | Examples (`Example.md`, notebooks) | legacy renderers | preserved |
 
-The unified engine is the default for the consolidated CLI and scenario reports.
-Legacy paths are not removed. No pixel-level or semantic-parity claim is made
+The unified engine is the default for the consolidated CLI, scenario reports and
+the Phase VI-C.1 scenario gallery.  Missing stakeholder authority is rendered as
+`UNAVAILABLE`; the historical `p=0` default is not reintroduced.  Legacy paths
+are not removed. No pixel-level or semantic-parity claim is made
 between legacy and unified renderers; the unified path is verified by graph-data
 tests and the JSON artifacts, not by image snapshots.
 

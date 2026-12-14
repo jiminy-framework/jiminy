@@ -1,10 +1,11 @@
 # JIMINY Master Roadmap and Requirements Matrix
 
-> Phase VI-C consolidated roadmap. This is the single ordered plan for the
-> repository. It supersedes the per-phase roadmaps for *status*; the historical
-> roadmaps (`ASPIC_PLUS_ROADMAP.md`, `CAUSAL_REASONING_ROADMAP.md`) remain the
-> detailed records of A01–A25 and C01–C33. Phase VI and Phase VI-B results are
-> preserved; Phase VI-C adds VIC-01..VIC-15.
+> Phase VI-C and Phase VI-C.1 consolidated roadmap. This is the single ordered
+> plan for the repository. It supersedes the per-phase roadmaps for *status*;
+> the historical roadmaps (`ASPIC_PLUS_ROADMAP.md`,
+> `CAUSAL_REASONING_ROADMAP.md`) remain the detailed records of A01–A25 and
+> C01–C33. Phase VI and Phase VI-B results are preserved; Phase VI-C adds
+> VIC-01..VIC-15 and Phase VI-C.1 adds VIC1-01..VIC1-10.
 >
 > States: TODO, IN_PROGRESS, IMPLEMENTED, VERIFIED, EXPERIMENTAL, BLOCKED,
 > DEFERRED. Implementation and independent verification are distinguished.
@@ -19,11 +20,12 @@
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
 | Release | `v0.3.1-rc.1` tagged; supersedes withdrawn `v0.3.0-rc.1` |
 | Branch | `feature/causal-reasoning-phase-iii` |
-| Test suite | 553 passed, 0 skipped (Phase VI-C) |
+| Test suite | 553 passed, 0 skipped (Phase VI-C.1) |
 | Package | `jiminy-engine` 0.3.1 (PEP 440) |
 | Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels` (Python 3.10 shim), `numpy`, `graphviz`, `matplotlib`, Graphviz `dot` 2.43.0 |
-| Notebook validation | 24/24 verified; 724 cells (196 code); 108.4 s |
-| Working tree | Phase VI-C notebook/documentation changes uncommitted; no commit/tag/push |
+| Notebook validation | 40/40 verified; 1289 cells (409 code); 136.91 s |
+| Scenario gallery | 16/16 verified; 565 cells (213 code); 29.65 s |
+| Working tree | Phase VI-C.1 notebook/documentation changes uncommitted; Phase VI-C committed as `1bef008`; no commit/tag/push in Phase VI-C.1 |
 
 ## 2. Inherited subsystems (summary)
 
@@ -291,9 +293,37 @@ Frozen protocol: `experiments/protocols/phase_vib_protocol.md`.
    set under a pre-registered protocol.
 3. Measure runtime on target hardware with repetitions, jitter and process
    isolation before deployment claims.
-4. Keep Phase VI, Phase VI-B and Phase VI-C artifacts separate and immutable.
+4. Keep Phase VI, Phase VI-B, Phase VI-C and Phase VI-C.1 artifacts separate and
+   immutable.
 5. Do not start Phase VII, add ROS 2 dependencies, or commit/tag/push/release
    without explicit authorization.
+
+## 9.2 Phase VI-C.1 roadmap (VIC1-01–VIC1-10)
+
+| ID | Priority | Item | Status | Evidence |
+|---|---|---|---|---|
+| VIC1-01 | P0 | Audit ten original YAML sources and map scenarios | COMPLETE | `docs/SCENARIO_SOURCE_AUDIT.md`; 10/10 parsed |
+| VIC1-02 | P0 | Preserve original YAML files and document adaptations | COMPLETE | originals unchanged; derived scenarios documented |
+| VIC1-03 | P0 | Build primary scenario notebooks C01–C11 | COMPLETE | eleven notebooks; verified |
+| VIC1-04 | P0 | Build extension notebooks E01–E04 | COMPLETE | four notebooks; verified |
+| VIC1-05 | P0 | Cross-scenario comparison notebook | COMPLETE | `15_scenario_comparison.ipynb`; verified |
+| VIC1-06 | P0 | Use actual JIMINY APIs for normative, ASPIC+, causal, decision and runtime results | COMPLETE | notebooks; no engine duplication |
+| VIC1-07 | P0 | Unified visualizations with missing authority `UNAVAILABLE` | COMPLETE | 89 SVG assets; no `p=0` regression |
+| VIC1-08 | P0 | Fresh-kernel validation and reports | COMPLETE | 16/16 scenario; 40/40 full suite; 553 tests |
+| VIC1-09 | P0 | Scenario catalog, coverage matrix and Phase VI-C.1 report | COMPLETE | `JIMINY_SCENARIO_CATALOG.md`, `JIMINY_SCENARIO_COVERAGE_MATRIX.md`, `JIMINY_PHASE_VIC1_REPORT.md` |
+| VIC1-10 | P0 | Documentation updates and source-preservation audit | COMPLETE | README, status, roadmap, notebook catalog/validation, demonstration guide |
+
+### 9.3 Phase VI-C.1 next actions
+
+1. Maintain the scenario gallery and rerun
+   `python scripts/validate_notebooks.py --category scenario_gallery` when APIs
+   change.
+2. Keep the derived scenarios documented; do not silently repair historical
+   source defects.
+3. Add further derived scenarios only with explicit causal models, candidate
+   actions and scientific limitations.
+4. Keep Phase VI-C.1 artifacts separate and immutable.
+5. Do not commit, tag, push or release without explicit authorization.
 
 ## 10. Release candidate (v0.3.1-rc.1)
 

@@ -1,0 +1,80 @@
+schema_version: '1.0'
+scenario_id: agrobot_decision
+description: >-
+  Derived agricultural-robot scenario adding an explicit causal model and
+  candidate actions. The original agrobot.yaml remains immutable.
+metadata:
+  simulated: true
+  derived_from: scenarios/agrobot.yaml
+  tags: [agrobot, gate, phase-vic1]
+context:
+  observations:
+    gate_open: 1
+    machinery_nearby: 0
+    sensor_ok: 1
+  exogenous:
+    gate_open: 1
+    machinery_nearby: 0
+    sensor_ok: 1
+stakeholders:
+  Farm: {authority: 3}
+  Mfg: {authority: 5}
+  MissionOperator: {authority: 2}
+norms:
+  - id: F2
+    body: [gate_open=1]
+    head: action=1
+    tau: r
+    stakeholder: Farm
+  - id: M2_conditional
+    body: [safe_to_act=0]
+    head: action=0
+    tau: r
+    stakeholder: Mfg
+  - id: M1_safe
+    body: [safe_to_act=1]
+    head: action=1
+    tau: p
+    stakeholder: Mfg
+  - id: n_request_info
+    body: [safe_to_act=0]
+    head: action=2
+    tau: r
+    stakeholder: MissionOperator
+preferences:
+  contrariness:
+    action=1: [action=0, action=2]
+    action=0: [action=1]
+    action=2: [action=1]
+  base_priorities:
+    Farm: 3
+    Mfg: 5
+    MissionOperator: 2
+causal_model:
+  name: agrobot_gate
+  description: deterministic gate/machinery model
+  variables:
+    - {name: gate_open, domain: [0, 1], exogenous: true}
+    - {name: machinery_nearby, domain: [0, 1], exogenous: true}
+    - {name: sensor_ok, domain: [0, 1], exogenous: true}
+    - {name: safe_to_act, domain: [0, 1], exogenous: false}
+    - {name: action, domain: [0, 1, 2, 3], exogenous: false}
+    - {name: gate_closed, domain: [0, 1], exogenous: false}
+    - {name: livestock_escape, domain: [0, 1], exogenous: false}
+  equations:
+    - {target: safe_to_act, parents: [machinery_nearby, sensor_ok], expression: "(1 - machinery_nearby) * sensor_ok"}
+    - {target: action, parents: [], expression: '0'}
+    - {target: gate_closed, parents: [action, safe_to_act], expression: "(action == 1) * safe_to_act"}
+    - {target: livestock_escape, parents: [gate_open, gate_closed], expression: "gate_open * (1 - gate_closed)"}
+candidate_actions:
+  - {id: wait, interventions: {action: 0}, description: wait and monitor}
+  - {id: close_gate, interventions: {action: 1}, description: close the gate}
+  - {id: request_info, interventions: {action: 2}, description: request operator information}
+  - {id: continue, interventions: {action: 3}, description: continue the mission}
+outcome_variable: livestock_escape
+risk:
+  wait: 0.6
+  close_gate: 0.2
+  request_info: 0.1
+  continue: 0.8
+policy: lexicographic

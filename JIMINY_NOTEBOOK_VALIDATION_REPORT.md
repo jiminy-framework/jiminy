@@ -4,13 +4,14 @@
 
 | Metric | Result |
 |---|---|
-| Notebooks discovered | 24 |
-| Notebooks verified | **24** |
+| Notebooks discovered | 40 |
+| Notebooks verified | **40** |
 | Notebooks failed | **0** |
-| Total cells (code + markdown) | 724 (196 code + 528 markdown) |
-| Total wall-clock execution | 108.4 s |
-| Slowest notebook | `notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb` (28.1 s) |
-| Regression suite | **553 passed in 47.52 s** |
+| Total cells (code + markdown) | 1289 (409 code + 880 markdown) |
+| Total wall-clock execution | 136.91 s |
+| Slowest notebook | `notebooks/10_case_studies/05_autonomous_robot_accountability.ipynb` (24.60 s) |
+| Scenario-gallery subset | **16/16 verified**, 565 cells (213 code), 29.65 s |
+| Regression suite | **553 passed in 47.34 s** |
 | Validation command | `python scripts/validate_notebooks.py --category all --timeout 600` |
 | Raw evidence | `experiments/reproducibility/notebook_validation.json` |
 
@@ -31,15 +32,19 @@ artifacts are read-only inputs by design.
 | Platform | Linux 6.8.0-149-generic x86_64 (glibc 2.35) |
 | JIMINY package | 0.3.1 |
 | Release label | v0.3.1-rc.1 |
-| Git commit | `d48a664` |
+| Git commit | `1bef008` (Phase VI-C); Phase VI-C.1 is uncommitted |
 | Seed | 0 |
-| Validation timestamp (UTC) | 2026-12-14T02:34:49.862572+00:00 |
+| Validation timestamp (UTC) | 2026-12-14T08:11:43.952558+00:00 |
 | Graphviz | `dot` available |
 | Notebook stack | nbformat 5.10.4, nbclient 0.10.4, nbconvert 7.17.0, graphviz 0.21, matplotlib 3.10.8 |
 | Kernel | `python3` (same interpreter as the host process) |
 | Generated assets | Isolated temporary directory per notebook |
 
-## Per-notebook results
+## Per-notebook results — Phase VI-C baseline (24 notebooks)
+
+The table below is the Phase VI-C baseline run. The Phase VI-C.1 addendum at
+the end of this report lists the sixteen new notebooks and the full-suite
+result.
 
 | Notebook | Tiers | Status | Duration (s) | Code cells | Total cells | SVG | PNG |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -126,6 +131,7 @@ pip install -e ".[test,notebooks]"
 python scripts/validate_notebooks.py --category smoke
 python scripts/validate_notebooks.py --category standard
 python scripts/validate_notebooks.py --category long
+python scripts/validate_notebooks.py --category scenario_gallery
 python scripts/validate_notebooks.py --category all
 python -m pytest -q
 ```
@@ -149,7 +155,8 @@ before the final validation run: the section template was completed, the
 flagship non-substitutability summary was added, coverage matrices were
 corrected, the harness gained assertion-presence and isolated-asset checks,
 generated evaluation artifacts were moved to temporary directories, and tier
-labels were recorded explicitly.  The final run reports 24/24 verified.
+labels were recorded explicitly.  The Phase VI-C final run reports 24/24 verified; the Phase VI-C.1 final run
+reports 40/40 verified (see the addendum below).
 
 ## Limitations
 
@@ -160,3 +167,49 @@ labels were recorded explicitly.  The final run reports 24/24 verified.
 - Execution times are descriptive and machine-dependent.
 - Generated assets are ignored by Git by default and can be regenerated.
 - The legacy notebooks are preserved but not part of the validation tiers.
+- The Phase VI-C.1 source corpus is normative-only; causal and decision
+  demonstrations use documented derived scenarios.
+- Scenario-gallery validation is an execution/assertion check, not a formal
+  proof of legal, clinical or safety validity.
+
+
+## Phase VI-C.1 addendum — scenario gallery
+
+Command:
+
+```bash
+python scripts/validate_notebooks.py --category scenario_gallery --timeout 600
+```
+
+Result: **16/16 verified**, 0 failed, 565 cells (213 code), 29.65 s, 89 SVG
+assets.  Full suite: **40/40 verified**, 0 failed, 1289 cells (409 code),
+136.91 s.
+
+| Notebook | Duration (s) | Code cells | Total cells | SVG | Status |
+|---|---:|---:|---:|---:|---|
+| `12_scenario_gallery/01_jair_classic/01_classic_normative_conflict.ipynb` | 1.7943 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/02_jair_authority/01_dynamic_stakeholder_authority.ipynb` | 1.5403 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/03_smart_speaker_gdpr/01_privacy_and_threat_detection.ipynb` | 1.6456 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/04_comma2026_smart_speaker/01_comma2026_integrated_demo.ipynb` | 1.6479 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/05_jair_alternative/01_alternative_normative_representation.ipynb` | 1.6357 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/06_jiminy_original/01_domestic_safety_and_child_protection.ipynb` | 1.6430 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/07_child_protection_extended/01_multistakeholder_escalation.ipynb` | 1.8862 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/08_candy_context/01_context_dependent_intervention.ipynb` | 1.9488 | 13 | 34 | 7 | VERIFIED |
+| `12_scenario_gallery/09_smoke_alarm/01_emergency_reasoning.ipynb` | 1.6585 | 12 | 32 | 6 | VERIFIED |
+| `12_scenario_gallery/10_agricultural_robot/01_livestock_gate_safety.ipynb` | 1.7439 | 13 | 34 | 7 | VERIFIED |
+| `12_scenario_gallery/11_multirobot_security/01_trust_and_coordination.ipynb` | 1.7902 | 14 | 35 | 8 | VERIFIED |
+| `12_scenario_gallery/15_scenario_comparison.ipynb` | 3.7600 | 13 | 33 | 1 | VERIFIED |
+| `12_scenario_gallery/extensions/01_smart_speaker_counterfactuals/01_threat_privacy_counterfactuals.ipynb` | 1.5306 | 12 | 32 | 2 | VERIFIED |
+| `12_scenario_gallery/extensions/02_child_protection_escalation/01_progressive_evidence.ipynb` | 1.9875 | 13 | 34 | 7 | VERIFIED |
+| `12_scenario_gallery/extensions/03_candy_emotional_context/01_controlled_emotional_changes.ipynb` | 1.9132 | 13 | 34 | 7 | VERIFIED |
+| `12_scenario_gallery/extensions/04_agrobot_sensor_failure/01_observation_quality_and_abstention.ipynb` | 1.5211 | 12 | 32 | 2 | VERIFIED |
+
+Evidence:
+
+- `experiments/reproducibility/scenario_validation.json`
+- `experiments/reproducibility/scenario_validation.md`
+- `experiments/reproducibility/notebook_validation.json`
+- `experiments/reproducibility/notebook_validation.md`
+
+Source-preservation audit: `docs/SCENARIO_SOURCE_AUDIT.md` and
+`JIMINY_SCENARIO_SOURCE_AUDIT.md`.  No original YAML file was modified.
