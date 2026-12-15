@@ -1,6 +1,6 @@
 # 05 · Multistakeholder hierarchy
 
-These exercises use the extended multistakeholder scenario, whose `meta_priorities` are disabled (`meta=[]`) to isolate the base hierarchy. Each notebook applies exactly one `base_overrides` value on top of the configured base priorities. The third exercise is a negative control: raising the already-winning `SocialServices` does not flip the outcome.
+These exercises use the extended multistakeholder scenario, whose `meta_priorities` are disabled (`meta=[]`) to isolate the base hierarchy. The second and third notebooks each apply one `base_overrides` value on top of the configured base priorities. The third exercise is a negative control: raising an unrelated high-priority stakeholder (`SocialServices`) leaves the Law/Family conflict unchanged.
 
 | Exercise | Variation | Expected |
 | --- | --- | --- |

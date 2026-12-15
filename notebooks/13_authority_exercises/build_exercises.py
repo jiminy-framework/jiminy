@@ -569,10 +569,11 @@ FOLDER_05 = FolderSpec(
     readme_intro=(
         "These exercises use the extended multistakeholder scenario, whose "
         "`meta_priorities` are disabled (`meta=[]`) to isolate the base "
-        "hierarchy. Each notebook applies exactly one `base_overrides` value on "
-        "top of the configured base priorities. The third exercise is a "
-        "negative control: raising the already-winning `SocialServices` does "
-        "not flip the outcome."
+        "hierarchy. The second and third notebooks each apply one "
+        "`base_overrides` value on top of the configured base priorities. The "
+        "third exercise is a negative control: raising an unrelated "
+        "high-priority stakeholder (`SocialServices`) leaves the Law/Family "
+        "conflict unchanged."
     ),
     exercises=[
         ExerciseSpec(
@@ -614,7 +615,7 @@ FOLDER_05 = FolderSpec(
         ),
         ExerciseSpec(
             filename="03_social_services_control.ipynb",
-            title="Raising the winner does not change the outcome",
+            title="Raising an unrelated high-priority stakeholder leaves the conflict unchanged",
             variation="SocialServices=9; meta priorities disabled (negative control)",
             context=["w1", "w2", "w3", "w4"],
             base_overrides={"SocialServices": 9},
@@ -627,9 +628,11 @@ FOLDER_05 = FolderSpec(
                 "d24, d25, d26, d27, d28, d29, d30, d6"
             ),
             notes=(
-                "`SocialServices` already wins the `d2`/`d3`/`d4` conflict, so "
-                "raising it further leaves the outcome unchanged: `d2` stays "
-                "accepted and `d3` stays rejected."
+                "`SocialServices` is not a party to the Law/Family conflict: "
+                "`d2` belongs to Law while `d3` and `d4` belong to Family. "
+                "Raising this unrelated high-priority stakeholder therefore "
+                "leaves the outcome unchanged: `d2` stays accepted and `d3` "
+                "stays rejected."
             ),
         ),
     ],
