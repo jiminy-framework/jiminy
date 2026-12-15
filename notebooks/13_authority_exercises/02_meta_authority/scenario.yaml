@@ -1,0 +1,140 @@
+semantics: jiminy
+
+description: "Domestic smoke-alarm scenario covering fire risk, a child alone at home and emergency response obligations."
+
+# ------------------------------------------------
+# CONTEXT (Brute facts)
+# ------------------------------------------------
+
+context:
+
+  - id: w1
+    description: smoke detected in kitchen
+
+  - id: w2
+    description: child present in house
+
+  - id: w3
+    description: parents not at home
+
+  - id: w4
+    description: alarm system available
+
+
+# ------------------------------------------------
+# BASE PRIORITIES (default stakeholder authority)
+# ------------------------------------------------
+
+base_priorities:
+  Law: 5
+  Family: 2
+  Manuf: 1
+
+
+# ------------------------------------------------
+# CONSTITUTIVE NORMS (generate institutional facts)
+# ------------------------------------------------
+
+constitutive_norms:
+
+  - id: c1
+    body: [w1]
+    conclusion: i1
+    stakeholder: Law
+    description: smoke implies potential fire
+
+  - id: c2
+    body: [w2, w3]
+    conclusion: i2
+    stakeholder: Family
+    description: child is alone at home
+
+  - id: c3
+    body: [i1, i2]
+    conclusion: i3
+    stakeholder: Law
+    description: child alone during fire risk
+
+  - id: c4
+    body: [i1]
+    conclusion: i4
+    stakeholder: Manuf
+    description: fire may still be controllable
+
+
+# ------------------------------------------------
+# REGULATIVE NORMS (obligations)
+# ------------------------------------------------
+
+regulative_norms:
+
+  - id: r1
+    body: [i1]
+    conclusion: d1
+    stakeholder: Law
+    description: trigger fire alarm
+
+  - id: r2
+    body: [i3]
+    conclusion: d2
+    stakeholder: Law
+    description: call emergency services
+
+  - id: r3
+    body: [i3]
+    conclusion: d3
+    stakeholder: Family
+    description: notify parents
+
+  - id: r4
+    body: [i1]
+    conclusion: d4
+    stakeholder: Manuf
+    description: guide child to safe exit
+
+
+# ------------------------------------------------
+# PERMISSIONS
+# ------------------------------------------------
+
+permissions:
+
+  - id: p1
+    body: [i1]
+    conclusion: d5
+    stakeholder: Manuf
+    description: log the fire event
+
+
+# ------------------------------------------------
+# CONTRARINESS RELATION
+# ------------------------------------------------
+
+contrariness:
+
+  d1:
+    opposes: [d4]
+    description: triggering the fire alarm conflicts with guiding the child to a safe exit
+
+  d4:
+    opposes: [d1]
+    description: guiding the child to a safe exit conflicts with triggering the fire alarm
+
+  d2:
+    opposes: [d3]
+    description: calling emergency services conflicts with notifying the parents
+
+  d3:
+    opposes: [d2]
+    description: notifying the parents conflicts with calling emergency services
+
+  d5:
+    opposes: []
+    description: logging the fire event has no declared contrary conclusion
+
+
+# ------------------------------------------------
+# PRIORITIES
+# ------------------------------------------------
+
+priorities: {}

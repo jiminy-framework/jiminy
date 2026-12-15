@@ -76,6 +76,26 @@ def test_proposed_actions_parses_final_line():
     assert proposed_actions(text) == "d1, d2"
 
 
+def test_folder_02_meta_authority():
+    from build_exercises import FOLDER_02
+
+    source = load_source_file(
+        ROOT / "notebooks" / "13_authority_exercises" / "02_meta_authority" / "scenario.yaml"
+    )
+    base = {"Law": 5, "Family": 2, "Manuf": 1}
+    meta = [{"if": "i3", "stakeholder": "Family", "value": 10, "description": "escalate"}]
+
+    no_meta = jiminy_outcome(build_jiminy(source, base_overrides=base, meta=[]), ["w1", "w2", "w3", "w4"])
+    assert_outcome(no_meta, expected_o=["d1", "d2"], expected_p=["d5"])
+
+    escalated = jiminy_outcome(build_jiminy(source, base_overrides=base, meta=meta), ["w1", "w2", "w3", "w4"])
+    assert_outcome(escalated, expected_o=["d1", "d3"], expected_p=["d5"])
+
+    inactive = jiminy_outcome(build_jiminy(source, base_overrides=base, meta=meta), ["w1", "w4"])
+    assert_outcome(inactive, expected_o=["d1"], expected_p=["d5"])
+    assert len(FOLDER_02.exercises) == 3
+
+
 def test_build_folder_01(tmp_path):
     from build_exercises import FOLDER_01, build_folder
 

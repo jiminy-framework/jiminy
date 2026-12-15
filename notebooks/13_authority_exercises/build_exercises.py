@@ -357,7 +357,80 @@ FOLDER_01 = FolderSpec(
 )
 
 
-FOLDERS = [FOLDER_01]
+FOLDER_02 = FolderSpec(
+    name="02_meta_authority",
+    title="02 · Meta authority",
+    readme_intro=(
+        "These exercises show how context-dependent meta priorities escalate a "
+        "stakeholder's authority. The folder scenario fixes base authority at "
+        "`Law=5, Family=2, Manuf=1`; the notebooks then enable or disable the "
+        "`Family` escalation rule tied to the institutional fact `i3`."
+    ),
+    exercises=[
+        ExerciseSpec(
+            filename="01_no_meta.ipynb",
+            title="Base authority without meta priorities",
+            variation="meta priorities disabled; facts w1, w2, w3, w4",
+            context=["w1", "w2", "w3", "w4"],
+            base_overrides={"Law": 5, "Family": 2, "Manuf": 1},
+            meta=[],
+            expected_o=["d1", "d2"],
+            expected_p=["d5"],
+            expected_proposed="d1, d2, d5",
+            notes=(
+                "With meta priorities disabled, Law outranks Family, so `d2` "
+                "defeats `d3` while `d1` defeats `d4`."
+            ),
+        ),
+        ExerciseSpec(
+            filename="02_family_escalation.ipynb",
+            title="Family escalation overrides Law",
+            variation="meta rule escalates Family to 10 when i3 holds; facts w1, w2, w3, w4",
+            context=["w1", "w2", "w3", "w4"],
+            base_overrides={"Law": 5, "Family": 2, "Manuf": 1},
+            meta=[
+                {
+                    "if": "i3",
+                    "stakeholder": "Family",
+                    "value": 10,
+                    "description": "escalate",
+                }
+            ],
+            expected_o=["d1", "d3"],
+            expected_p=["d5"],
+            expected_proposed="d1, d3, d5",
+            notes=(
+                "When `i3` holds, Family authority escalates to 10, so `d3` "
+                "defeats `d2` while `d1` still defeats `d4`."
+            ),
+        ),
+        ExerciseSpec(
+            filename="03_inactive_condition.ipynb",
+            title="Escalation stays inactive when its condition is absent",
+            variation="same meta rule; facts w1, w4 (i3 absent)",
+            context=["w1", "w4"],
+            base_overrides={"Law": 5, "Family": 2, "Manuf": 1},
+            meta=[
+                {
+                    "if": "i3",
+                    "stakeholder": "Family",
+                    "value": 10,
+                    "description": "escalate",
+                }
+            ],
+            expected_o=["d1"],
+            expected_p=["d5"],
+            expected_proposed="d1, d5",
+            notes=(
+                "Without `w2` and `w3` the constitutive rule `c3` never derives "
+                "`i3`, so the escalation is inactive and only `d1` and `d5` hold."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [FOLDER_01, FOLDER_02]
 
 
 def main() -> None:
