@@ -18,10 +18,10 @@ written back to the source notebooks by this script.
 from __future__ import annotations
 
 import argparse
+import ast
 import json
 import os
 import platform
-import re
 import subprocess
 import sys
 import tempfile
@@ -116,19 +116,30 @@ def notebook_tiers(path: Path) -> List[str]:
     return tiers or ["standard"]
 
 
+ASSERTION_HELPERS = {"assert_true", "assert_equal", "assert_outcome"}
+
+
+def _call_name(node: ast.Call) -> Optional[str]:
+    if isinstance(node.func, ast.Name):
+        return node.func.id
+    if isinstance(node.func, ast.Attribute):
+        return node.func.attr
+    return None
+
+
 def has_assertions(nb: Any) -> bool:
     for cell in nb.cells:
         if cell.cell_type != "code":
             continue
-        source = cell.source
-        if (
-            "assert_true(" in source
-            or "assert_equal(" in source
-            or "assert_outcome(" in source
-        ):
-            return True
-        if re.search(r"^\s*assert\s+", source, re.MULTILINE):
-            return True
+        try:
+            tree = ast.parse(cell.source)
+        except SyntaxError:
+            continue
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Assert):
+                return True
+            if isinstance(node, ast.Call) and _call_name(node) in ASSERTION_HELPERS:
+                return True
     return False
 
 

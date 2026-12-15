@@ -1,6 +1,6 @@
 # Authority exercises
 
-Each folder keeps a self-contained `scenario.yaml` and a set of deterministic notebooks. Every notebook applies exactly one runtime variation and asserts its expected outcome.
+Each folder keeps a self-contained `scenario.yaml` and a set of deterministic notebooks. Each notebook applies at most one runtime variation; the first notebook in each folder is the labelled baseline. Every notebook asserts its expected outcome.
 
 ## 01 · Base authority
 

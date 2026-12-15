@@ -2,6 +2,8 @@
 
 These exercises isolate base stakeholder authority. The two contrary obligations are resolved by `base_priorities`, with meta priorities disabled (`meta=[]`) so the result depends only on the configured authority values.
 
+Each notebook applies at most one runtime variation; the first notebook in each folder is the labelled baseline.
+
 | Exercise | Variation | Expected |
 | --- | --- | --- |
 | [01_law_priority.ipynb](01_law_priority.ipynb) | Law=5, Household=2, Manuf=1; meta priorities disabled | O = d_disclose; P = p_monitor; rejected = d_quiet; proposed = d_disclose, p_monitor |

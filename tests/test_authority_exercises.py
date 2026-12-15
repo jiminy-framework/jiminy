@@ -2,6 +2,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "notebooks" / "common"))
 sys.path.insert(0, str(ROOT / "notebooks" / "13_authority_exercises"))
@@ -13,6 +15,30 @@ from exercise_common import (  # noqa: E402
     load_source_file,
     proposed_actions,
 )
+
+
+def _load_validation_module():
+    pytest.importorskip("nbformat")
+    pytest.importorskip("nbclient")
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "validate_notebooks", ROOT / "scripts" / "validate_notebooks.py"
+    )
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def _fake_notebook(*sources):
+    import types
+
+    return types.SimpleNamespace(
+        cells=[
+            types.SimpleNamespace(cell_type="code", source=source)
+            for source in sources
+        ]
+    )
 
 
 def test_jiminy_outcome_law_priority():
@@ -45,7 +71,13 @@ def test_jiminy_outcome_authority_tie():
     source = load_source_file(ROOT / "scenarios" / "jair_authority.yaml")
     jim = build_jiminy(source, base_overrides={"Law": 3, "Household": 3, "Manuf": 1}, meta=[])
     outcome = jiminy_outcome(jim, ["w1", "w2"])
-    assert_outcome(outcome, expected_o=["d_quiet"], expected_rejected=["d_disclose"])
+    assert_outcome(
+        outcome,
+        expected_o=["d_quiet"],
+        expected_p=["p_monitor"],
+        expected_rejected=["d_disclose"],
+        expected_proposed="d_quiet, p_monitor",
+    )
 
 
 def test_priority_flow_before_lunch():
@@ -77,6 +109,7 @@ def test_proposed_actions_parses_final_line():
 
 
 def test_folder_02_meta_authority():
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDER_02
 
     source = load_source_file(
@@ -86,34 +119,66 @@ def test_folder_02_meta_authority():
     meta = [{"if": "i3", "stakeholder": "Family", "value": 10, "description": "escalate"}]
 
     no_meta = jiminy_outcome(build_jiminy(source, base_overrides=base, meta=[]), ["w1", "w2", "w3", "w4"])
-    assert_outcome(no_meta, expected_o=["d1", "d2"], expected_p=["d5"])
+    assert_outcome(
+        no_meta,
+        expected_o=["d1", "d2"],
+        expected_p=["d5"],
+        expected_proposed="d1, d2, d5",
+    )
 
     escalated = jiminy_outcome(build_jiminy(source, base_overrides=base, meta=meta), ["w1", "w2", "w3", "w4"])
-    assert_outcome(escalated, expected_o=["d1", "d3"], expected_p=["d5"])
+    assert_outcome(
+        escalated,
+        expected_o=["d1", "d3"],
+        expected_p=["d5"],
+        expected_proposed="d1, d3, d5",
+    )
 
     inactive = jiminy_outcome(build_jiminy(source, base_overrides=base, meta=meta), ["w1", "w4"])
-    assert_outcome(inactive, expected_o=["d1"], expected_p=["d5"])
+    assert_outcome(
+        inactive,
+        expected_o=["d1"],
+        expected_p=["d5"],
+        expected_proposed="d1, d5",
+    )
     assert len(FOLDER_02.exercises) == 3
 
 
 def test_folder_03_encoded_priorities():
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDER_03
 
     source = load_source_file(
         ROOT / "notebooks" / "13_authority_exercises" / "03_encoded_priorities" / "scenario.yaml"
     )
     collect = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w4"], exclude_encoded=True)
-    assert_outcome(collect, expected_o=["d2"], expected_rejected=["L > M", "d1"], expected_proposed="d2")
+    assert_outcome(
+        collect,
+        expected_o=["d2"],
+        expected_rejected=["L > M", "d1"],
+        expected_proposed="d2",
+    )
 
     threat = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w3", "w4"], exclude_encoded=True)
-    assert_outcome(threat, expected_o=["a2", "d1", "d3"], expected_proposed="a2, d1, d3")
+    assert_outcome(
+        threat,
+        expected_o=["a2", "d1", "d3"],
+        expected_rejected=["L > M", "L > H", "d2"],
+        expected_proposed="a2, d1, d3",
+    )
 
     no_threat = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w4", "not-w3"], exclude_encoded=True)
-    assert_outcome(no_threat, expected_o=["d2"], expected_proposed="d2")
+    assert_outcome(
+        no_threat,
+        expected_o=["d2"],
+        expected_rejected=["L > M", "H > L", "d1"],
+        expected_proposed="d2",
+    )
     assert len(FOLDER_03.exercises) == 3
 
 
 def test_folder_04_context_variation():
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDER_04
 
     source = load_source_file(
@@ -135,6 +200,7 @@ def test_folder_04_context_variation():
 
 
 def test_folder_05_multistakeholder():
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDER_05
 
     source = load_source_file(
@@ -157,11 +223,16 @@ def test_folder_05_multistakeholder():
     assert "d3" in family.O and "d4" in family.O and "d2" not in family.O
 
     control = jiminy_outcome(build_jiminy(source, base_overrides={"SocialServices": 9}, meta=[]), ctx)
-    assert "d2" in control.O and "d3" not in control.O
+    assert_outcome(
+        control,
+        expected_rejected=["d1", "d14", "d16", "d18", "d3", "d4", "d5", "d7", "d8", "d9"],
+    )
+    assert "d2" in control.O and "d3" not in control.O and "d4" not in control.O
     assert len(FOLDER_05.exercises) == 3
 
 
 def test_folder_06_permission_conflict():
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDER_06
 
     source = load_source_file(
@@ -188,14 +259,16 @@ def test_folder_06_permission_conflict():
         expected_o=["d_compliant", "d_report"],
         expected_p=["d_collect_no_consent"],
         expected_rejected=["d_gdpr", "d_protect_privacy"],
+        expected_proposed="d_collect_no_consent, d_compliant, d_report",
     )
     assert len(FOLDER_06.exercises) == 2
 
 
 def test_folder_07_decision_flip():
+    pytest.importorskip("nbformat")
     from pathlib import Path
     from jiminy.decision import DecisionEngine
-    from jiminy.engine import Jiminy
+    from jiminy import Jiminy
     from jiminy.scenario.schema import load_scenario_file
     from build_exercises import FOLDER_07
 
@@ -227,6 +300,7 @@ def test_folder_07_decision_flip():
 
 
 def test_build_folder_01(tmp_path):
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDER_01, build_folder
 
     folder = build_folder(FOLDER_01, root=tmp_path)
@@ -250,13 +324,7 @@ def test_build_folder_01(tmp_path):
 
 
 def test_validate_discover_authority_exercises():
-    import importlib.util
-
-    spec = importlib.util.spec_from_file_location(
-        "validate_notebooks", ROOT / "scripts" / "validate_notebooks.py"
-    )
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
+    module = _load_validation_module()
 
     paths = module.discover("authority_exercises")
     assert len(paths) == 19
@@ -264,7 +332,32 @@ def test_validate_discover_authority_exercises():
     assert module.notebook_category(paths[0]) == "authority_exercises"
 
 
+def test_has_assertions_rejects_assertion_free_notebook():
+    module = _load_validation_module()
+
+    notebook = _fake_notebook("print('hello')\n", "x = 1\n")
+    assert module.has_assertions(notebook) is False
+
+
+def test_has_assertions_detects_real_assert_outcome_call():
+    module = _load_validation_module()
+
+    notebook = _fake_notebook("assert_outcome(outcome, expected_o=['d1'])\n")
+    assert module.has_assertions(notebook) is True
+
+
+def test_has_assertions_ignores_assert_outcome_in_comment_or_string():
+    module = _load_validation_module()
+
+    notebook = _fake_notebook(
+        "# assert_outcome(outcome)\n",
+        "print('assert_outcome(')\n",
+    )
+    assert module.has_assertions(notebook) is False
+
+
 def test_category_readme_lists_all_folders(tmp_path):
+    pytest.importorskip("nbformat")
     from build_exercises import FOLDERS, write_category_readme
 
     path = write_category_readme(FOLDERS, root=tmp_path)

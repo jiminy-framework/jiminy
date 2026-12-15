@@ -15,7 +15,7 @@ from typing import Any, Iterable, Mapping, Optional, Sequence
 
 import yaml
 
-from jiminy.engine import Jiminy
+from jiminy import Jiminy
 from jiminy.yaml_loader import load_scenario
 
 
@@ -53,7 +53,7 @@ def load_source_file(path: Path) -> SourceScenario:
             base_priorities,
             meta_priorities,
         ) = load_scenario(str(path))
-    raw = yaml.safe_load(path.read_text())
+    raw = yaml.safe_load(path.read_text(encoding="utf-8"))
     return SourceScenario(
         path=path,
         raw=raw,
@@ -157,7 +157,7 @@ def proposed_actions(explanation: str) -> str:
     for line in explanation.splitlines():
         if line.startswith("Proposed actions:"):
             return line[len("Proposed actions:") :].strip()
-    return ""
+    return "none"
 
 
 def assert_outcome(

@@ -88,7 +88,6 @@ from exercise_common import (
     build_jiminy,
     jiminy_outcome,
     load_source_file,
-    proposed_actions,
 )
 '''
 
@@ -100,7 +99,9 @@ def _expected_items(spec: ExerciseSpec) -> list[str]:
     if spec.expected_p is not None:
         items.append(f"Accepted permissions (`P`): {', '.join(spec.expected_p)}")
     if spec.expected_rejected is not None:
-        items.append(f"Rejected heads: {', '.join(spec.expected_rejected)}")
+        items.append(
+            f"Rejected heads: {', '.join(spec.expected_rejected) or 'none'}"
+        )
     if spec.expected_proposed is not None:
         items.append(f"Proposed actions: {spec.expected_proposed}")
     elif spec.expected_proposed_contains is not None:
@@ -119,7 +120,7 @@ def _expected_text(spec: Union[ExerciseSpec, DecisionExerciseSpec]) -> str:
     if spec.expected_p is not None:
         parts.append(f"P = {', '.join(spec.expected_p)}")
     if spec.expected_rejected is not None:
-        parts.append(f"rejected = {', '.join(spec.expected_rejected)}")
+        parts.append(f"rejected = {', '.join(spec.expected_rejected) or 'none'}")
     if spec.expected_proposed is not None:
         parts.append(f"proposed = {spec.expected_proposed}")
     elif spec.expected_proposed_contains is not None:
@@ -177,12 +178,14 @@ def build_normative_notebook(
     base_overrides = None if spec.base_overrides is None else dict(spec.base_overrides)
     meta = None if spec.meta is None else [dict(rule) for rule in spec.meta]
     facts = list(spec.context)
+    flow_label = "head-priority flow" if spec.flow == "priority" else "authority flow"
+    notes_suffix = f" {spec.notes}" if spec.notes else ""
 
     statement = f"""# {spec.title}
 
-One exercise from **{folder.title}**. {spec.notes}
+One exercise from **{folder.title}**.{notes_suffix}
 
-The notebook loads the folder-local `scenario.yaml`, runs the authority flow
+The notebook loads the folder-local `scenario.yaml`, runs the {flow_label}
 through the public JIMINY APIs, and asserts the expected result."""
 
     variation = f"""## Variation
@@ -212,9 +215,7 @@ explanation = jim.explain(
     generated_arguments=outcome.args_all,
     semantics={semantics!r},
 )
-print(explanation)
-print()
-print("Proposed actions:", proposed_actions(explanation))"""
+print(explanation)"""
 
     observation_lines = "\n".join(f"- {item}" for item in _expected_items(spec))
     if not observation_lines:
@@ -272,7 +273,7 @@ while not (ROOT / "pyproject.toml").is_file():
 sys.path.insert(0, str(ROOT))
 
 from jiminy.decision import DecisionEngine
-from jiminy.engine import Jiminy
+from jiminy import Jiminy
 from jiminy.scenario.schema import load_scenario_file
 
 
@@ -310,10 +311,11 @@ def build_decision_notebook(
     folder_dir.mkdir(parents=True, exist_ok=True)
 
     authority = dict(spec.authority)
+    notes_suffix = f" {spec.notes}" if spec.notes else ""
 
     statement = f"""# {spec.title}
 
-One exercise from **{folder.title}**. {spec.notes}
+One exercise from **{folder.title}**.{notes_suffix}
 
 The notebook loads the folder-local derived `scenario.yaml` with the public
 schema loader, runs the decision flow through `DecisionEngine`, prints the
@@ -390,6 +392,11 @@ resolution under the `lexicographic` policy, not a normative theory."""
 
 def _write_folder_readme(folder: FolderSpec, folder_dir: Path) -> Path:
     lines = [f"# {folder.title}", "", folder.readme_intro, ""]
+    lines.append(
+        "Each notebook applies at most one runtime variation; the first "
+        "notebook in each folder is the labelled baseline."
+    )
+    lines.append("")
     lines.append("| Exercise | Variation | Expected |")
     lines.append("| --- | --- | --- |")
     for spec in folder.exercises:
@@ -426,8 +433,9 @@ def write_category_readme(
         "# Authority exercises",
         "",
         "Each folder keeps a self-contained `scenario.yaml` and a set of "
-        "deterministic notebooks. Every notebook applies exactly one runtime "
-        "variation and asserts its expected outcome.",
+        "deterministic notebooks. Each notebook applies at most one runtime "
+        "variation; the first notebook in each folder is the labelled "
+        "baseline. Every notebook asserts its expected outcome.",
         "",
     ]
     for folder in folders:

@@ -110,9 +110,9 @@ notebooks/13_authority_exercises/
 ├── 03_encoded_priorities/
 │   ├── README.md
 │   ├── scenario.yaml
-│   ├── 01_collects_data.ipynb
-│   ├── 02_threat.ipynb
-│   └── 03_no_threat.ipynb
+│   ├── 01_collect_without_threat.ipynb
+│   ├── 02_threat_present.ipynb
+│   └── 03_explicit_no_threat.ipynb
 ├── 04_context_variation/
 │   ├── README.md
 │   ├── scenario.yaml
@@ -128,8 +128,8 @@ notebooks/13_authority_exercises/
 ├── 06_permission_conflict/
 │   ├── README.md
 │   ├── scenario.yaml
-│   ├── 01_permission_absorbs.ipynb
-│   └── 02_authority_cannot_rescue.ipynb
+│   ├── 01_law_baseline.ipynb
+│   └── 02_law_raised.ipynb
 └── 07_decision_flip/
     ├── README.md
     ├── scenario.yaml
@@ -194,9 +194,9 @@ Single variation: active context facts.
 
 | Exercise | Single variation | Expected |
 |---|---|---|
-| `01_collects_data` | context `w1,w2,w4` | `E` contains `L > M`, `i4`; `O={d2}` |
-| `02_threat` | context `w1,w2,w3,w4` | `E` contains `L > M`, `L > H`, `i4`; `O={a2,d1,d3}` |
-| `03_no_threat` | context `w1,w2,w4,not-w3` | `E` contains `H > L`, `L > M`, `i4`; `O={d2}` |
+| `01_collect_without_threat` | context `w1,w2,w4` | `E` contains `L > M`, `i4`; `O={d2}` |
+| `02_threat_present` | context `w1,w2,w3,w4` | `E` contains `L > M`, `L > H`, `i4`; `O={a2,d1,d3}` |
+| `03_explicit_no_threat` | context `w1,w2,w4,not-w3` | `E` contains `H > L`, `L > M`, `i4`; `O={d2}` |
 
 This folder is also a documented negative result: the encoded priority
 conclusions appear in `E` but the final `O` is still driven by contrariety and
@@ -221,14 +221,14 @@ Single variation: one base priority value.
 |---|---|---|
 | `01_default_hierarchy` | default base | `O` contains `d2`; `d3,d4` rejected |
 | `02_family_escalation` | `Family=5` | `d2` rejected; `d3,d4` accepted |
-| `03_social_services_control` | `SocialServices=9` | no change (negative control: raising the already-winning stakeholder does not flip the outcome) |
+| `03_social_services_control` | `SocialServices=9` | no change (negative control: SocialServices is not a party to the d2/d3/d4 conflict, so raising its authority does not flip the outcome) |
 
 ### 06_permission_conflict — `jair_base.yaml`, context `w1,w2,w3,w4`, meta disabled
 
 | Exercise | Single variation | Expected |
 |---|---|---|
-| `01_permission_absorbs` | base `Law=5, Household=1, Manuf=1` | `P={d_collect_no_consent}`, `O={d_compliant,d_report}`; `d_gdpr,d_protect_privacy` rejected |
-| `02_authority_cannot_rescue` | base `Law=9, Household=1, Manuf=1` | same `P`/`O`; raising Law authority does not rescue the absorbed obligations |
+| `01_law_baseline` | base `Law=5, Household=1, Manuf=1` | `P={d_collect_no_consent}`, `O={d_compliant,d_report}`; `d_gdpr,d_protect_privacy` rejected |
+| `02_law_raised` | base `Law=9, Household=1, Manuf=1` | same `P`/`O`; raising Law authority does not rescue the absorbed obligations |
 
 ### 07_decision_flip — derived from `demo_COMMA2026_jair.yaml`
 
@@ -256,7 +256,7 @@ call, provided the assertions prove the flip and the README states it.
 
 Small presentation helpers only, no reasoning:
 
-- `load_source(name)` for old-format YAML (wraps
+- `load_source_file(path)` for old-format YAML (wraps
   `jiminy.yaml_loader.load_scenario`, stdout suppressed) and `load_derived(path)`
   for schema-v1 files (wraps `jiminy.scenario.schema.load_scenario_file`).
 - `build_jiminy(source, base=None, meta=None)` to apply the folder's fixed
