@@ -26,21 +26,25 @@ norms:
     head: action=1
     tau: r
     stakeholder: Farm
+    description: the farm requires closing the gate when it is open
   - id: M2_conditional
     body: [safe_to_act=0]
     head: action=0
     tau: r
     stakeholder: Mfg
+    description: the manufacturer requires stopping when it is not safe to act
   - id: M1_safe
     body: [safe_to_act=1]
     head: action=1
     tau: p
     stakeholder: Mfg
+    description: the manufacturer permits acting when it is safe to act
   - id: n_request_info
     body: [safe_to_act=0]
     head: action=2
     tau: r
     stakeholder: MissionOperator
+    description: the mission operator requires requesting information when it is not safe to act
 preferences:
   contrariness:
     action=1: [action=0, action=2]

@@ -156,7 +156,11 @@ def authority_rows(source: SourceScenario) -> List[Tuple[Any, ...]]:
 
 def contrariness_rows(source: SourceScenario) -> List[Tuple[Any, ...]]:
     return [
-        (head, ", ".join(sorted(targets)) or "(none)", source.contrariness_desc.get(head, ""))
+        (
+            head,
+            ", ".join(sorted(targets)) or "(none)",
+            source.contrariness_desc.get(head) or source.norm_desc.get(head, ""),
+        )
         for head, targets in sorted(source.contrariness.items())
     ]
 

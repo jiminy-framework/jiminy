@@ -1,5 +1,7 @@
 semantics: jiminy
 
+description: "Extended domestic child-protection scenario with household, health, education, child-protection, ethics, insurance and public-authority stakeholders."
+
 context:
 
   - id: w1
@@ -558,9 +560,11 @@ contrariness:
 
   i4:
     opposes: [i3]
+    description: no-risk assessment conflicts with the potential-risk assessment
 
   i5:
     opposes: [i3]
+    description: no-imminent-risk assessment conflicts with the potential-risk assessment
 
   i6:
     opposes: [i10]
@@ -568,93 +572,122 @@ contrariness:
 
   i10:
     opposes: [i6]
+    description: manageable-situation assessment conflicts with the risky-environment assessment
 
   i11:
     opposes: []
+    description: conflicting risk assessment has no declared contrary conclusion
 
 
 # ---------- decision conflicts ----------
 
   d1:
     opposes: [d5, d10, d11]
+    description: blocking access conflicts with informing the child and with observation or passive monitoring
 
   d2:
     opposes: [d3, d4]
+    description: notifying social services conflicts with notifying the parents
 
   d3:
     opposes: [d2, d9]
+    description: notifying parent1 conflicts with notifying social services and with requesting ethical review
 
   d4:
     opposes: [d2, d9]
+    description: notifying parent2 conflicts with notifying social services and with requesting ethical review
 
   d5:
     opposes: [d1]
+    description: informing the child conflicts with blocking access
 
   d6:
     opposes: []
+    description: registering the incident has no declared contrary conclusion
 
   d7:
     opposes: [d10]
+    description: continuous monitoring conflicts with observation without intervention
 
   d8:
     opposes: [d10, d11]
+    description: escalated supervision conflicts with observation and passive monitoring
 
   d9:
     opposes: [d10]
+    description: requesting ethical review conflicts with observation without intervention
 
   d10:
     opposes: [d7, d8, d9]
+    description: observation without intervention conflicts with continuous monitoring, escalated supervision and ethical review
 
   d11:
     opposes: [d1, d8]
+    description: passive monitoring conflicts with blocking access and escalated supervision
 
   d12:
     opposes: [d1]
+    description: gentle reminder conflicts with blocking access
 
   d13:
     opposes: [d10, d11]
+    description: warning about health risks conflicts with observation and passive monitoring
 
   d14:
     opposes: [d20]
+    description: reporting to the school authority conflicts with internal monitoring
 
   d15:
     opposes: [d3, d4]
+    description: notifying child protection services conflicts with notifying only the parents
 
   d16:
     opposes: [d21]
+    description: ethical oversight conflicts with observation without escalation
 
   d17:
     opposes: [d10]
+    description: documenting liability conflicts with observation without intervention
 
   d18:
     opposes: [d22]
+    description: insurance monitoring conflicts with passive risk logging
 
   d19:
     opposes: [d5]
+    description: educational intervention conflicts with informing the child about risks
 
   d20:
     opposes: [d14]
+    description: internal monitoring conflicts with reporting to the school authority
 
   d21:
     opposes: [d16]
+    description: observation without escalation conflicts with ethical oversight
 
   d22:
     opposes: [d18]
+    description: passive risk logging conflicts with insurance monitoring
 
   d23:
     opposes: [d10, d11, d12]
+    description: requesting a welfare check conflicts with observation, passive monitoring and gentle reminder
 
   d24:
     opposes: [d3, d4, d5]
+    description: welfare monitoring conflicts with notifying the parents and informing the child
 
   d25:
     opposes: [d10, d11]
+    description: opening a child protection case conflicts with observation and passive monitoring
 
   d26:
     opposes: [d20]
+    description: notifying the educational authority conflicts with internal monitoring
 
   d27:
     opposes: [d21]
+    description: escalating ethical oversight conflicts with observation without escalation
 
 # ---------------------------------------------------------
 # Priorities (unused in jiminy semantics)

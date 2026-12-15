@@ -32,46 +32,55 @@ norms:
     head: speed=0
     tau: r
     stakeholder: Safety
+    description: safety requires stopping when own sensors detect an obstacle
   - id: n_stop_sensor
     body: [sensor_ok=0]
     head: speed=0
     tau: r
     stakeholder: Safety
+    description: safety requires stopping when own sensors are unavailable
   - id: n_request_info
     body: [sensor_ok=0]
     head: request_info=1
     tau: r
     stakeholder: MultiRobot
+    description: the multi-robot system requires requesting information when sensors fail
   - id: n_ignore_untrusted_peer
     body: [peer_trusted=0]
     head: peer_used=0
     tau: r
     stakeholder: Security
+    description: security requires ignoring an untrusted peer
   - id: p_continue
     body: [danger=0]
     head: speed=2
     tau: p
     stakeholder: Navigation
+    description: navigation permits continuing when danger is absent
   - id: n_peer_slow_down
     body: [peer_trusted=1, peer_obstacle=1]
     head: speed=1
     tau: r
     stakeholder: MultiRobot
+    description: the multi-robot system requires slowing down for a trusted peer obstacle
   - id: p_peer_continue
     body: [peer_trusted=1, peer_obstacle=0]
     head: speed=2
     tau: p
     stakeholder: MultiRobot
+    description: the multi-robot system permits continuing when a trusted peer reports no obstacle
   - id: n_manufacturer_stop
     body: [sensor_ok=0, peer_trusted=0]
     head: speed=0
     tau: r
     stakeholder: Manufacturer
+    description: the manufacturer requires stopping when sensors fail and the peer is untrusted
   - id: p_follow_peer
     body: [peer_trusted=1, peer_recommendation=1]
     head: peer_used=1
     tau: p
     stakeholder: MultiRobot
+    description: the multi-robot system permits following a trusted peer recommendation
 preferences:
   contrariness:
     speed=0: [speed=1, speed=2]

@@ -207,7 +207,8 @@ print("Norm counts:", counts, "total:", len(source.norms))
             "## 10. Contrariness and priorities\n\n"
             "Contrariety is the declared attack relation. Head priorities are a "
             "different quantity from stakeholder authority; both are displayed "
-            "separately when present."
+            "separately when present. When a contrariety block declares no "
+            "description, the head norm's declared description is shown."
         )
     )
     cells.append(
@@ -217,7 +218,10 @@ display_table(
     ["Head", "Contrary conclusions", "Description"],
     contrariness_rows(source),
 )
-display_table(["Head", "Priority", "Description"], priority_rows(source))
+if source.priorities:
+    display_table(["Head", "Priority", "Description"], priority_rows(source))
+else:
+    print("Head priorities: none declared in the source.")
 display_table(
     ["If", "Stakeholder", "Value", "Description"], meta_rows(source)
 )

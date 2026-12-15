@@ -187,13 +187,26 @@ def stakeholder_preference_graph(
         )
         norm_id = f"norm:{norm.id or norm.head}"
         norm_ids[norm_id] = argument.hd
+        if argument.hd in head_priorities:
+            priority_value: Any = head_priorities[argument.hd]
+            priority_source = "head_priority"
+        else:
+            # Do not fabricate a zero priority: report provenance explicitly.
+            priority_value = "UNAVAILABLE"
+            priority_source = "UNAVAILABLE"
         _add(
             graph,
             GraphNode(
                 norm_id,
                 NodeType.NORM,
                 norm.id or norm.head,
-                attributes={"tau": norm.tau, "head": norm.head},
+                attributes={
+                    "tau": norm.tau,
+                    "head": norm.head,
+                    "stakeholder": norm.stakeholder,
+                    "priority": priority_value,
+                    "priority_source": priority_source,
+                },
             ),
         )
         graph.add_edge(
@@ -202,6 +215,7 @@ def stakeholder_preference_graph(
             )
         )
 
+    priority_ordering = []
     for left in arguments:
         for right in arguments:
             if left.hd == right.hd:
@@ -222,6 +236,15 @@ def stakeholder_preference_graph(
             )
             if not contrary:
                 continue
+            priority_ordering.append(
+                {
+                    "higher": left.hd,
+                    "lower": right.hd,
+                    "higher_priority": left_priority,
+                    "lower_priority": right_priority,
+                    "source": "head_priority",
+                }
+            )
             graph.add_edge(
                 GraphEdge(
                     left_norm,
@@ -230,6 +253,25 @@ def stakeholder_preference_graph(
                     label=f"{left_priority} > {right_priority}",
                 )
             )
+    graph.metadata.update(
+        {
+            "priority_semantics": (
+                "head priorities are conclusion priorities; stakeholder "
+                "authority is a separate quantity shown on stakeholder nodes"
+            ),
+            "priority_ordering": priority_ordering,
+            "priority_provenance": {
+                "head_priorities_available": bool(head_priorities),
+                "authority_available": bool(authority),
+                "unavailable_priority_nodes": sorted(
+                    node.node_id
+                    for node in graph.nodes
+                    if node.node_type is NodeType.NORM
+                    and node.attributes.get("priority_source") == "UNAVAILABLE"
+                ),
+            },
+        }
+    )
     return graph
 
 

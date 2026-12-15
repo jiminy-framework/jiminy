@@ -447,6 +447,10 @@ VIEWS = (
     "decision_justification",
     "accountability_provenance",
     "integrated_explanation",
+    # Explicit legacy renderers for historical publication reproduction.  The
+    # unified engine is the default for every other view.
+    "legacy_jair",
+    "legacy_priority",
 )
 
 
@@ -631,15 +635,56 @@ def cmd_visualize(args: argparse.Namespace) -> int:
         )
     scenario = load_scenario_file(args.scenario)
     prep = _prepare(scenario)
+    if args.view in {"legacy_jair", "legacy_priority"}:
+        if args.format != "png":
+            raise VisualizationError(
+                f"{args.view} is a legacy renderer and only supports --format png"
+            )
+        from jiminy.visualization.visualizer import GraphVisualizer
+
+        arguments = prep.jim.generate_arguments(prep.context_facts)
+        accepted, rejected = prep.jim.compute_extension(
+            arguments, semantics="priority"
+        )
+        output = Path(args.output) if args.output else Path(
+            f"{scenario.scenario_id}_{args.view}"
+        )
+        renderer = GraphVisualizer(prep.jim)
+        if args.view == "legacy_jair":
+            path = renderer.draw_jair_style_graph(
+                arguments,
+                {argument.hd for argument in accepted},
+                filename=str(output.with_suffix("")),
+            )
+        else:
+            path = renderer.draw_priority_graph(
+                arguments,
+                {argument.hd for argument in accepted},
+                filename=str(output.with_suffix("")),
+            )
+        payload = {
+            "scenario_id": scenario.scenario_id,
+            "view": args.view,
+            "format": "png",
+            "path": str(path),
+            "legacy": True,
+            "note": (
+                "legacy renderer retained only for historical publication "
+                "reproduction; use the unified views for new work"
+            ),
+        }
+        _emit(args, payload, text=f"wrote {path}")
+        return EXIT_OK
     graph = _build_view(prep, args.view)
     output = Path(args.output) if args.output else Path(
         f"{scenario.scenario_id}_{args.view}.{args.format}"
     )
-    path = render_graph(graph, output, format=args.format)
+    path = render_graph(graph, output, format=args.format, theme=args.theme)
     payload = {
         "scenario_id": scenario.scenario_id,
         "view": args.view,
         "format": args.format,
+        "theme": args.theme,
         "path": str(path),
         "nodes": len(graph.nodes),
         "edges": len(graph.edges),
@@ -814,8 +859,21 @@ def build_parser() -> argparse.ArgumentParser:
     visualize.add_argument("--view", choices=list(VIEWS), required=True)
     visualize.add_argument(
         "--format",
-        choices=["dot", "svg", "png", "json", "mermaid"],
+        choices=["dot", "svg", "png", "json", "mermaid", "pdf"],
         default="dot",
+    )
+    visualize.add_argument(
+        "--theme",
+        choices=[
+            "scientific",
+            "presentation",
+            "compact",
+            "debug",
+            "accessible",
+            "legacy",
+        ],
+        default="scientific",
+        help="rendering theme for unified views",
     )
     visualize.add_argument("--output", help="output path")
     visualize.set_defaults(func=cmd_visualize)

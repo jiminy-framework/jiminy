@@ -1,0 +1,2558 @@
+.
+├── ASPIC_PLUS_IMPLEMENTATION_REPORT.md
+├── ASPIC_PLUS_INDEPENDENT_AUDIT.md
+├── ASPIC_PLUS_ROADMAP.md
+├── build
+│   ├── bdist.linux-x86_64
+│   └── lib
+│       ├── cli
+│       │   ├── aspic_cli.py
+│       │   ├── causal_cli.py
+│       │   ├── __init__.py
+│       │   ├── jiminy_cli.py
+│       │   └── main.py
+│       ├── jiminy
+│       │   ├── arguments.py
+│       │   ├── aspic
+│       │   │   ├── arguments.py
+│       │   │   ├── attacks.py
+│       │   │   ├── backends.py
+│       │   │   ├── certificates.py
+│       │   │   ├── explanations.py
+│       │   │   ├── first_order.py
+│       │   │   ├── __init__.py
+│       │   │   ├── integration.py
+│       │   │   ├── language.py
+│       │   │   ├── preferences.py
+│       │   │   ├── semantics.py
+│       │   │   ├── serialization.py
+│       │   │   └── theory.py
+│       │   ├── causal
+│       │   │   ├── aspic_bridge.py
+│       │   │   ├── causes.py
+│       │   │   ├── certificates.py
+│       │   │   ├── coordination.py
+│       │   │   ├── __init__.py
+│       │   │   ├── learning.py
+│       │   │   ├── model.py
+│       │   │   ├── normative.py
+│       │   │   ├── observation.py
+│       │   │   ├── probabilistic.py
+│       │   │   ├── relational.py
+│       │   │   ├── sensitivity.py
+│       │   │   ├── temporal.py
+│       │   │   └── verification.py
+│       │   ├── decision
+│       │   │   ├── adapter.py
+│       │   │   ├── engine.py
+│       │   │   ├── evaluation.py
+│       │   │   ├── __init__.py
+│       │   │   ├── policies.py
+│       │   │   └── verification.py
+│       │   ├── end_to_end.py
+│       │   ├── engine.py
+│       │   ├── evaluation
+│       │   │   ├── config.py
+│       │   │   ├── harness.py
+│       │   │   └── __init__.py
+│       │   ├── explanation
+│       │   │   ├── builders.py
+│       │   │   ├── __init__.py
+│       │   │   ├── migration.py
+│       │   │   ├── rendering.py
+│       │   │   ├── schema.py
+│       │   │   └── verification.py
+│       │   ├── __init__.py
+│       │   ├── norms.py
+│       │   ├── reasoning
+│       │   │   ├── budgets.py
+│       │   │   ├── coordinator.py
+│       │   │   └── __init__.py
+│       │   ├── ros2_adapter.py
+│       │   ├── scenario
+│       │   │   ├── __init__.py
+│       │   │   ├── reports.py
+│       │   │   ├── runner.py
+│       │   │   └── schema.py
+│       │   ├── version.py
+│       │   ├── visualization
+│       │   │   ├── argumentation_visualizer.py
+│       │   │   ├── graph.py
+│       │   │   ├── __init__.py
+│       │   │   ├── jiminy_graphviz.py
+│       │   │   ├── views.py
+│       │   │   └── visualizer.py
+│       │   └── yaml_loader.py
+│       └── tui
+│           ├── app
+│           │   ├── app.py
+│           │   ├── aspic_causal_panels.py
+│           │   ├── aspic_causal_render.py
+│           │   ├── controller.py
+│           │   ├── dung_ascii.py
+│           │   ├── dung_storyboard.py
+│           │   ├── graph_panel.py
+│           │   ├── __init__.py
+│           │   ├── messages.py
+│           │   ├── panels.py
+│           │   └── results_panel.py
+│           ├── __init__.py
+│           └── run_tui.py
+├── CAUSAL_REASONING_IMPLEMENTATION_REPORT.md
+├── CAUSAL_REASONING_INDEPENDENT_AUDIT.md
+├── CAUSAL_REASONING_ROADMAP.md
+├── CHANGELOG.md
+├── CITATION.cff
+├── cli
+│   ├── aspic_cli.py
+│   ├── causal_cli.py
+│   ├── __init__.py
+│   ├── jiminy_cli.py
+│   ├── main.py
+│   └── __pycache__
+│       ├── aspic_cli.cpython-310.pyc
+│       ├── causal_cli.cpython-310.pyc
+│       ├── __init__.cpython-310.pyc
+│       ├── jiminy_cli.cpython-310.pyc
+│       └── main.cpython-310.pyc
+├── Dockerfile.core
+├── docs
+│   ├── ACCOUNTABILITY_MODEL.md
+│   ├── ARGUMENTATIVE_VS_CAUSAL_COUNTERFACTUALS.md
+│   ├── ASPIC_CAUSAL_INTEGRATION.md
+│   ├── ASPIC_PLUS.md
+│   ├── ASPIC_PLUS_RESEARCH_OPPORTUNITIES.md
+│   ├── CAUSAL_REASONING.md
+│   ├── demo_COMMA2026_jair_af.png
+│   ├── demo_COMMA2026_jair_explanation.md
+│   ├── demo_comma_case1_authority_defeat.png
+│   ├── demo_comma_case2_bidirectional.png
+│   ├── docs_qr.png
+│   ├── HRI_EVALUATION.md
+│   ├── jair_attacks_defeats.png
+│   ├── jair_attack_winners.png
+│   ├── jair_base_example.md
+│   ├── JAIR_SEMANTICS.md
+│   ├── JIMINY_ACCOUNTABILITY_MODEL.md
+│   ├── JIMINY_ARCHITECTURE.md
+│   ├── JIMINY_ARGUMENTATIVE_DECISION_MODES.md
+│   ├── JIMINY_ASPIC_CORRESPONDENCE.md
+│   ├── JIMINY_ASPIC_RELATIONSHIP.md
+│   ├── JIMINY_CLI.md
+│   ├── JIMINY_CONTRIBUTION_MATRIX.md
+│   ├── JIMINY_DECISION_MODEL.md
+│   ├── JIMINY_DECISION_POLICY_EVALUATION.md
+│   ├── JIMINY_EXPERIMENTAL_PROTOCOL.md
+│   ├── JIMINY_EXPLANATION_MODEL.md
+│   ├── JIMINY_EXPLANATION_SCHEMA.md
+│   ├── JIMINY_FORMAL_INTEGRATION.md
+│   ├── JIMINY_INCOMPLETE_INFORMATION.md
+│   ├── JIMINY_MANUSCRIPT_OUTLINE.md
+│   ├── JIMINY_PHASE_VII_TASK_MATRIX.csv
+│   ├── JIMINY_REASONING_BUDGETS.md
+│   ├── JIMINY_REASONING_COORDINATOR.md
+│   ├── JIMINY_RELEASE_MANIFEST.json
+│   ├── JIMINY_RELEASE_MANIFEST.md
+│   ├── JIMINY_REQUIREMENTS_MATRIX.csv
+│   ├── JIMINY_RESEARCH_POSITIONING.md
+│   ├── JIMINY_ROS2_ARCHITECTURE.md
+│   ├── JIMINY_ROS2_EXPERIMENTAL_PROTOCOL.md
+│   ├── JIMINY_ROS2_FAILURE_MODES.md
+│   ├── JIMINY_ROS2_INTEGRATION.md
+│   ├── JIMINY_ROS2_INTERFACES.md
+│   ├── JIMINY_ROS2_QOS.md
+│   ├── JIMINY_RUNTIME_ACCOUNTABILITY.md
+│   ├── JIMINY_RUNTIME_CONTEXT.md
+│   ├── JIMINY_SCENARIO_SCHEMA.md
+│   ├── JIMINY_THREATS_TO_VALIDITY.md
+│   ├── JIMINY_VERIFICATION_ARCHITECTURE.md
+│   ├── JIMINY_VISUAL_GRAMMAR.md
+│   ├── JIMINY_VISUALIZATION_ARCHITECTURE.md
+│   ├── JIMINY_VISUALIZATION_MIGRATION.md
+│   ├── mainpage.dox
+│   ├── repo_qr.png
+│   ├── SCENARIO_SOURCE_AUDIT.md
+│   └── superpowers
+│       └── plans
+│           ├── 2026-12-11-aspic-plus.md
+│           └── 2026-12-12-causal-reasoning-phase-iii.md
+├── Doxyfile
+├── Example.md
+├── experiments
+│   ├── configurations
+│   │   └── experiment_config.json
+│   ├── figures
+│   │   ├── fig01_framework_architecture.pdf
+│   │   ├── fig01_framework_architecture.svg
+│   │   ├── fig02_reasoning_workflow.pdf
+│   │   ├── fig02_reasoning_workflow.svg
+│   │   ├── fig03_ablation_comparison.pdf
+│   │   ├── fig03_ablation_comparison.svg
+│   │   ├── fig04_decision_correctness.pdf
+│   │   ├── fig04_decision_correctness.svg
+│   │   ├── fig05_norm_violations.pdf
+│   │   ├── fig05_norm_violations.svg
+│   │   ├── fig06_explanation_coverage.pdf
+│   │   ├── fig06_explanation_coverage.svg
+│   │   ├── fig07_verification_success.pdf
+│   │   ├── fig07_verification_success.svg
+│   │   ├── fig08_certificate_size.pdf
+│   │   ├── fig08_certificate_size.svg
+│   │   ├── fig09_certificate_time.pdf
+│   │   ├── fig09_certificate_time.svg
+│   │   ├── fig10_robustness.pdf
+│   │   ├── fig10_robustness.svg
+│   │   ├── fig11_runtime_scalability.pdf
+│   │   ├── fig11_runtime_scalability.svg
+│   │   ├── fig12_memory_scalability.pdf
+│   │   ├── fig12_memory_scalability.svg
+│   │   ├── fig13_accountability_replay.pdf
+│   │   ├── fig13_accountability_replay.svg
+│   │   └── gallery
+│   │       ├── examples
+│   │       │   ├── abstention_decision
+│   │       │   │   ├── abstention_decision.dot
+│   │       │   │   ├── abstention_decision.json
+│   │       │   │   ├── abstention_decision.png
+│   │       │   │   └── abstention_decision.svg
+│   │       │   ├── failed_reasoning
+│   │       │   │   ├── failed_reasoning.dot
+│   │       │   │   ├── failed_reasoning.json
+│   │       │   │   ├── failed_reasoning.png
+│   │       │   │   └── failed_reasoning.svg
+│   │       │   ├── incomplete_observation
+│   │       │   │   ├── incomplete_observation.dot
+│   │       │   │   ├── incomplete_observation.json
+│   │       │   │   ├── incomplete_observation.png
+│   │       │   │   └── incomplete_observation.svg
+│   │       │   └── inconclusive_decision
+│   │       │       ├── inconclusive_decision.dot
+│   │       │       ├── inconclusive_decision.json
+│   │       │       ├── inconclusive_decision.png
+│   │       │       └── inconclusive_decision.svg
+│   │       ├── index.json
+│   │       └── phase_v_views
+│   │           ├── accountability_provenance
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── argument_acceptance
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── aspic_argument_construction
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── attack_graph
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── counterfactual_comparison
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── decision_justification
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── defeat_graph
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── integrated_explanation
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── intervention
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── normative_reasoning
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           ├── stakeholder_preference
+│   │           │   ├── conflicting_objectives.dot
+│   │           │   ├── conflicting_objectives.json
+│   │           │   ├── conflicting_objectives.png
+│   │           │   ├── conflicting_objectives.svg
+│   │           │   ├── conflicting_stakeholders.dot
+│   │           │   ├── conflicting_stakeholders.json
+│   │           │   ├── conflicting_stakeholders.png
+│   │           │   ├── conflicting_stakeholders.svg
+│   │           │   ├── emergency_stop.dot
+│   │           │   ├── emergency_stop.json
+│   │           │   ├── emergency_stop.png
+│   │           │   ├── emergency_stop.svg
+│   │           │   ├── harm_without_norm_violation.dot
+│   │           │   ├── harm_without_norm_violation.json
+│   │           │   ├── harm_without_norm_violation.png
+│   │           │   ├── harm_without_norm_violation.svg
+│   │           │   ├── hri_handover.dot
+│   │           │   ├── hri_handover.json
+│   │           │   ├── hri_handover.png
+│   │           │   ├── hri_handover.svg
+│   │           │   ├── multiple_causes.dot
+│   │           │   ├── multiple_causes.json
+│   │           │   ├── multiple_causes.png
+│   │           │   ├── multiple_causes.svg
+│   │           │   ├── norm_violation_without_harm.dot
+│   │           │   ├── norm_violation_without_harm.json
+│   │           │   ├── norm_violation_without_harm.png
+│   │           │   ├── norm_violation_without_harm.svg
+│   │           │   ├── obstacle_avoidance.dot
+│   │           │   ├── obstacle_avoidance.json
+│   │           │   ├── obstacle_avoidance.png
+│   │           │   ├── obstacle_avoidance.svg
+│   │           │   ├── preventive_intervention.dot
+│   │           │   ├── preventive_intervention.json
+│   │           │   ├── preventive_intervention.png
+│   │           │   ├── preventive_intervention.svg
+│   │           │   ├── sensor_failure.dot
+│   │           │   ├── sensor_failure.json
+│   │           │   ├── sensor_failure.png
+│   │           │   └── sensor_failure.svg
+│   │           └── structural_causal
+│   │               ├── conflicting_objectives.dot
+│   │               ├── conflicting_objectives.json
+│   │               ├── conflicting_objectives.png
+│   │               ├── conflicting_objectives.svg
+│   │               ├── conflicting_stakeholders.dot
+│   │               ├── conflicting_stakeholders.json
+│   │               ├── conflicting_stakeholders.png
+│   │               ├── conflicting_stakeholders.svg
+│   │               ├── emergency_stop.dot
+│   │               ├── emergency_stop.json
+│   │               ├── emergency_stop.png
+│   │               ├── emergency_stop.svg
+│   │               ├── harm_without_norm_violation.dot
+│   │               ├── harm_without_norm_violation.json
+│   │               ├── harm_without_norm_violation.png
+│   │               ├── harm_without_norm_violation.svg
+│   │               ├── hri_handover.dot
+│   │               ├── hri_handover.json
+│   │               ├── hri_handover.png
+│   │               ├── hri_handover.svg
+│   │               ├── multiple_causes.dot
+│   │               ├── multiple_causes.json
+│   │               ├── multiple_causes.png
+│   │               ├── multiple_causes.svg
+│   │               ├── norm_violation_without_harm.dot
+│   │               ├── norm_violation_without_harm.json
+│   │               ├── norm_violation_without_harm.png
+│   │               ├── norm_violation_without_harm.svg
+│   │               ├── obstacle_avoidance.dot
+│   │               ├── obstacle_avoidance.json
+│   │               ├── obstacle_avoidance.png
+│   │               ├── obstacle_avoidance.svg
+│   │               ├── preventive_intervention.dot
+│   │               ├── preventive_intervention.json
+│   │               ├── preventive_intervention.png
+│   │               ├── preventive_intervention.svg
+│   │               ├── sensor_failure.dot
+│   │               ├── sensor_failure.json
+│   │               ├── sensor_failure.png
+│   │               └── sensor_failure.svg
+│   ├── generators
+│   │   ├── __pycache__
+│   │   │   └── scenario_families.cpython-310.pyc
+│   │   └── scenario_families.py
+│   ├── phase_vii
+│   │   ├── environment_fingerprint.json
+│   │   ├── policy_comparison
+│   │   │   ├── decision_policy_comparison.json
+│   │   │   └── decision_policy_comparison.md
+│   │   └── visualization_acceptance
+│   │       ├── jair_authority
+│   │       │   ├── jair_authority_legacy_priority.png
+│   │       │   ├── jair_authority_stakeholder_preference.dot
+│   │       │   ├── jair_authority_stakeholder_preference.json
+│   │       │   ├── jair_authority_stakeholder_preference.png
+│   │       │   ├── jair_authority_stakeholder_preference.svg
+│   │       │   ├── jair_authority_unified_compact.dot
+│   │       │   ├── jair_authority_unified_compact.png
+│   │       │   ├── jair_authority_unified_compact.svg
+│   │       │   ├── jair_authority_unified_scientific.dot
+│   │       │   ├── jair_authority_unified_scientific.json
+│   │       │   ├── jair_authority_unified_scientific.pdf
+│   │       │   ├── jair_authority_unified_scientific.png
+│   │       │   └── jair_authority_unified_scientific.svg
+│   │       ├── jair_base
+│   │       │   ├── jair_base_legacy_jair.png
+│   │       │   ├── jair_base_unified_compact.dot
+│   │       │   ├── jair_base_unified_compact.png
+│   │       │   ├── jair_base_unified_compact.svg
+│   │       │   ├── jair_base_unified_scientific.dot
+│   │       │   ├── jair_base_unified_scientific.json
+│   │       │   ├── jair_base_unified_scientific.pdf
+│   │       │   ├── jair_base_unified_scientific.png
+│   │       │   └── jair_base_unified_scientific.svg
+│   │       ├── visualization_acceptance.json
+│   │       └── visualization_acceptance.md
+│   ├── processed_results
+│   │   ├── ablation_summary.csv
+│   │   ├── ablation_timing_summary.csv
+│   │   ├── certificate_summary.csv
+│   │   ├── decision_overall.csv
+│   │   ├── decision_summary.csv
+│   │   ├── explainability_overall.csv
+│   │   ├── explainability_summary.csv
+│   │   ├── phase_vib
+│   │   │   └── decision_summary_vib.csv
+│   │   ├── reference_summary.csv
+│   │   ├── robustness_summary.csv
+│   │   └── scalability_summary.csv
+│   ├── protocols
+│   │   ├── experimental_task_matrix.csv
+│   │   ├── phase_vib_protocol.md
+│   │   ├── phase_vib_task_matrix.csv
+│   │   └── phase_vi_protocol.md
+│   ├── raw_results
+│   │   ├── ablation_C0.json
+│   │   ├── ablation_C1.json
+│   │   ├── ablation_C2.json
+│   │   ├── ablation_C3.json
+│   │   ├── ablation_C4.json
+│   │   ├── ablation_C5.json
+│   │   ├── ablation_raw.csv
+│   │   ├── ablation_summary.json
+│   │   ├── certificate_eval.json
+│   │   ├── certificate_eval_raw.csv
+│   │   ├── decision_eval.json
+│   │   ├── decision_eval_raw.csv
+│   │   ├── explainability.json
+│   │   ├── explainability_raw.csv
+│   │   ├── failures.json
+│   │   ├── phase_vib
+│   │   │   ├── controlled_ablation.json
+│   │   │   ├── controlled_ablation_raw.csv
+│   │   │   ├── decision_eval_vib.json
+│   │   │   ├── decision_scenario_level.csv
+│   │   │   ├── runtime_eval.json
+│   │   │   └── runtime_eval_raw.csv
+│   │   ├── robustness.json
+│   │   ├── robustness_raw.csv
+│   │   ├── scalability.json
+│   │   ├── scalability_raw.csv
+│   │   └── timing
+│   │       ├── ablation_C0.json
+│   │       ├── ablation_C2.json
+│   │       ├── ablation_C5.json
+│   │       ├── ablation_raw.csv
+│   │       └── ablation_summary.json
+│   ├── README.md
+│   ├── reference_results
+│   │   └── reference_validation.json
+│   ├── reports
+│   │   ├── failures.md
+│   │   └── phase_v
+│   │       ├── conflicting_objectives
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── conflicting_stakeholders
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── emergency_stop
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── harm_without_norm_violation
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── hri_handover
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── multiple_causes
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── norm_violation_without_harm
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── obstacle_avoidance
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       ├── preventive_intervention
+│   │       │   ├── accountability.json
+│   │       │   ├── certificates.json
+│   │       │   ├── counterfactual.json
+│   │       │   ├── explanations.json
+│   │       │   ├── graphs
+│   │       │   │   ├── accountability_provenance.dot
+│   │       │   │   ├── accountability_provenance.json
+│   │       │   │   ├── accountability_provenance.mmd
+│   │       │   │   ├── accountability_provenance.png
+│   │       │   │   ├── accountability_provenance.svg
+│   │       │   │   ├── argument_acceptance.dot
+│   │       │   │   ├── argument_acceptance.json
+│   │       │   │   ├── argument_acceptance.mmd
+│   │       │   │   ├── argument_acceptance.png
+│   │       │   │   ├── argument_acceptance.svg
+│   │       │   │   ├── aspic_argument_construction.dot
+│   │       │   │   ├── aspic_argument_construction.json
+│   │       │   │   ├── aspic_argument_construction.mmd
+│   │       │   │   ├── aspic_argument_construction.png
+│   │       │   │   ├── aspic_argument_construction.svg
+│   │       │   │   ├── attack_graph.dot
+│   │       │   │   ├── attack_graph.json
+│   │       │   │   ├── attack_graph.mmd
+│   │       │   │   ├── attack_graph.png
+│   │       │   │   ├── attack_graph.svg
+│   │       │   │   ├── counterfactual_comparison.dot
+│   │       │   │   ├── counterfactual_comparison.json
+│   │       │   │   ├── counterfactual_comparison.mmd
+│   │       │   │   ├── counterfactual_comparison.png
+│   │       │   │   ├── counterfactual_comparison.svg
+│   │       │   │   ├── decision_justification.dot
+│   │       │   │   ├── decision_justification.json
+│   │       │   │   ├── decision_justification.mmd
+│   │       │   │   ├── decision_justification.png
+│   │       │   │   ├── decision_justification.svg
+│   │       │   │   ├── defeat_graph.dot
+│   │       │   │   ├── defeat_graph.json
+│   │       │   │   ├── defeat_graph.mmd
+│   │       │   │   ├── defeat_graph.png
+│   │       │   │   ├── defeat_graph.svg
+│   │       │   │   ├── integrated_explanation.dot
+│   │       │   │   ├── integrated_explanation.json
+│   │       │   │   ├── integrated_explanation.mmd
+│   │       │   │   ├── integrated_explanation.png
+│   │       │   │   ├── integrated_explanation.svg
+│   │       │   │   ├── intervention.dot
+│   │       │   │   ├── intervention.json
+│   │       │   │   ├── intervention.mmd
+│   │       │   │   ├── intervention.png
+│   │       │   │   ├── intervention.svg
+│   │       │   │   ├── normative_reasoning.dot
+│   │       │   │   ├── normative_reasoning.json
+│   │       │   │   ├── normative_reasoning.mmd
+│   │       │   │   ├── normative_reasoning.png
+│   │       │   │   ├── normative_reasoning.svg
+│   │       │   │   ├── stakeholder_preference.dot
+│   │       │   │   ├── stakeholder_preference.json
+│   │       │   │   ├── stakeholder_preference.mmd
+│   │       │   │   ├── stakeholder_preference.png
+│   │       │   │   ├── stakeholder_preference.svg
+│   │       │   │   ├── structural_causal.dot
+│   │       │   │   ├── structural_causal.json
+│   │       │   │   ├── structural_causal.mmd
+│   │       │   │   ├── structural_causal.png
+│   │       │   │   └── structural_causal.svg
+│   │       │   ├── report.md
+│   │       │   ├── result.json
+│   │       │   └── verification.json
+│   │       └── sensor_failure
+│   │           ├── accountability.json
+│   │           ├── certificates.json
+│   │           ├── counterfactual.json
+│   │           ├── explanations.json
+│   │           ├── graphs
+│   │           │   ├── accountability_provenance.dot
+│   │           │   ├── accountability_provenance.json
+│   │           │   ├── accountability_provenance.mmd
+│   │           │   ├── accountability_provenance.png
+│   │           │   ├── accountability_provenance.svg
+│   │           │   ├── argument_acceptance.dot
+│   │           │   ├── argument_acceptance.json
+│   │           │   ├── argument_acceptance.mmd
+│   │           │   ├── argument_acceptance.png
+│   │           │   ├── argument_acceptance.svg
+│   │           │   ├── aspic_argument_construction.dot
+│   │           │   ├── aspic_argument_construction.json
+│   │           │   ├── aspic_argument_construction.mmd
+│   │           │   ├── aspic_argument_construction.png
+│   │           │   ├── aspic_argument_construction.svg
+│   │           │   ├── attack_graph.dot
+│   │           │   ├── attack_graph.json
+│   │           │   ├── attack_graph.mmd
+│   │           │   ├── attack_graph.png
+│   │           │   ├── attack_graph.svg
+│   │           │   ├── counterfactual_comparison.dot
+│   │           │   ├── counterfactual_comparison.json
+│   │           │   ├── counterfactual_comparison.mmd
+│   │           │   ├── counterfactual_comparison.png
+│   │           │   ├── counterfactual_comparison.svg
+│   │           │   ├── decision_justification.dot
+│   │           │   ├── decision_justification.json
+│   │           │   ├── decision_justification.mmd
+│   │           │   ├── decision_justification.png
+│   │           │   ├── decision_justification.svg
+│   │           │   ├── defeat_graph.dot
+│   │           │   ├── defeat_graph.json
+│   │           │   ├── defeat_graph.mmd
+│   │           │   ├── defeat_graph.png
+│   │           │   ├── defeat_graph.svg
+│   │           │   ├── integrated_explanation.dot
+│   │           │   ├── integrated_explanation.json
+│   │           │   ├── integrated_explanation.mmd
+│   │           │   ├── integrated_explanation.png
+│   │           │   ├── integrated_explanation.svg
+│   │           │   ├── intervention.dot
+│   │           │   ├── intervention.json
+│   │           │   ├── intervention.mmd
+│   │           │   ├── intervention.png
+│   │           │   ├── intervention.svg
+│   │           │   ├── normative_reasoning.dot
+│   │           │   ├── normative_reasoning.json
+│   │           │   ├── normative_reasoning.mmd
+│   │           │   ├── normative_reasoning.png
+│   │           │   ├── normative_reasoning.svg
+│   │           │   ├── stakeholder_preference.dot
+│   │           │   ├── stakeholder_preference.json
+│   │           │   ├── stakeholder_preference.mmd
+│   │           │   ├── stakeholder_preference.png
+│   │           │   ├── stakeholder_preference.svg
+│   │           │   ├── structural_causal.dot
+│   │           │   ├── structural_causal.json
+│   │           │   ├── structural_causal.mmd
+│   │           │   ├── structural_causal.png
+│   │           │   └── structural_causal.svg
+│   │           ├── report.md
+│   │           ├── result.json
+│   │           └── verification.json
+│   ├── reproducibility
+│   │   ├── artifacts_fingerprint.json
+│   │   ├── baseline_manifest.json
+│   │   ├── baseline_manifest.md
+│   │   ├── dist
+│   │   │   └── jiminy_engine-0.1.0-py3-none-any.whl
+│   │   ├── environment.json
+│   │   ├── final_manifest.json
+│   │   ├── final_manifest.md
+│   │   ├── notebook_validation.json
+│   │   ├── notebook_validation.md
+│   │   ├── phase_vib_manifest.json
+│   │   ├── README.md
+│   │   ├── reproduce.sh
+│   │   ├── scenario_validation.json
+│   │   └── scenario_validation.md
+│   ├── scenarios
+│   │   ├── base
+│   │   │   ├── conflicting_objectives__base.yaml
+│   │   │   ├── conflicting_stakeholders__base.yaml
+│   │   │   ├── emergency_stop__base.yaml
+│   │   │   ├── harm_without_norm_violation__base.yaml
+│   │   │   ├── hri_handover__base.yaml
+│   │   │   ├── multiple_causes__base.yaml
+│   │   │   ├── norm_violation_without_harm__base.yaml
+│   │   │   ├── obstacle_avoidance__base.yaml
+│   │   │   ├── preventive_intervention__base.yaml
+│   │   │   └── sensor_failure__base.yaml
+│   │   ├── conflicting_objectives__actions_6.yaml
+│   │   ├── conflicting_objectives__arguments_2.yaml
+│   │   ├── conflicting_objectives__arguments_4.yaml
+│   │   ├── conflicting_objectives__base.yaml
+│   │   ├── conflicting_objectives__causal_vars_3.yaml
+│   │   ├── conflicting_objectives__chain_depth_2.yaml
+│   │   ├── conflicting_objectives__contradictory_observation.yaml
+│   │   ├── conflicting_objectives__incorrect_mechanism.yaml
+│   │   ├── conflicting_objectives__missing_observation.yaml
+│   │   ├── conflicting_objectives__norms_2.yaml
+│   │   ├── conflicting_objectives__norms_4.yaml
+│   │   ├── conflicting_objectives__policy_change.yaml
+│   │   ├── conflicting_objectives__preference_shift.yaml
+│   │   ├── conflicting_objectives__stakeholders_2.yaml
+│   │   ├── conflicting_objectives__uncertain_observation.yaml
+│   │   ├── conflicting_stakeholders__actions_6.yaml
+│   │   ├── conflicting_stakeholders__arguments_2.yaml
+│   │   ├── conflicting_stakeholders__arguments_4.yaml
+│   │   ├── conflicting_stakeholders__base.yaml
+│   │   ├── conflicting_stakeholders__causal_vars_3.yaml
+│   │   ├── conflicting_stakeholders__chain_depth_2.yaml
+│   │   ├── conflicting_stakeholders__contradictory_observation.yaml
+│   │   ├── conflicting_stakeholders__incorrect_mechanism.yaml
+│   │   ├── conflicting_stakeholders__missing_observation.yaml
+│   │   ├── conflicting_stakeholders__norms_2.yaml
+│   │   ├── conflicting_stakeholders__norms_4.yaml
+│   │   ├── conflicting_stakeholders__policy_change.yaml
+│   │   ├── conflicting_stakeholders__preference_shift.yaml
+│   │   ├── conflicting_stakeholders__stakeholders_2.yaml
+│   │   ├── conflicting_stakeholders__uncertain_observation.yaml
+│   │   ├── emergency_stop__actions_6.yaml
+│   │   ├── emergency_stop__arguments_2.yaml
+│   │   ├── emergency_stop__arguments_4.yaml
+│   │   ├── emergency_stop__base.yaml
+│   │   ├── emergency_stop__causal_vars_3.yaml
+│   │   ├── emergency_stop__chain_depth_2.yaml
+│   │   ├── emergency_stop__contradictory_observation.yaml
+│   │   ├── emergency_stop__incorrect_mechanism.yaml
+│   │   ├── emergency_stop__missing_observation.yaml
+│   │   ├── emergency_stop__norms_2.yaml
+│   │   ├── emergency_stop__norms_4.yaml
+│   │   ├── emergency_stop__policy_change.yaml
+│   │   ├── emergency_stop__preference_shift.yaml
+│   │   ├── emergency_stop__stakeholders_2.yaml
+│   │   ├── emergency_stop__uncertain_observation.yaml
+│   │   ├── harm_without_norm_violation__actions_6.yaml
+│   │   ├── harm_without_norm_violation__arguments_2.yaml
+│   │   ├── harm_without_norm_violation__arguments_4.yaml
+│   │   ├── harm_without_norm_violation__base.yaml
+│   │   ├── harm_without_norm_violation__causal_vars_3.yaml
+│   │   ├── harm_without_norm_violation__chain_depth_2.yaml
+│   │   ├── harm_without_norm_violation__contradictory_observation.yaml
+│   │   ├── harm_without_norm_violation__incorrect_mechanism.yaml
+│   │   ├── harm_without_norm_violation__missing_observation.yaml
+│   │   ├── harm_without_norm_violation__norms_2.yaml
+│   │   ├── harm_without_norm_violation__norms_4.yaml
+│   │   ├── harm_without_norm_violation__policy_change.yaml
+│   │   ├── harm_without_norm_violation__preference_shift.yaml
+│   │   ├── harm_without_norm_violation__stakeholders_2.yaml
+│   │   ├── harm_without_norm_violation__uncertain_observation.yaml
+│   │   ├── hri_handover__actions_6.yaml
+│   │   ├── hri_handover__arguments_2.yaml
+│   │   ├── hri_handover__arguments_4.yaml
+│   │   ├── hri_handover__base.yaml
+│   │   ├── hri_handover__causal_vars_3.yaml
+│   │   ├── hri_handover__chain_depth_2.yaml
+│   │   ├── hri_handover__contradictory_observation.yaml
+│   │   ├── hri_handover__incorrect_mechanism.yaml
+│   │   ├── hri_handover__missing_observation.yaml
+│   │   ├── hri_handover__norms_2.yaml
+│   │   ├── hri_handover__norms_4.yaml
+│   │   ├── hri_handover__policy_change.yaml
+│   │   ├── hri_handover__preference_shift.yaml
+│   │   ├── hri_handover__stakeholders_2.yaml
+│   │   ├── hri_handover__uncertain_observation.yaml
+│   │   ├── manifest.json
+│   │   ├── multiple_causes__actions_6.yaml
+│   │   ├── multiple_causes__arguments_2.yaml
+│   │   ├── multiple_causes__arguments_4.yaml
+│   │   ├── multiple_causes__base.yaml
+│   │   ├── multiple_causes__causal_vars_3.yaml
+│   │   ├── multiple_causes__chain_depth_2.yaml
+│   │   ├── multiple_causes__contradictory_observation.yaml
+│   │   ├── multiple_causes__incorrect_mechanism.yaml
+│   │   ├── multiple_causes__missing_observation.yaml
+│   │   ├── multiple_causes__norms_2.yaml
+│   │   ├── multiple_causes__norms_4.yaml
+│   │   ├── multiple_causes__policy_change.yaml
+│   │   ├── multiple_causes__preference_shift.yaml
+│   │   ├── multiple_causes__stakeholders_2.yaml
+│   │   ├── multiple_causes__uncertain_observation.yaml
+│   │   ├── norm_violation_without_harm__actions_6.yaml
+│   │   ├── norm_violation_without_harm__arguments_2.yaml
+│   │   ├── norm_violation_without_harm__arguments_4.yaml
+│   │   ├── norm_violation_without_harm__base.yaml
+│   │   ├── norm_violation_without_harm__causal_vars_3.yaml
+│   │   ├── norm_violation_without_harm__chain_depth_2.yaml
+│   │   ├── norm_violation_without_harm__contradictory_observation.yaml
+│   │   ├── norm_violation_without_harm__incorrect_mechanism.yaml
+│   │   ├── norm_violation_without_harm__missing_observation.yaml
+│   │   ├── norm_violation_without_harm__norms_2.yaml
+│   │   ├── norm_violation_without_harm__norms_4.yaml
+│   │   ├── norm_violation_without_harm__policy_change.yaml
+│   │   ├── norm_violation_without_harm__preference_shift.yaml
+│   │   ├── norm_violation_without_harm__stakeholders_2.yaml
+│   │   ├── norm_violation_without_harm__uncertain_observation.yaml
+│   │   ├── obstacle_avoidance__actions_6.yaml
+│   │   ├── obstacle_avoidance__arguments_2.yaml
+│   │   ├── obstacle_avoidance__arguments_4.yaml
+│   │   ├── obstacle_avoidance__base.yaml
+│   │   ├── obstacle_avoidance__causal_vars_3.yaml
+│   │   ├── obstacle_avoidance__chain_depth_2.yaml
+│   │   ├── obstacle_avoidance__contradictory_observation.yaml
+│   │   ├── obstacle_avoidance__incorrect_mechanism.yaml
+│   │   ├── obstacle_avoidance__missing_observation.yaml
+│   │   ├── obstacle_avoidance__norms_2.yaml
+│   │   ├── obstacle_avoidance__norms_4.yaml
+│   │   ├── obstacle_avoidance__policy_change.yaml
+│   │   ├── obstacle_avoidance__preference_shift.yaml
+│   │   ├── obstacle_avoidance__stakeholders_2.yaml
+│   │   ├── obstacle_avoidance__uncertain_observation.yaml
+│   │   ├── preventive_intervention__actions_6.yaml
+│   │   ├── preventive_intervention__arguments_2.yaml
+│   │   ├── preventive_intervention__arguments_4.yaml
+│   │   ├── preventive_intervention__base.yaml
+│   │   ├── preventive_intervention__causal_vars_3.yaml
+│   │   ├── preventive_intervention__chain_depth_2.yaml
+│   │   ├── preventive_intervention__contradictory_observation.yaml
+│   │   ├── preventive_intervention__incorrect_mechanism.yaml
+│   │   ├── preventive_intervention__missing_observation.yaml
+│   │   ├── preventive_intervention__norms_2.yaml
+│   │   ├── preventive_intervention__norms_4.yaml
+│   │   ├── preventive_intervention__policy_change.yaml
+│   │   ├── preventive_intervention__preference_shift.yaml
+│   │   ├── preventive_intervention__stakeholders_2.yaml
+│   │   ├── preventive_intervention__uncertain_observation.yaml
+│   │   ├── sensor_failure__actions_6.yaml
+│   │   ├── sensor_failure__arguments_2.yaml
+│   │   ├── sensor_failure__arguments_4.yaml
+│   │   ├── sensor_failure__base.yaml
+│   │   ├── sensor_failure__causal_vars_3.yaml
+│   │   ├── sensor_failure__chain_depth_2.yaml
+│   │   ├── sensor_failure__contradictory_observation.yaml
+│   │   ├── sensor_failure__incorrect_mechanism.yaml
+│   │   ├── sensor_failure__missing_observation.yaml
+│   │   ├── sensor_failure__norms_2.yaml
+│   │   ├── sensor_failure__norms_4.yaml
+│   │   ├── sensor_failure__policy_change.yaml
+│   │   ├── sensor_failure__preference_shift.yaml
+│   │   ├── sensor_failure__stakeholders_2.yaml
+│   │   └── sensor_failure__uncertain_observation.yaml
+│   ├── scripts
+│   │   ├── aggregate_results.py
+│   │   ├── capture_environment.py
+│   │   ├── collect_failures.py
+│   │   ├── make_figures.py
+│   │   ├── make_tables.py
+│   │   ├── make_visualization_gallery.py
+│   │   ├── __pycache__
+│   │   │   ├── aggregate_results.cpython-310.pyc
+│   │   │   ├── capture_environment.cpython-310.pyc
+│   │   │   ├── make_figures.cpython-310.pyc
+│   │   │   ├── make_tables.cpython-310.pyc
+│   │   │   ├── reference_validation.cpython-310.pyc
+│   │   │   ├── run_ablation.cpython-310.pyc
+│   │   │   ├── run_certificate_eval.cpython-310.pyc
+│   │   │   ├── run_decision_eval.cpython-310.pyc
+│   │   │   ├── run_explainability.cpython-310.pyc
+│   │   │   ├── run_robustness.cpython-310.pyc
+│   │   │   └── run_scalability.cpython-310.pyc
+│   │   ├── reference_validation.py
+│   │   ├── run_ablation.py
+│   │   ├── run_certificate_eval.py
+│   │   ├── run_controlled_ablation.py
+│   │   ├── run_decision_eval.py
+│   │   ├── run_decision_eval_vib.py
+│   │   ├── run_explainability.py
+│   │   ├── run_robustness.py
+│   │   ├── run_runtime_eval_vib.py
+│   │   └── run_scalability.py
+│   └── tables
+│       ├── ablation_summary.tex
+│       ├── certificate_summary.tex
+│       ├── decision_summary.tex
+│       ├── explainability_summary.tex
+│       ├── reference_summary.tex
+│       ├── robustness_summary.tex
+│       └── scalability_summary.tex
+├── jair_graph.png
+├── jiminy
+│   ├── arguments.py
+│   ├── aspic
+│   │   ├── arguments.py
+│   │   ├── attacks.py
+│   │   ├── backends.py
+│   │   ├── certificates.py
+│   │   ├── explanations.py
+│   │   ├── first_order.py
+│   │   ├── __init__.py
+│   │   ├── integration.py
+│   │   ├── language.py
+│   │   ├── preferences.py
+│   │   ├── __pycache__
+│   │   │   ├── arguments.cpython-310.pyc
+│   │   │   ├── attacks.cpython-310.pyc
+│   │   │   ├── backends.cpython-310.pyc
+│   │   │   ├── certificates.cpython-310.pyc
+│   │   │   ├── explanations.cpython-310.pyc
+│   │   │   ├── first_order.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── integration.cpython-310.pyc
+│   │   │   ├── language.cpython-310.pyc
+│   │   │   ├── preferences.cpython-310.pyc
+│   │   │   ├── semantics.cpython-310.pyc
+│   │   │   ├── serialization.cpython-310.pyc
+│   │   │   └── theory.cpython-310.pyc
+│   │   ├── semantics.py
+│   │   ├── serialization.py
+│   │   └── theory.py
+│   ├── causal
+│   │   ├── aspic_bridge.py
+│   │   ├── causes.py
+│   │   ├── certificates.py
+│   │   ├── coordination.py
+│   │   ├── __init__.py
+│   │   ├── learning.py
+│   │   ├── model.py
+│   │   ├── normative.py
+│   │   ├── observation.py
+│   │   ├── probabilistic.py
+│   │   ├── __pycache__
+│   │   │   ├── aspic_bridge.cpython-310.pyc
+│   │   │   ├── causes.cpython-310.pyc
+│   │   │   ├── certificates.cpython-310.pyc
+│   │   │   ├── coordination.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── learning.cpython-310.pyc
+│   │   │   ├── model.cpython-310.pyc
+│   │   │   ├── normative.cpython-310.pyc
+│   │   │   ├── observation.cpython-310.pyc
+│   │   │   ├── probabilistic.cpython-310.pyc
+│   │   │   ├── relational.cpython-310.pyc
+│   │   │   ├── sensitivity.cpython-310.pyc
+│   │   │   ├── temporal.cpython-310.pyc
+│   │   │   └── verification.cpython-310.pyc
+│   │   ├── relational.py
+│   │   ├── sensitivity.py
+│   │   ├── temporal.py
+│   │   └── verification.py
+│   ├── decision
+│   │   ├── adapter.py
+│   │   ├── engine.py
+│   │   ├── evaluation.py
+│   │   ├── __init__.py
+│   │   ├── policies.py
+│   │   ├── __pycache__
+│   │   │   ├── adapter.cpython-310.pyc
+│   │   │   ├── engine.cpython-310.pyc
+│   │   │   ├── evaluation.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── policies.cpython-310.pyc
+│   │   │   └── verification.cpython-310.pyc
+│   │   └── verification.py
+│   ├── end_to_end.py
+│   ├── engine.py
+│   ├── evaluation
+│   │   ├── config.py
+│   │   ├── harness.py
+│   │   ├── __init__.py
+│   │   ├── policy_comparison.py
+│   │   ├── __pycache__
+│   │   │   ├── config.cpython-310.pyc
+│   │   │   ├── harness.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── policy_comparison.cpython-310.pyc
+│   │   │   └── visualization_acceptance.cpython-310.pyc
+│   │   └── visualization_acceptance.py
+│   ├── explanation
+│   │   ├── builders.py
+│   │   ├── __init__.py
+│   │   ├── migration.py
+│   │   ├── __pycache__
+│   │   │   ├── builders.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── migration.cpython-310.pyc
+│   │   │   ├── rendering.cpython-310.pyc
+│   │   │   ├── schema.cpython-310.pyc
+│   │   │   └── verification.cpython-310.pyc
+│   │   ├── rendering.py
+│   │   ├── schema.py
+│   │   └── verification.py
+│   ├── __init__.py
+│   ├── normative_taxonomy.py
+│   ├── norms.py
+│   ├── __pycache__
+│   │   ├── arguments.cpython-310.pyc
+│   │   ├── end_to_end.cpython-310.pyc
+│   │   ├── engine.cpython-310.pyc
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── normative_taxonomy.cpython-310.pyc
+│   │   ├── norms.cpython-310.pyc
+│   │   ├── ros2_adapter.cpython-310.pyc
+│   │   ├── version.cpython-310.pyc
+│   │   └── yaml_loader.cpython-310.pyc
+│   ├── reasoning
+│   │   ├── argumentation.py
+│   │   ├── budgets.py
+│   │   ├── coordinator.py
+│   │   ├── __init__.py
+│   │   ├── process_isolation.py
+│   │   └── __pycache__
+│   │       ├── argumentation.cpython-310.pyc
+│   │       ├── budgets.cpython-310.pyc
+│   │       ├── coordinator.cpython-310.pyc
+│   │       ├── __init__.cpython-310.pyc
+│   │       └── process_isolation.cpython-310.pyc
+│   ├── ros2_adapter.py
+│   ├── scenario
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── reports.cpython-310.pyc
+│   │   │   ├── runner.cpython-310.pyc
+│   │   │   └── schema.cpython-310.pyc
+│   │   ├── reports.py
+│   │   ├── runner.py
+│   │   └── schema.py
+│   ├── version.py
+│   ├── visualization
+│   │   ├── argumentation_visualizer.py
+│   │   ├── graph.py
+│   │   ├── __init__.py
+│   │   ├── jiminy_graphviz.py
+│   │   ├── __pycache__
+│   │   │   ├── argumentation_visualizer.cpython-310.pyc
+│   │   │   ├── graph.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── jiminy_graphviz.cpython-310.pyc
+│   │   │   ├── views.cpython-310.pyc
+│   │   │   └── visualizer.cpython-310.pyc
+│   │   ├── views.py
+│   │   └── visualizer.py
+│   └── yaml_loader.py
+├── JIMINY_ASPIC_CONTRIBUTION_REPORT.md
+├── JIMINY_DECISION_AUDIT.md
+├── JIMINY_DECISION_POLICY_COMPARISON.md
+├── JIMINY_DEMONSTRATION_GUIDE.md
+├── jiminy_engine.egg-info
+│   ├── dependency_links.txt
+│   ├── entry_points.txt
+│   ├── PKG-INFO
+│   ├── requires.txt
+│   ├── SOURCES.txt
+│   └── top_level.txt
+├── JIMINY_EXPERIMENTAL_METHOD_AUDIT.md
+├── JIMINY_EXPERIMENTAL_RESULTS.md
+├── JIMINY_MASTER_ROADMAP.md
+├── JIMINY_NOTEBOOK_CATALOG.md
+├── JIMINY_NOTEBOOK_COVERAGE_MATRIX.md
+├── JIMINY_NOTEBOOK_VALIDATION_REPORT.md
+├── JIMINY_PHASE_IVB_REPORT.md
+├── JIMINY_PHASE_VIB_EXPERIMENTAL_RESULTS.md
+├── JIMINY_PHASE_VIB_REPORT.md
+├── JIMINY_PHASE_VIC1_REPORT.md
+├── JIMINY_PHASE_VIC_REPORT.md
+├── JIMINY_PHASE_VII_REPORT.md
+├── JIMINY_PHASE_VI_REPORT.md
+├── JIMINY_PHASE_V_REPORT.md
+├── JIMINY_PRE_RELEASE_AUDIT.md
+├── JIMINY_PROJECT_STATUS.md
+├── JIMINY_RELEASE_CANDIDATE_CHECKLIST.md
+├── JIMINY_RELEASE_NOTES.md
+├── JIMINY_REPRODUCIBILITY_REPORT.md
+├── JIMINY_ROS2_EXPERIMENTAL_RESULTS.md
+├── JIMINY_ROS2_INTEGRATION_REPORT.md
+├── JIMINY_RUNTIME_ACCOUNTABILITY_REPORT.md
+├── JIMINY_RUNTIME_READINESS_REPORT.md
+├── JIMINY_SCENARIO_CATALOG.md
+├── JIMINY_SCENARIO_COVERAGE_MATRIX.md
+├── JIMINY_SCENARIO_SOURCE_AUDIT.md
+├── JIMINY_SCENARIO_VALIDATION_REPORT.md
+├── JIMINY_VISUALIZATION_GALLERY.md
+├── JIMINY_VISUALIZATION_MIGRATION_REPORT.md
+├── LICENSE
+├── notebooks
+│   ├── 00_getting_started
+│   │   ├── 01_hello_jiminy.ipynb
+│   │   ├── 02_framework_overview.ipynb
+│   │   └── README.md
+│   ├── 01_normative_reasoning
+│   │   ├── 01_jair_normative_reasoning.ipynb
+│   │   ├── 02_stakeholder_priority_authority.ipynb
+│   │   └── README.md
+│   ├── 02_structured_argumentation
+│   │   ├── 01_aspic_fundamentals.ipynb
+│   │   ├── 02_jiminy_aspic_mapping.ipynb
+│   │   └── README.md
+│   ├── 03_causal_reasoning
+│   │   ├── 01_observation_intervention.ipynb
+│   │   ├── 02_counterfactuals_actual_causation.ipynb
+│   │   └── README.md
+│   ├── 04_integrated_reasoning
+│   │   ├── 01_integrated_reasoning.ipynb
+│   │   └── README.md
+│   ├── 05_decision_making
+│   │   ├── 01_decision_policies.ipynb
+│   │   ├── 02_argumentation_and_decisions.ipynb
+│   │   └── README.md
+│   ├── 06_runtime_reasoning
+│   │   ├── 01_dynamic_context_updates.ipynb
+│   │   ├── 02_execution_monitoring.ipynb
+│   │   └── README.md
+│   ├── 07_runtime_accountability
+│   │   ├── 01_decision_episode_accountability.ipynb
+│   │   └── README.md
+│   ├── 08_explainability
+│   │   ├── 01_explanations_why_and_why_not.ipynb
+│   │   ├── 02_explanation_verification.ipynb
+│   │   └── README.md
+│   ├── 09_visualization
+│   │   ├── 01_unified_visualization_gallery.ipynb
+│   │   └── README.md
+│   ├── 10_case_studies
+│   │   ├── 01_mobile_robot_navigation.ipynb
+│   │   ├── 02_multirobot_coordination_security.ipynb
+│   │   ├── 03_human_robot_handover.ipynb
+│   │   ├── 04_sensor_failure_incomplete_information.ipynb
+│   │   ├── 05_autonomous_robot_accountability.ipynb
+│   │   └── README.md
+│   ├── 11_scientific_evaluation
+│   │   ├── 01_ablation_and_policy_comparison.ipynb
+│   │   ├── 02_runtime_performance.ipynb
+│   │   └── README.md
+│   ├── 12_scenario_gallery
+│   │   ├── 01_jair_classic
+│   │   │   └── 01_classic_normative_conflict.ipynb
+│   │   ├── 02_jair_authority
+│   │   │   └── 01_dynamic_stakeholder_authority.ipynb
+│   │   ├── 03_smart_speaker_gdpr
+│   │   │   └── 01_privacy_and_threat_detection.ipynb
+│   │   ├── 04_comma2026_smart_speaker
+│   │   │   └── 01_comma2026_integrated_demo.ipynb
+│   │   ├── 05_jair_alternative
+│   │   │   └── 01_alternative_normative_representation.ipynb
+│   │   ├── 06_jiminy_original
+│   │   │   └── 01_domestic_safety_and_child_protection.ipynb
+│   │   ├── 07_child_protection_extended
+│   │   │   └── 01_multistakeholder_escalation.ipynb
+│   │   ├── 08_candy_context
+│   │   │   └── 01_context_dependent_intervention.ipynb
+│   │   ├── 09_smoke_alarm
+│   │   │   └── 01_emergency_reasoning.ipynb
+│   │   ├── 10_agricultural_robot
+│   │   │   └── 01_livestock_gate_safety.ipynb
+│   │   ├── 11_multirobot_security
+│   │   │   └── 01_trust_and_coordination.ipynb
+│   │   ├── 15_scenario_comparison.ipynb
+│   │   ├── build_gallery.py
+│   │   ├── extensions
+│   │   │   ├── 01_smart_speaker_counterfactuals
+│   │   │   │   └── 01_threat_privacy_counterfactuals.ipynb
+│   │   │   ├── 02_child_protection_escalation
+│   │   │   │   └── 01_progressive_evidence.ipynb
+│   │   │   ├── 03_candy_emotional_context
+│   │   │   │   └── 01_controlled_emotional_changes.ipynb
+│   │   │   └── 04_agrobot_sensor_failure
+│   │   │       └── 01_observation_quality_and_abstention.ipynb
+│   │   ├── gallery_common.py
+│   │   ├── __pycache__
+│   │   │   ├── build_gallery.cpython-310.pyc
+│   │   │   └── gallery_common.cpython-310.pyc
+│   │   ├── README.md
+│   │   └── scenarios
+│   │       ├── agrobot_decision.yaml
+│   │       ├── multirobot_security.yaml
+│   │       └── smart_speaker_counterfactual.yaml
+│   ├── assets
+│   │   ├── generated
+│   │   │   ├── 00_getting_started
+│   │   │   │   ├── hello_normative.svg
+│   │   │   │   ├── overview_decision.svg
+│   │   │   │   └── overview_integrated.svg
+│   │   │   ├── 01_normative_reasoning
+│   │   │   │   ├── jair_normative.svg
+│   │   │   │   ├── jair_stakeholders.svg
+│   │   │   │   ├── stakeholder_base_authority.svg
+│   │   │   │   ├── stakeholder_effective_authority.svg
+│   │   │   │   ├── stakeholder_missing_authority.svg
+│   │   │   │   └── stakeholder_normative_result.svg
+│   │   │   ├── 02_structured_argumentation
+│   │   │   │   ├── aspic_acceptance.svg
+│   │   │   │   ├── aspic_arguments.svg
+│   │   │   │   ├── aspic_attacks.svg
+│   │   │   │   ├── aspic_defeats.svg
+│   │   │   │   ├── mapping_aspic_arguments.svg
+│   │   │   │   ├── mapping_aspic_defeats.svg
+│   │   │   │   └── mapping_jiminy.svg
+│   │   │   ├── 03_causal_reasoning
+│   │   │   │   ├── causal_intervention.svg
+│   │   │   │   └── causal_structure.svg
+│   │   │   ├── 08_explainability
+│   │   │   │   └── explainability_integrated.svg
+│   │   │   ├── 10_case_studies
+│   │   │   │   ├── flagship_causal.svg
+│   │   │   │   ├── flagship_nominal_accountability.svg
+│   │   │   │   ├── flagship_nominal_decision.svg
+│   │   │   │   └── flagship_nominal_explanation.svg
+│   │   │   └── 12_scenario_gallery
+│   │   │       ├── c01_jair_acceptance.svg
+│   │   │       ├── c01_jair_aspic_arguments.svg
+│   │   │       ├── c01_jair_attacks.svg
+│   │   │       ├── c01_jair_defeats.svg
+│   │   │       ├── c01_jair_normative.svg
+│   │   │       ├── c01_jair_stakeholders.svg
+│   │   │       ├── c02_authority_acceptance.svg
+│   │   │       ├── c02_authority_aspic_arguments.svg
+│   │   │       ├── c02_authority_attacks.svg
+│   │   │       ├── c02_authority_defeats.svg
+│   │   │       ├── c02_authority_normative.svg
+│   │   │       ├── c02_authority_stakeholders.svg
+│   │   │       ├── c03_gdpr_acceptance.svg
+│   │   │       ├── c03_gdpr_aspic_arguments.svg
+│   │   │       ├── c03_gdpr_attacks.svg
+│   │   │       ├── c03_gdpr_defeats.svg
+│   │   │       ├── c03_gdpr_normative.svg
+│   │   │       ├── c03_gdpr_stakeholders.svg
+│   │   │       ├── c04_comma_acceptance.svg
+│   │   │       ├── c04_comma_aspic_arguments.svg
+│   │   │       ├── c04_comma_attacks.svg
+│   │   │       ├── c04_comma_defeats.svg
+│   │   │       ├── c04_comma_normative.svg
+│   │   │       ├── c04_comma_stakeholders.svg
+│   │   │       ├── c05_alt_acceptance.svg
+│   │   │       ├── c05_alt_aspic_arguments.svg
+│   │   │       ├── c05_alt_attacks.svg
+│   │   │       ├── c05_alt_defeats.svg
+│   │   │       ├── c05_alt_normative.svg
+│   │   │       ├── c05_alt_stakeholders.svg
+│   │   │       ├── c06_jiminy_acceptance.svg
+│   │   │       ├── c06_jiminy_aspic_arguments.svg
+│   │   │       ├── c06_jiminy_attacks.svg
+│   │   │       ├── c06_jiminy_defeats.svg
+│   │   │       ├── c06_jiminy_normative.svg
+│   │   │       ├── c06_jiminy_stakeholders.svg
+│   │   │       ├── c07_extended_acceptance.svg
+│   │   │       ├── c07_extended_aspic_arguments.svg
+│   │   │       ├── c07_extended_attacks.svg
+│   │   │       ├── c07_extended_defeats.svg
+│   │   │       ├── c07_extended_normative.svg
+│   │   │       ├── c07_extended_stakeholders.svg
+│   │   │       ├── c08_candy_acceptance.svg
+│   │   │       ├── c08_candy_aspic_arguments.svg
+│   │   │       ├── c08_candy_attacks.svg
+│   │   │       ├── c08_candy_defeats.svg
+│   │   │       ├── c08_candy_normative.svg
+│   │   │       ├── c08_candy_stakeholders.svg
+│   │   │       ├── c08_priority_comparison.svg
+│   │   │       ├── c09_smoke_acceptance.svg
+│   │   │       ├── c09_smoke_aspic_arguments.svg
+│   │   │       ├── c09_smoke_attacks.svg
+│   │   │       ├── c09_smoke_defeats.svg
+│   │   │       ├── c09_smoke_normative.svg
+│   │   │       ├── c09_smoke_stakeholders.svg
+│   │   │       ├── c10_agrobot_aspic.svg
+│   │   │       ├── c10_agrobot_attacks.svg
+│   │   │       ├── c10_agrobot_causal.svg
+│   │   │       ├── c10_agrobot_decision.svg
+│   │   │       ├── c10_agrobot_defeats.svg
+│   │   │       ├── c10_agrobot_normative.svg
+│   │   │       ├── c10_agrobot_stakeholders.svg
+│   │   │       ├── c11_multirobot_acceptance.svg
+│   │   │       ├── c11_multirobot_aspic.svg
+│   │   │       ├── c11_multirobot_attacks.svg
+│   │   │       ├── c11_multirobot_causal.svg
+│   │   │       ├── c11_multirobot_decision.svg
+│   │   │       ├── c11_multirobot_defeats.svg
+│   │   │       ├── c11_multirobot_normative.svg
+│   │   │       ├── c11_multirobot_stakeholders.svg
+│   │   │       ├── comparison_coverage.svg
+│   │   │       ├── e01_smart_speaker_causal.svg
+│   │   │       ├── e01_smart_speaker_counterfactual.svg
+│   │   │       ├── e02_escalation_acceptance.svg
+│   │   │       ├── e02_escalation_aspic_arguments.svg
+│   │   │       ├── e02_escalation_attacks.svg
+│   │   │       ├── e02_escalation_defeats.svg
+│   │   │       ├── e02_escalation_normative.svg
+│   │   │       ├── e02_escalation_stakeholders.svg
+│   │   │       ├── e02_escalation.svg
+│   │   │       ├── e03_candy_acceptance.svg
+│   │   │       ├── e03_candy_aspic_arguments.svg
+│   │   │       ├── e03_candy_attacks.svg
+│   │   │       ├── e03_candy_defeats.svg
+│   │   │       ├── e03_candy_normative.svg
+│   │   │       ├── e03_candy_stakeholders.svg
+│   │   │       ├── e03_emotional.svg
+│   │   │       ├── e04_agrobot_causal.svg
+│   │   │       └── e04_agrobot_decision.svg
+│   │   └── README.md
+│   ├── common
+│   │   ├── build_notebooks.py
+│   │   ├── jiminy_notebook.py
+│   │   ├── __pycache__
+│   │   │   ├── build_notebooks.cpython-310.pyc
+│   │   │   └── jiminy_notebook.cpython-310.pyc
+│   │   └── README.md
+│   ├── example_jair.ipynb.backup
+│   ├── Example.py
+│   ├── jair_argumentation.png
+│   ├── jair_graph.png
+│   ├── jiminy_af.png
+│   ├── jiminy_defeat.png
+│   ├── jiminy_example.ipynb.backp
+│   ├── jiminy_reasoning.png
+│   ├── jiminy_scenario_graph.png
+│   ├── legacy
+│   │   ├── demo_COMMA2026_jair.ipynb
+│   │   ├── demo_COMMA_jiminy_example.ipynb
+│   │   ├── example_jair.ipynb
+│   │   ├── example_usage.ipynb
+│   │   ├── jair_authority.ipynb
+│   │   ├── jiminy_example.ipynb
+│   │   ├── README.md
+│   │   ├── turtlebot3_lidar_attacked_peer.ipynb
+│   │   ├── turtlebot3_lidar_attacked_stop.ipynb
+│   │   └── turtlebot3_obstacle.ipynb
+│   ├── priority_graph.png
+│   ├── README.md
+│   └── scenarios
+│       ├── multirobot_security.py
+│       ├── __pycache__
+│       │   └── multirobot_security.cpython-310.pyc
+│       └── README.md
+├── ordenacion.tree
+├── priority_graph.png
+├── pyproject.toml
+├── README.md
+├── requirements.txt
+├── scenarios
+│   ├── agrobot_graph.png
+│   ├── agrobot.yaml
+│   ├── candy_unified_graph.png
+│   ├── candy_unified.yaml
+│   ├── causal
+│   │   ├── forest_fire.json
+│   │   ├── hri_handover.json
+│   │   ├── hri_handover_stop.json
+│   │   ├── hri_shared_space.json
+│   │   ├── obstacle_avoidance.json
+│   │   ├── preemption.json
+│   │   └── sensor_failure.json
+│   ├── demo_COMMA2026_jair_graph.png
+│   ├── demo_COMMA2026_jair.yaml
+│   ├── jair_alt_graph.png
+│   ├── jair_alt.yaml
+│   ├── jair_authority_graph.png
+│   ├── jair_authority.yaml
+│   ├── jair_base_graph.png
+│   ├── jair_base.yaml
+│   ├── jair_graph.png
+│   ├── jair.yaml
+│   ├── jiminy_extended_graph.png
+│   ├── jiminy_extended.yaml
+│   ├── jiminy_graph.png
+│   ├── jiminy.yaml
+│   ├── phase_v
+│   │   ├── conflicting_objectives.yaml
+│   │   ├── conflicting_stakeholders.yaml
+│   │   ├── emergency_stop.yaml
+│   │   ├── harm_without_norm_violation.yaml
+│   │   ├── hri_handover.yaml
+│   │   ├── multiple_causes.yaml
+│   │   ├── norm_violation_without_harm.yaml
+│   │   ├── obstacle_avoidance.yaml
+│   │   ├── preventive_intervention.yaml
+│   │   └── sensor_failure.yaml
+│   ├── smoke_alarm_graph.png
+│   ├── smoke_alarm.yaml
+│   ├── turtlebot3_lidar_attacked_peer_graph.png
+│   ├── turtlebot3_lidar_attacked_peer_jair_graph.png
+│   ├── turtlebot3_lidar_attacked_peer_jair.yaml
+│   ├── turtlebot3_lidar_attacked_peer.yaml
+│   ├── turtlebot3_lidar_attacked_stop_graph.png
+│   ├── turtlebot3_lidar_attacked_stop_jair_graph.png
+│   ├── turtlebot3_lidar_attacked_stop_jair.yaml
+│   ├── turtlebot3_lidar_attacked_stop.yaml
+│   ├── turtlebot3_obstacle_graph.png
+│   ├── turtlebot3_obstacle_jair_graph.png
+│   ├── turtlebot3_obstacle_jair.yaml
+│   └── turtlebot3_obstacle.yaml
+├── scripts
+│   ├── benchmark_aspic.py
+│   ├── benchmark_large.yaml
+│   ├── clean_cache.sh
+│   ├── generate_benchmark.py
+│   ├── __pycache__
+│   │   ├── benchmark_aspic.cpython-310.pyc
+│   │   ├── generate_benchmark.cpython-310.pyc
+│   │   ├── ros2_simulated_demo.cpython-310.pyc
+│   │   ├── validate_notebooks.cpython-310.pyc
+│   │   ├── validate_scenario.cpython-310.pyc
+│   │   └── verify_aspic_correspondence.cpython-310.pyc
+│   ├── regenerate_visualization_acceptance.py
+│   ├── release_code_hash.py
+│   ├── ros2_simulated_demo.py
+│   ├── validate_notebooks.py
+│   ├── validate_scenario.py
+│   └── verify_aspic_correspondence.py
+├── tests
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── reference_causation.cpython-310.pyc
+│   │   ├── reference_semantics.cpython-310.pyc
+│   │   ├── test_agrobot_yaml.cpython-310.pyc
+│   │   ├── test_agrobot_yaml.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_agrobot_yaml.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_arguments.cpython-310.pyc
+│   │   ├── test_aspic_arguments.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_arguments.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_attacks.cpython-310.pyc
+│   │   ├── test_aspic_attacks.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_attacks.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_backends.cpython-310.pyc
+│   │   ├── test_aspic_backends.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_backends.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_backends.cpython-310-pytest-9.2.0.pyc
+│   │   ├── test_aspic_certificates.cpython-310.pyc
+│   │   ├── test_aspic_certificates.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_certificates.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_cli.cpython-310.pyc
+│   │   ├── test_aspic_cli.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_cli.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_correspondence_exhaustive.cpython-310.pyc
+│   │   ├── test_aspic_correspondence_exhaustive.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_correspondence_exhaustive.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_explanations.cpython-310.pyc
+│   │   ├── test_aspic_explanations.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_explanations.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_explanation_verification.cpython-310.pyc
+│   │   ├── test_aspic_explanation_verification.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_explanation_verification.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_first_order.cpython-310.pyc
+│   │   ├── test_aspic_first_order.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_first_order.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_integration.cpython-310.pyc
+│   │   ├── test_aspic_integration.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_integration.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_integration_policies.cpython-310.pyc
+│   │   ├── test_aspic_integration_policies.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_integration_policies.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_language.cpython-310.pyc
+│   │   ├── test_aspic_language.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_language.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_literature.cpython-310.pyc
+│   │   ├── test_aspic_literature.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_literature.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_metamorphic.cpython-310.pyc
+│   │   ├── test_aspic_metamorphic.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_metamorphic.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_postulates.cpython-310.pyc
+│   │   ├── test_aspic_postulates.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_postulates.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_semantics.cpython-310.pyc
+│   │   ├── test_aspic_semantics.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_semantics.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_semantics_reference.cpython-310.pyc
+│   │   ├── test_aspic_semantics_reference.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_semantics_reference.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_aspic_transposition.cpython-310.pyc
+│   │   ├── test_aspic_transposition.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_aspic_transposition.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_causes.cpython-310.pyc
+│   │   ├── test_causal_causes.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_causes.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_certificates.cpython-310.pyc
+│   │   ├── test_causal_certificates.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_certificates.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_cli.cpython-310.pyc
+│   │   ├── test_causal_cli.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_cli.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_external.cpython-310.pyc
+│   │   ├── test_causal_external.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_external.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_external.cpython-310-pytest-9.2.0.pyc
+│   │   ├── test_causal_integration.cpython-310.pyc
+│   │   ├── test_causal_integration.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_integration.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_learning.cpython-310.pyc
+│   │   ├── test_causal_learning.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_learning.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_model.cpython-310.pyc
+│   │   ├── test_causal_model.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_model.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_probabilistic.cpython-310.pyc
+│   │   ├── test_causal_probabilistic.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_probabilistic.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_reference.cpython-310.pyc
+│   │   ├── test_causal_reference.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_reference.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_relational.cpython-310.pyc
+│   │   ├── test_causal_relational.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_relational.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_scenarios.cpython-310.pyc
+│   │   ├── test_causal_scenarios.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_scenarios.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_sensitivity.cpython-310.pyc
+│   │   ├── test_causal_sensitivity.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_sensitivity.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_temporal.cpython-310.pyc
+│   │   ├── test_causal_temporal.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_temporal.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_causal_verification.cpython-310.pyc
+│   │   ├── test_causal_verification.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_causal_verification.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_cli_main.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_cli_main.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_conflicts.cpython-310.pyc
+│   │   ├── test_conflicts.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_conflicts.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_constitutive_acyclicity.cpython-310.pyc
+│   │   ├── test_constitutive_acyclicity.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_constitutive_acyclicity.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_counterfactual_coordination.cpython-310.pyc
+│   │   ├── test_counterfactual_coordination.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_counterfactual_coordination.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_counterfactual_query_interface.cpython-310.pyc
+│   │   ├── test_counterfactual_query_interface.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_counterfactual_query_interface.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_decision.cpython-310.pyc
+│   │   ├── test_decision.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_decision.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_decision_replay.cpython-310.pyc
+│   │   ├── test_decision_replay.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_decision_replay.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_end_to_end_scenarios.cpython-310.pyc
+│   │   ├── test_end_to_end_scenarios.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_end_to_end_scenarios.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_engine_arguments.cpython-310.pyc
+│   │   ├── test_engine_arguments.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_engine_arguments.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_evaluation_harness.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_evaluation_harness.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_explain.cpython-310.pyc
+│   │   ├── test_explain.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_explain.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_explanation_schema.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_explanation_schema.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_generate_arguments.cpython-310.pyc
+│   │   ├── test_generate_arguments.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_generate_arguments.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_head_collapse.cpython-310.pyc
+│   │   ├── test_head_collapse.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_head_collapse.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_loader.cpython-310.pyc
+│   │   ├── test_loader.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_loader.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_multiple_facts_scenario.cpython-310.pyc
+│   │   ├── test_multiple_facts_scenario.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_multiple_facts_scenario.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_naive_semantics.cpython-310.pyc
+│   │   ├── test_naive_semantics.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_naive_semantics.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_ivb_regressions.cpython-310.pyc
+│   │   ├── test_phase_ivb_regressions.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_ivb_regressions.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_ivb_review_regressions.cpython-310.pyc
+│   │   ├── test_phase_ivb_review_regressions.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_ivb_review_regressions.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vib_adapter.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vib_adapter.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vib_certificate_robustness.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vib_certificate_robustness.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vib_decision.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vib_decision.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vib_observation.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vib_observation.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vib_reasoning.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vib_reasoning.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vib_version.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vib_version.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vi.cpython-310.pyc
+│   │   ├── test_phase_vi.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_phase_vi.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vii_argumentation_modes.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vii_normative_taxonomy.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vii_policy_comparison.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vii_vib18_vib19.cpython-310.pyc
+│   │   ├── test_phase_vii_vib18_vib19.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_phase_vii_visualization.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_priority_semantics.cpython-310.pyc
+│   │   ├── test_priority_semantics.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_priority_semantics.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_ros2_adapter.cpython-310.pyc
+│   │   ├── test_ros2_adapter.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_ros2_adapter.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_scenario_reports.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_scenario_reports.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_scenario_schema.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_scenario_schema.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_semantic_differences.cpython-310.pyc
+│   │   ├── test_semantic_differences.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_semantic_differences.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_semantics.cpython-310.pyc
+│   │   ├── test_semantics.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_semantics.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_semantic_table.cpython-310.pyc
+│   │   ├── test_semantic_table.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_semantic_table.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_tui_aspic_causal.cpython-310.pyc
+│   │   ├── test_tui_aspic_causal.cpython-310-pytest-6.2.5.pyc
+│   │   ├── test_tui_aspic_causal.cpython-310-pytest-9.0.2.pyc
+│   │   ├── test_visualization_graph.cpython-310-pytest-6.2.5.pyc
+│   │   └── test_visualization_graph.cpython-310-pytest-9.0.2.pyc
+│   ├── reference_causation.py
+│   ├── reference_semantics.py
+│   ├── test_agrobot_yaml.py
+│   ├── test_aspic_arguments.py
+│   ├── test_aspic_attacks.py
+│   ├── test_aspic_backends.py
+│   ├── test_aspic_certificates.py
+│   ├── test_aspic_cli.py
+│   ├── test_aspic_correspondence_exhaustive.py
+│   ├── test_aspic_explanations.py
+│   ├── test_aspic_explanation_verification.py
+│   ├── test_aspic_first_order.py
+│   ├── test_aspic_integration_policies.py
+│   ├── test_aspic_integration.py
+│   ├── test_aspic_language.py
+│   ├── test_aspic_literature.py
+│   ├── test_aspic_metamorphic.py
+│   ├── test_aspic_postulates.py
+│   ├── test_aspic_semantics.py
+│   ├── test_aspic_semantics_reference.py
+│   ├── test_aspic_transposition.py
+│   ├── test_causal_causes.py
+│   ├── test_causal_certificates.py
+│   ├── test_causal_cli.py
+│   ├── test_causal_external.py
+│   ├── test_causal_integration.py
+│   ├── test_causal_learning.py
+│   ├── test_causal_model.py
+│   ├── test_causal_probabilistic.py
+│   ├── test_causal_reference.py
+│   ├── test_causal_relational.py
+│   ├── test_causal_scenarios.py
+│   ├── test_causal_sensitivity.py
+│   ├── test_causal_temporal.py
+│   ├── test_causal_verification.py
+│   ├── test_cli_main.py
+│   ├── test_conflicts.py
+│   ├── test_constitutive_acyclicity.py
+│   ├── test_counterfactual_coordination.py
+│   ├── test_counterfactual_query_interface.py
+│   ├── test_decision.py
+│   ├── test_decision_replay.py
+│   ├── test_end_to_end_scenarios.py
+│   ├── test_engine_arguments.py
+│   ├── test_evaluation_harness.py
+│   ├── test_explain.py
+│   ├── test_explanation_schema.py
+│   ├── test_generate_arguments.py
+│   ├── test_head_collapse.py
+│   ├── test_loader.py
+│   ├── test_multiple_facts_scenario.py
+│   ├── test_naive_semantics.py
+│   ├── test_phase_ivb_regressions.py
+│   ├── test_phase_ivb_review_regressions.py
+│   ├── test_phase_vib_adapter.py
+│   ├── test_phase_vib_certificate_robustness.py
+│   ├── test_phase_vib_decision.py
+│   ├── test_phase_vib_observation.py
+│   ├── test_phase_vib_reasoning.py
+│   ├── test_phase_vib_version.py
+│   ├── test_phase_vii_argumentation_modes.py
+│   ├── test_phase_vii_normative_taxonomy.py
+│   ├── test_phase_vii_policy_comparison.py
+│   ├── test_phase_vii_vib18_vib19.py
+│   ├── test_phase_vii_visualization.py
+│   ├── test_phase_vi.py
+│   ├── test_priority_semantics.py
+│   ├── test_ros2_adapter.py
+│   ├── test_scenario_reports.py
+│   ├── test_scenario_schema.py
+│   ├── test_semantic_differences.py
+│   ├── test_semantics.py
+│   ├── test_semantic_table.py
+│   ├── test_tui_aspic_causal.py
+│   └── test_visualization_graph.py
+├── tui
+│   ├── app
+│   │   ├── app.py
+│   │   ├── aspic_causal_panels.py
+│   │   ├── aspic_causal_render.py
+│   │   ├── controller.py
+│   │   ├── dung_ascii.py
+│   │   ├── dung_storyboard.py
+│   │   ├── graph_panel.py
+│   │   ├── __init__.py
+│   │   ├── jiminy_ui.tcss
+│   │   ├── messages.py
+│   │   ├── panels.py
+│   │   ├── __pycache__
+│   │   │   ├── app.cpython-310.pyc
+│   │   │   ├── aspic_causal_panels.cpython-310.pyc
+│   │   │   ├── aspic_causal_render.cpython-310.pyc
+│   │   │   ├── controller.cpython-310.pyc
+│   │   │   ├── dung_ascii.cpython-310.pyc
+│   │   │   ├── dung_storyboard.cpython-310.pyc
+│   │   │   ├── graph_panel.cpython-310.pyc
+│   │   │   ├── __init__.cpython-310.pyc
+│   │   │   ├── messages.cpython-310.pyc
+│   │   │   ├── panels.cpython-310.pyc
+│   │   │   └── results_panel.cpython-310.pyc
+│   │   └── results_panel.py
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   └── run_tui.cpython-310.pyc
+│   └── run_tui.py
+└── WIKI.md
+
+161 directories, 2394 files

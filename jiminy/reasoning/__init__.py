@@ -12,6 +12,12 @@ from .budgets import (
     ReasoningBudget,
     ReasoningStatus,
 )
+from .argumentation import (
+    ArgumentationMode,
+    build_argumentation_record,
+    candidate_statuses,
+    normalize_mode,
+)
 from .coordinator import (
     DEEP_STAGES,
     DeepReasoningResult,
@@ -19,14 +25,26 @@ from .coordinator import (
     ReasoningCoordinator,
     StageResult,
 )
+from .process_isolation import (
+    ProcessIsolationError,
+    ProcessTimeout,
+    run_in_process,
+)
 
 __all__ = [
+    "ArgumentationMode",
     "BudgetExceeded",
     "DEEP_STAGES",
     "DeepReasoningResult",
     "FastReasoningResult",
+    "ProcessIsolationError",
+    "ProcessTimeout",
     "ReasoningBudget",
     "ReasoningCoordinator",
     "ReasoningStatus",
     "StageResult",
+    "build_argumentation_record",
+    "candidate_statuses",
+    "normalize_mode",
+    "run_in_process",
 ]

@@ -1,0 +1,15 @@
+# Standalone JIMINY Python core (no ROS 2 dependency).
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY pyproject.toml README.md requirements.txt ./
+COPY jiminy ./jiminy
+COPY cli ./cli
+COPY tui ./tui
+COPY tests ./tests
+
+RUN pip install --no-cache-dir -e . \
+    && pip install --no-cache-dir pytest pyyaml numpy
+
+CMD ["python", "-m", "pytest", "-q", "tests/test_decision.py", "tests/test_phase_vii_argumentation_modes.py"]

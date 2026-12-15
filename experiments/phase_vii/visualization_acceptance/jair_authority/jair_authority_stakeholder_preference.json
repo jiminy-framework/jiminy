@@ -1,0 +1,129 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Household",
+      "target": "norm:r2"
+    },
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Law",
+      "target": "norm:c1"
+    },
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Law",
+      "target": "norm:r1"
+    },
+    {
+      "attributes": {},
+      "edge_type": "stakeholder_ownership",
+      "label": "",
+      "source": "stakeholder:Manuf",
+      "target": "norm:r3"
+    }
+  ],
+  "graph_id": "stakeholder_preference",
+  "metadata": {
+    "priority_ordering": [],
+    "priority_provenance": {
+      "authority_available": true,
+      "head_priorities_available": false,
+      "unavailable_priority_nodes": [
+        "norm:c1",
+        "norm:r1",
+        "norm:r2",
+        "norm:r3"
+      ]
+    },
+    "priority_semantics": "head priorities are conclusion priorities; stakeholder authority is a separate quantity shown on stakeholder nodes"
+  },
+  "nodes": [
+    {
+      "attributes": {
+        "head": "i_risk",
+        "priority": "UNAVAILABLE",
+        "priority_source": "UNAVAILABLE",
+        "stakeholder": "Law",
+        "tau": "c"
+      },
+      "label": "c1",
+      "node_id": "norm:c1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "head": "d_disclose",
+        "priority": "UNAVAILABLE",
+        "priority_source": "UNAVAILABLE",
+        "stakeholder": "Law",
+        "tau": "r"
+      },
+      "label": "r1",
+      "node_id": "norm:r1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "head": "d_quiet",
+        "priority": "UNAVAILABLE",
+        "priority_source": "UNAVAILABLE",
+        "stakeholder": "Household",
+        "tau": "r"
+      },
+      "label": "r2",
+      "node_id": "norm:r2",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "head": "p_monitor",
+        "priority": "UNAVAILABLE",
+        "priority_source": "UNAVAILABLE",
+        "stakeholder": "Manuf",
+        "tau": "p"
+      },
+      "label": "r3",
+      "node_id": "norm:r3",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "authority": 10
+      },
+      "label": "Household",
+      "node_id": "stakeholder:Household",
+      "node_type": "stakeholder",
+      "status": null
+    },
+    {
+      "attributes": {
+        "authority": 5
+      },
+      "label": "Law",
+      "node_id": "stakeholder:Law",
+      "node_type": "stakeholder",
+      "status": null
+    },
+    {
+      "attributes": {
+        "authority": 1
+      },
+      "label": "Manuf",
+      "node_id": "stakeholder:Manuf",
+      "node_type": "stakeholder",
+      "status": null
+    }
+  ],
+  "view": "stakeholder_preference"
+}

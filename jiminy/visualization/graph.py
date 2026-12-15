@@ -139,6 +139,111 @@ def edge_style(edge_type: EdgeType) -> Dict[str, str]:
 
 
 # ---------------------------------------------------------------------------
+# Themes
+# ---------------------------------------------------------------------------
+
+
+class VisualizationTheme(str, Enum):
+    """Named, documented rendering themes for the unified engine."""
+
+    SCIENTIFIC = "scientific"
+    PRESENTATION = "presentation"
+    COMPACT = "compact"
+    DEBUG = "debug"
+    ACCESSIBLE = "accessible"
+    LEGACY = "legacy"
+
+
+# Colour-blind-safe palette (Okabe-Ito).  Colour is redundant with shape,
+# line style and label, so the graphs remain readable without colour.
+_ACCESSIBLE_NODE_COLORS: Dict[NodeType, str] = {
+    NodeType.OBSERVATION: "#56B4E9",
+    NodeType.FACT: "#009E73",
+    NodeType.NORM: "#CC79A7",
+    NodeType.OBLIGATION: "#D55E00",
+    NodeType.PERMISSION: "#009E73",
+    NodeType.PROHIBITION: "#D55E00",
+    NodeType.ARGUMENT: "#E69F00",
+    NodeType.STAKEHOLDER: "#999999",
+    NodeType.CAUSAL_VARIABLE: "#0072B2",
+    NodeType.CANDIDATE_ACTION: "#999999",
+    NodeType.SELECTED_ACTION: "#009E73",
+    NodeType.OUTCOME: "#F0E442",
+    NodeType.EVIDENCE: "#56B4E9",
+    NodeType.CERTIFICATE: "#E69F00",
+}
+
+_ACCESSIBLE_EDGE_COLORS: Dict[EdgeType, str] = {
+    EdgeType.LOGICAL_DERIVATION: "#009E73",
+    EdgeType.ARGUMENTATIVE_SUPPORT: "#0072B2",
+    EdgeType.ATTACK: "#D55E00",
+    EdgeType.DEFEAT: "#D55E00",
+    EdgeType.PREFERENCE: "#CC79A7",
+    EdgeType.NORM_APPLICABILITY: "#999999",
+    EdgeType.STAKEHOLDER_OWNERSHIP: "#CC79A7",
+    EdgeType.CAUSAL_DEPENDENCY: "#0072B2",
+    EdgeType.INTERVENTION: "#E69F00",
+    EdgeType.DECISION_JUSTIFICATION: "#009E73",
+    EdgeType.PROVENANCE: "#999999",
+}
+
+
+@dataclass(frozen=True)
+class ThemeProfile:
+    """Rendering parameters for a theme.
+
+    ``fontsize`` is ``None`` for the default (scientific/legacy) profile so the
+    historical DOT output is byte-for-byte preserved.  ``legend_detail`` is
+    ``"full"``, ``"compact"`` or ``"none"``.
+    """
+
+    name: str
+    fontname: str = "Helvetica"
+    fontsize: Optional[int] = None
+    rankdir: str = "LR"
+    legend_detail: str = "full"
+    show_attributes: bool = False
+    node_colors: Dict[NodeType, str] = field(default_factory=dict)
+    edge_colors: Dict[EdgeType, str] = field(default_factory=dict)
+
+
+def theme_profile(theme: Any = None) -> ThemeProfile:
+    """Return the profile for ``theme`` (``None`` means scientific)."""
+    if theme is None:
+        value = VisualizationTheme.SCIENTIFIC.value
+    elif isinstance(theme, VisualizationTheme):
+        value = theme.value
+    else:
+        value = str(theme).lower()
+    if value == VisualizationTheme.SCIENTIFIC.value:
+        return ThemeProfile(name=value)
+    if value == VisualizationTheme.LEGACY.value:
+        return ThemeProfile(name=value)
+    if value == VisualizationTheme.PRESENTATION.value:
+        return ThemeProfile(
+            name=value, fontsize=18, legend_detail="compact"
+        )
+    if value == VisualizationTheme.COMPACT.value:
+        return ThemeProfile(name=value, fontsize=9, legend_detail="compact")
+    if value == VisualizationTheme.DEBUG.value:
+        return ThemeProfile(
+            name=value, fontsize=10, legend_detail="full", show_attributes=True
+        )
+    if value == VisualizationTheme.ACCESSIBLE.value:
+        return ThemeProfile(
+            name=value,
+            fontsize=12,
+            legend_detail="full",
+            node_colors=dict(_ACCESSIBLE_NODE_COLORS),
+            edge_colors=dict(_ACCESSIBLE_EDGE_COLORS),
+        )
+    raise VisualizationError(
+        f"unknown visualization theme {theme!r}; supported: "
+        + ", ".join(theme.value for theme in VisualizationTheme)
+    )
+
+
+# ---------------------------------------------------------------------------
 # Intermediate representation
 # ---------------------------------------------------------------------------
 
@@ -360,22 +465,30 @@ class ReasoningGraph:
         }
 
     # -- DOT --------------------------------------------------------------
-    def to_dot(self) -> str:
+    def to_dot(self, theme: Any = None) -> str:
+        profile = theme_profile(theme)
         lines: List[str] = [
             f'digraph "{_dot_escape(self.graph_id)}" {{',
-            "  rankdir=LR;",
-            '  node [fontname="Helvetica"];',
-            '  edge [fontname="Helvetica"];',
+            f"  rankdir={profile.rankdir};",
         ]
+        font_attributes = f'fontname="{profile.fontname}"'
+        if profile.fontsize is not None:
+            font_attributes += f', fontsize="{profile.fontsize}"'
+        lines.append(f"  node [{font_attributes}];")
+        lines.append(f"  edge [{font_attributes}];")
         for node in self.sorted_nodes():
             style = node_style(node.node_type, node.status)
+            color = profile.node_colors.get(node.node_type, style["color"])
             label = f"{style['prefix']}: {node.label}"
             if node.status is not None:
                 label += f"\n[{style['status']}]"
+            if profile.show_attributes and node.attributes:
+                for key in sorted(node.attributes):
+                    label += f"\n{key}={node.attributes[key]}"
             attributes = [
                 f'label="{_dot_escape(label)}"',
                 f'shape={style["shape"]}',
-                f'color="{style["color"]}"',
+                f'color="{color}"',
                 f'style="{style["style"]}"',
             ]
             if "penwidth" in style:
@@ -385,10 +498,11 @@ class ReasoningGraph:
             )
         for edge in self.sorted_edges():
             style = edge_style(edge.edge_type)
+            color = profile.edge_colors.get(edge.edge_type, style["color"])
             label = edge.label or style["label"]
             attributes = [
                 f'label="{_dot_escape(label)}"',
-                f'color="{style["color"]}"',
+                f'color="{color}"',
                 f'style="{style["style"]}"',
             ]
             if "penwidth" in style:
@@ -398,15 +512,21 @@ class ReasoningGraph:
                 f'"{_dot_escape(edge.target)}" [{", ".join(attributes)}];'
             )
         legend = self.legend()
+        if profile.legend_detail == "none":
+            lines.append("}")
+            return "\n".join(lines) + "\n"
         if legend["nodes"] or legend["edges"] or legend["statuses"]:
             lines.append('  subgraph cluster_legend {')
             lines.append('    label="Legend";')
             lines.append('    style="rounded";')
             lines.append('    color="gray";')
             for index, entry in enumerate(legend["nodes"]):
+                color = profile.node_colors.get(
+                    NodeType(entry["element"]), entry["color"]
+                )
                 lines.append(
                     f'    "legend_node_{index}" [label="{_dot_escape(entry["prefix"] + ": " + entry["element"])}", '
-                    f'shape={entry["shape"]}, color="{entry["color"]}", '
+                    f'shape={entry["shape"]}, color="{color}", '
                     f'style="{entry["style"]}"];'
                 )
             for index, entry in enumerate(legend["edges"]):
@@ -414,11 +534,12 @@ class ReasoningGraph:
                     f'    "legend_edge_{index}" [label="{_dot_escape(entry["label"])}", '
                     f'shape=plaintext];'
                 )
-            for index, entry in enumerate(legend["statuses"]):
-                lines.append(
-                    f'    "legend_status_{index}" [label="{_dot_escape(entry["marker"])}", '
-                    f'shape=plaintext];'
-                )
+            if profile.legend_detail == "full":
+                for index, entry in enumerate(legend["statuses"]):
+                    lines.append(
+                        f'    "legend_status_{index}" [label="{_dot_escape(entry["marker"])}", '
+                        f'shape=plaintext];'
+                    )
             lines.append("  }")
         lines.append("}")
         return "\n".join(lines) + "\n"
@@ -484,10 +605,11 @@ def render_graph(
     graph: ReasoningGraph,
     path: Union[str, Path],
     format: str = "svg",
+    theme: Any = None,
 ) -> Path:
-    """Render ``graph`` to ``path`` using the requested backend.
+    """Render ``graph`` to ``path`` using the requested backend and theme.
 
-    DOT, JSON and Mermaid are always available.  SVG and PNG require the
+    DOT, JSON and Mermaid are always available.  SVG, PNG and PDF require the
     Graphviz ``dot`` binary; when it is absent a clear
     :class:`BackendUnavailable` error is raised.  The optional Python
     ``graphviz`` package is not required.
@@ -499,7 +621,7 @@ def render_graph(
     destination.parent.mkdir(parents=True, exist_ok=True)
     fmt = format.lower()
     if fmt == "dot":
-        destination.write_text(graph.to_dot(), encoding="utf-8")
+        destination.write_text(graph.to_dot(theme), encoding="utf-8")
         return destination
     if fmt == "json":
         destination.write_text(graph.to_json(indent=2), encoding="utf-8")
@@ -507,18 +629,18 @@ def render_graph(
     if fmt in {"mermaid", "mmd"}:
         destination.write_text(graph.to_mermaid(), encoding="utf-8")
         return destination
-    if fmt in {"svg", "png"}:
+    if fmt in {"svg", "png", "pdf"}:
         binary = shutil.which("dot")
         if binary is None:
             raise BackendUnavailable(
                 "Graphviz 'dot' binary is not available; install graphviz to "
-                "render SVG or PNG. DOT, JSON and Mermaid output remain "
+                "render SVG, PNG or PDF. DOT, JSON and Mermaid output remain "
                 "available without it."
             )
         try:
             subprocess.run(
                 [binary, f"-T{fmt}", "-o", str(destination)],
-                input=graph.to_dot().encode("utf-8"),
+                input=graph.to_dot(theme).encode("utf-8"),
                 check=True,
                 capture_output=True,
             )
@@ -527,5 +649,5 @@ def render_graph(
         return destination
     raise VisualizationError(
         f"unsupported render format {format!r}; supported: dot, json, mermaid, "
-        "svg, png"
+        "svg, png, pdf"
     )

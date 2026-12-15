@@ -1,0 +1,21 @@
+{
+  "graphviz_python": "0.21",
+  "machine": "x86_64",
+  "matplotlib": "3.10.8",
+  "notes": [
+    "ROS 2 Humble verified natively; ROS 2 Jazzy verified in a Docker container.",
+    "Python 3.10.12 used for the full core suite; Python 3.12.3 exercised via the Jazzy container for core install and ROS tests.",
+    "Full core suite on Python 3.9/3.11/3.12 not run."
+  ],
+  "numpy": "2.2.6",
+  "package_version": "0.3.1",
+  "phase": "VII",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "processor_count": 12,
+  "pytest": "9.0.2",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "python_executable": "/home/odiseo/Projects/jiminyFramework/src/jiminy/.venv/bin/python",
+  "ros_distro_available": "humble (native)",
+  "ros_jazzy": "verified in container: ros:jazzy-ros-base, Python 3.12.3",
+  "ros_target": "jazzy (not verified)"
+}

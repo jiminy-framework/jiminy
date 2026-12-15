@@ -103,19 +103,19 @@ Phase VI-C.1 extends that layer with a scenario gallery under
 It contains eleven primary notebooks built from the original YAML sources, four
 extension notebooks and a cross-scenario comparison.  The original YAML files
 are preserved; derived scenarios and semantic defects are documented in
-[`docs/SCENARIO_SOURCE_AUDIT.md`](docs/SCENARIO_SOURCE_AUDIT.md).
+[`docs/reports/phase_vi/SCENARIO_SOURCE_AUDIT.md`](docs/reports/phase_vi/SCENARIO_SOURCE_AUDIT.md).
 
 Start here:
 
 - [`notebooks/README.md`](notebooks/README.md) — layout, learning paths and quick start.
-- [`JIMINY_NOTEBOOK_CATALOG.md`](JIMINY_NOTEBOOK_CATALOG.md) — notebook index and prerequisites.
-- [`JIMINY_DEMONSTRATION_GUIDE.md`](JIMINY_DEMONSTRATION_GUIDE.md) — setup, validation and reproduction.
-- [`JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](JIMINY_NOTEBOOK_VALIDATION_REPORT.md) — execution evidence.
-- [`docs/JIMINY_CONTRIBUTION_MATRIX.md`](docs/JIMINY_CONTRIBUTION_MATRIX.md) — contribution and non-substitutability map.
-- [`JIMINY_SCENARIO_CATALOG.md`](JIMINY_SCENARIO_CATALOG.md) — Phase VI-C.1 scenario catalog.
-- [`JIMINY_SCENARIO_VALIDATION_REPORT.md`](JIMINY_SCENARIO_VALIDATION_REPORT.md) — scenario-gallery execution evidence.
-- [`JIMINY_SCENARIO_COVERAGE_MATRIX.md`](JIMINY_SCENARIO_COVERAGE_MATRIX.md) — capability-to-scenario coverage.
-- [`JIMINY_PHASE_VIC1_REPORT.md`](JIMINY_PHASE_VIC1_REPORT.md) — Phase VI-C.1 report.
+- [`docs/reports/JIMINY_NOTEBOOK_CATALOG.md`](docs/reports/JIMINY_NOTEBOOK_CATALOG.md) — notebook index and prerequisites.
+- [`docs/user_guide/JIMINY_DEMONSTRATION_GUIDE.md`](docs/user_guide/JIMINY_DEMONSTRATION_GUIDE.md) — setup, validation and reproduction.
+- [`docs/reports/JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](docs/reports/JIMINY_NOTEBOOK_VALIDATION_REPORT.md) — execution evidence.
+- [`docs/project/JIMINY_CONTRIBUTION_MATRIX.md`](docs/project/JIMINY_CONTRIBUTION_MATRIX.md) — contribution and non-substitutability map.
+- [`docs/reports/JIMINY_SCENARIO_CATALOG.md`](docs/reports/JIMINY_SCENARIO_CATALOG.md) — Phase VI-C.1 scenario catalog.
+- [`docs/reports/JIMINY_SCENARIO_VALIDATION_REPORT.md`](docs/reports/JIMINY_SCENARIO_VALIDATION_REPORT.md) — scenario-gallery execution evidence.
+- [`docs/reports/JIMINY_SCENARIO_COVERAGE_MATRIX.md`](docs/reports/JIMINY_SCENARIO_COVERAGE_MATRIX.md) — capability-to-scenario coverage.
+- [`docs/reports/phase_vic1/JIMINY_PHASE_VIC1_REPORT.md`](docs/reports/phase_vic1/JIMINY_PHASE_VIC1_REPORT.md) — Phase VI-C.1 report.
 
 Run a notebook validation tier:
 
@@ -161,9 +161,9 @@ follows the core definitions of Modgil & Prakken (2014) and provides:
 - textual TUI panels for inspecting ASPIC+ results;
 - a CLI (`python -m cli.aspic_cli`), packaging metadata and CI.
 
-See [`docs/ASPIC_PLUS.md`](docs/ASPIC_PLUS.md) for the formal variant, API,
+See [`docs/theory/aspic/ASPIC_PLUS.md`](docs/theory/aspic/ASPIC_PLUS.md) for the formal variant, API,
 complete example, limitations and validation commands, and
-[`docs/JIMINY_ASPIC_RELATIONSHIP.md`](docs/JIMINY_ASPIC_RELATIONSHIP.md) for the
+[`docs/theory/aspic/JIMINY_ASPIC_RELATIONSHIP.md`](docs/theory/aspic/JIMINY_ASPIC_RELATIONSHIP.md) for the
 formal mapping analysis.
 
 Quick example:
@@ -228,9 +228,9 @@ deterministic acyclic structural causal models (SCMs):
 - an isolated first-order/relational layer grounded to finite SCMs;
 - JSON/DOT serialization and a CLI (`python -m cli.causal_cli`).
 
-See [`docs/CAUSAL_REASONING.md`](docs/CAUSAL_REASONING.md),
-[`docs/ASPIC_CAUSAL_INTEGRATION.md`](docs/ASPIC_CAUSAL_INTEGRATION.md) and
-[`docs/ACCOUNTABILITY_MODEL.md`](docs/ACCOUNTABILITY_MODEL.md).
+See [`docs/theory/causal/CAUSAL_REASONING.md`](docs/theory/causal/CAUSAL_REASONING.md),
+[`docs/theory/integration/ASPIC_CAUSAL_INTEGRATION.md`](docs/theory/integration/ASPIC_CAUSAL_INTEGRATION.md) and
+[`docs/capabilities/accountability/ACCOUNTABILITY_MODEL.md`](docs/capabilities/accountability/ACCOUNTABILITY_MODEL.md).
 
 Quick example:
 

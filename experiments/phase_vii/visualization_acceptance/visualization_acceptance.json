@@ -1,0 +1,185 @@
+{
+  "examples": {
+    "jair_authority": {
+      "accepted_heads": [
+        "d_disclose",
+        "d_quiet",
+        "i_risk",
+        "p_monitor"
+      ],
+      "base_authority": {
+        "Household": 2,
+        "Law": 5,
+        "Manuf": 1
+      },
+      "context": [
+        "w1",
+        "w2"
+      ],
+      "effective_authority": {
+        "Household": 10,
+        "Law": 5,
+        "Manuf": 1
+      },
+      "files": {
+        "stakeholder_preference": {
+          "dot": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_stakeholder_preference.dot",
+          "json": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_stakeholder_preference.json",
+          "png": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_stakeholder_preference.png",
+          "svg": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_stakeholder_preference.svg"
+        },
+        "unified_compact": {
+          "dot": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_compact.dot",
+          "png": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_compact.png",
+          "svg": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_compact.svg"
+        },
+        "unified_scientific": {
+          "dot": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_scientific.dot",
+          "json": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_scientific.json",
+          "pdf": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_scientific.pdf",
+          "png": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_scientific.png",
+          "svg": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_unified_scientific.svg"
+        }
+      },
+      "head_priorities": {},
+      "institutional": [
+        "i_risk",
+        "w1",
+        "w2"
+      ],
+      "legacy_p_labels": {
+        "d_disclose": 0,
+        "d_quiet": 0,
+        "i_risk": 0,
+        "p_monitor": 0
+      },
+      "legacy_p_labels_are_defaults": true,
+      "legacy_png": "experiments/phase_vii/visualization_acceptance/jair_authority/jair_authority_legacy_priority.png",
+      "legacy_png_nonempty": true,
+      "obligations": [
+        "d_quiet"
+      ],
+      "permissions": [
+        "p_monitor"
+      ],
+      "priority_ordering": [],
+      "priority_provenance": {
+        "authority_available": true,
+        "head_priorities_available": false,
+        "unavailable_priority_nodes": [
+          "norm:c1",
+          "norm:r1",
+          "norm:r2",
+          "norm:r3"
+        ]
+      },
+      "rejected_heads": [],
+      "scenario": "/home/odiseo/Projects/jiminyFramework/src/jiminy/scenarios/jair_authority.yaml",
+      "validation": {
+        "accepted_count": 4,
+        "argument_node_count": 4,
+        "label_mismatches": [],
+        "labels_match_reasoning_records": true,
+        "rejected_count": 0,
+        "status_mismatches": [],
+        "statuses_match_reasoning_records": true,
+        "unified_dot_contains_p0": false,
+        "valid": true,
+        "validation_issues": []
+      }
+    },
+    "jair_base": {
+      "accepted_heads": [
+        "d_collect_no_consent",
+        "d_compliant",
+        "d_gdpr",
+        "d_protect_privacy",
+        "d_report",
+        "i_collects_data",
+        "i_privacy_context",
+        "i_registered",
+        "i_threat"
+      ],
+      "base_authority": {
+        "Household": 1,
+        "Law": 1,
+        "Manuf": 1
+      },
+      "context": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ],
+      "effective_authority": {
+        "Household": 1,
+        "Law": 5,
+        "Manuf": 1
+      },
+      "files": {
+        "unified_compact": {
+          "dot": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_compact.dot",
+          "png": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_compact.png",
+          "svg": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_compact.svg"
+        },
+        "unified_scientific": {
+          "dot": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_scientific.dot",
+          "json": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_scientific.json",
+          "pdf": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_scientific.pdf",
+          "png": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_scientific.png",
+          "svg": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_unified_scientific.svg"
+        }
+      },
+      "head_priorities": {},
+      "institutional": [
+        "i_collects_data",
+        "i_privacy_context",
+        "i_registered",
+        "i_threat",
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ],
+      "legacy_p_labels": {
+        "d_collect_no_consent": 0,
+        "d_compliant": 0,
+        "d_gdpr": 0,
+        "d_protect_privacy": 0,
+        "d_report": 0,
+        "i_collects_data": 0,
+        "i_privacy_context": 0,
+        "i_registered": 0,
+        "i_threat": 0
+      },
+      "legacy_p_labels_are_defaults": true,
+      "legacy_png": "experiments/phase_vii/visualization_acceptance/jair_base/jair_base_legacy_jair.png",
+      "legacy_png_nonempty": true,
+      "obligations": [
+        "d_compliant",
+        "d_report"
+      ],
+      "permissions": [
+        "d_collect_no_consent"
+      ],
+      "rejected_heads": [],
+      "scenario": "/home/odiseo/Projects/jiminyFramework/src/jiminy/scenarios/jair_base.yaml",
+      "validation": {
+        "accepted_count": 9,
+        "argument_node_count": 9,
+        "label_mismatches": [],
+        "labels_match_reasoning_records": true,
+        "rejected_count": 0,
+        "status_mismatches": [],
+        "statuses_match_reasoning_records": true,
+        "unified_dot_contains_p0": false,
+        "valid": true,
+        "validation_issues": []
+      }
+    }
+  },
+  "files": {
+    "comparison_markdown": "experiments/phase_vii/visualization_acceptance/visualization_acceptance.md",
+    "summary_json": "experiments/phase_vii/visualization_acceptance/visualization_acceptance.json"
+  }
+}

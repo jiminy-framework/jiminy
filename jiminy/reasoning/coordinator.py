@@ -57,12 +57,19 @@ from ..decision import (
     DecisionEngine,
     build_candidate_evaluation,
 )
+from ..decision.evaluation import ARGUMENT_REJECTED
 from ..engine import Jiminy
 from ..explanation import (
     assess_completeness,
     build_causal_explanation,
     build_decision_explanation,
     verify_explanation_record,
+)
+from .argumentation import (
+    ArgumentationMode,
+    build_argumentation_record,
+    context_facts_for_argumentation,
+    normalize_mode,
 )
 from .budgets import BudgetExceeded, ReasoningBudget, ReasoningStatus
 
@@ -99,6 +106,7 @@ class FastReasoningResult:
     observation_quality: Dict[str, str]
     possible_worlds: Optional[Dict[str, Any]] = None
     explanation: Optional[Any] = None
+    argumentation: Optional[Dict[str, Any]] = None
     budget: Dict[str, Any] = field(default_factory=dict)
     errors: List[str] = field(default_factory=list)
 
@@ -112,6 +120,7 @@ class FastReasoningResult:
             "observation_quality": dict(self.observation_quality),
             "possible_worlds": self.possible_worlds,
             "explanation": self.explanation,
+            "argumentation": self.argumentation,
             "budget": dict(self.budget),
             "errors": list(self.errors),
         }
@@ -169,9 +178,16 @@ class ReasoningCoordinator:
         budget: Optional[ReasoningBudget] = None,
         stakeholder_authority: Optional[Mapping[str, float]] = None,
         risk: Optional[Mapping[str, float]] = None,
+        *,
+        argumentation_mode: Any = ArgumentationMode.OFF,
+        argumentation_semantics: str = "grounded",
+        argumentation_preference_mode: str = "stakeholder",
     ) -> None:
         self.scenario = scenario
         self.budget = budget or ReasoningBudget()
+        self.argumentation_mode = normalize_mode(argumentation_mode)
+        self.argumentation_semantics = argumentation_semantics
+        self.argumentation_preference_mode = argumentation_preference_mode
         self.stakeholder_authority = dict(
             stakeholder_authority
             if stakeholder_authority is not None
@@ -263,6 +279,92 @@ class ReasoningCoordinator:
             outcome_orientation,
         )
 
+    def _argumentation(
+        self,
+        known_values: Mapping[str, Any],
+        stages: Dict[str, StageResult],
+        *,
+        complete_context: bool,
+    ) -> Tuple[
+        Optional[Dict[str, Any]],
+        Optional[Dict[str, str]],
+        List[str],
+        bool,
+    ]:
+        """Run the configured ASPIC+ integration stage.
+
+        Returns ``(record, argumentative_status, rejected_ids, failed)``.
+        ``failed`` is True when the stage could not be evaluated; callers decide
+        whether that makes the overall reasoning partial.
+        """
+        if self.argumentation_mode is ArgumentationMode.OFF:
+            return None, None, [], False
+        started = time.perf_counter()
+        try:
+            self.budget.check_deadline()
+            if complete_context:
+                world = self.scenario.model.evaluate(exogenous=known_values)
+                context_facts = context_facts_for_argumentation(
+                    self.scenario.model,
+                    world,
+                    self.scenario.candidate_actions,
+                )
+            else:
+                context_facts = [
+                    f"{variable}={value}"
+                    for variable, value in known_values.items()
+                ]
+            record = build_argumentation_record(
+                self._jim,
+                self.scenario.candidate_actions,
+                context_facts,
+                mode=self.argumentation_mode,
+                semantics=self.argumentation_semantics,
+                preference_mode=self.argumentation_preference_mode,
+                max_subsets=self.budget.max_search_states or 1_000_000,
+            )
+            stages["argumentation"] = StageResult(
+                name="argumentation",
+                status=ReasoningStatus.COMPLETE,
+                value=record,
+                elapsed_seconds=time.perf_counter() - started,
+                detail={
+                    "context_facts": list(context_facts),
+                    "complete_context": complete_context,
+                },
+            )
+            statuses = record["candidate_status"]
+            argumentative_status: Optional[Dict[str, str]] = None
+            rejected_ids: List[str] = []
+            if self.argumentation_mode in (
+                ArgumentationMode.DELIBERATIVE,
+                ArgumentationMode.RESTRICTIVE,
+            ):
+                argumentative_status = dict(statuses)
+            if self.argumentation_mode is ArgumentationMode.RESTRICTIVE:
+                rejected_ids = [
+                    action_id
+                    for action_id, status in statuses.items()
+                    if status == ARGUMENT_REJECTED
+                ]
+            return record, argumentative_status, rejected_ids, False
+        except BudgetExceeded as exc:
+            stages["argumentation"] = StageResult(
+                name="argumentation",
+                status=exc.status,
+                errors=[exc.reason],
+                elapsed_seconds=time.perf_counter() - started,
+            )
+            return None, None, [], True
+        except Exception as exc:  # noqa: BLE001 - report, do not hide
+            stages["argumentation"] = StageResult(
+                name="argumentation",
+                status=ReasoningStatus.FAILED,
+                errors=[f"{type(exc).__name__}: {exc}"],
+                elapsed_seconds=time.perf_counter() - started,
+            )
+            return None, None, [], True
+
     def _fast_complete(
         self,
         policy: str,
@@ -273,20 +375,45 @@ class ReasoningCoordinator:
         outcome_orientation: str,
     ) -> FastReasoningResult:
         errors: List[str] = []
+        baseline = self.scenario.model.evaluate(
+            exogenous=observations.known_values()
+        )
+        (
+            argumentation_record,
+            argumentative_status,
+            rejected_ids,
+            argumentation_failed,
+        ) = self._argumentation(
+            observations.known_values(), stages, complete_context=True
+        )
+        if argumentation_failed and self.argumentation_mode in (
+            ArgumentationMode.DELIBERATIVE,
+            ArgumentationMode.RESTRICTIVE,
+        ):
+            errors.append(
+                "argumentation stage failed; the decision was taken without "
+                "the configured argumentative integration"
+            )
+
         decision_started = time.perf_counter()
         try:
             self.budget.consume_interventions(
                 len(self.scenario.candidate_actions)
             )
+            hard_constraints = None
+            if rejected_ids:
+                rejected = frozenset(rejected_ids)
+                hard_constraints = (
+                    lambda candidate, result: candidate.action_id
+                    not in rejected
+                )
             engine = DecisionEngine(
                 self._jim,
                 self.scenario.model,
                 observations.known_values(),
                 stakeholder_authority=self.stakeholder_authority,
                 risk=self.risk,
-            )
-            baseline = self.scenario.model.evaluate(
-                exogenous=observations.known_values()
+                hard_constraints=hard_constraints,
             )
             decision = engine.decide(
                 list(self.scenario.candidate_actions),
@@ -294,6 +421,7 @@ class ReasoningCoordinator:
                 baseline_outcome=baseline[self.scenario.outcome_variable],
                 outcome_variable=self.scenario.outcome_variable,
                 outcome_orientation=outcome_orientation,
+                argumentative_status=argumentative_status,
             )
             stages["decision"] = StageResult(
                 name="decision",
@@ -312,6 +440,7 @@ class ReasoningCoordinator:
                 decision=None,
                 stages=stages,
                 observation_quality=quality,
+                argumentation=argumentation_record,
                 budget=self.budget.snapshot(),
                 errors=[exc.reason],
             )
@@ -326,6 +455,7 @@ class ReasoningCoordinator:
                 decision=None,
                 stages=stages,
                 observation_quality=quality,
+                argumentation=argumentation_record,
                 budget=self.budget.snapshot(),
                 errors=[f"{type(exc).__name__}: {exc}"],
             )
@@ -334,19 +464,29 @@ class ReasoningCoordinator:
         if include_explanation:
             explanation_started = time.perf_counter()
             explanation = build_decision_explanation(decision).to_dict()
+            if argumentation_record is not None:
+                explanation["argumentation"] = argumentation_record
             stages["explanation"] = StageResult(
                 name="explanation",
                 status=ReasoningStatus.COMPLETE,
                 value=explanation,
                 elapsed_seconds=time.perf_counter() - explanation_started,
             )
+        status = ReasoningStatus.COMPLETE
+        if argumentation_failed and self.argumentation_mode in (
+            ArgumentationMode.DELIBERATIVE,
+            ArgumentationMode.RESTRICTIVE,
+        ):
+            status = ReasoningStatus.PARTIAL
         return FastReasoningResult(
-            status=ReasoningStatus.COMPLETE,
+            status=status,
             decision=decision,
             stages=stages,
             observation_quality=quality,
             explanation=explanation,
+            argumentation=argumentation_record,
             budget=self.budget.snapshot(),
+            errors=errors,
         )
 
     def _fast_partial(
@@ -385,6 +525,14 @@ class ReasoningCoordinator:
                 budget=self.budget.snapshot(),
                 errors=list(possible.errors),
             )
+        (
+            argumentation_record,
+            argumentative_status,
+            rejected_ids,
+            argumentation_failed,
+        ) = self._argumentation(
+            observations.known_values(), stages, complete_context=False
+        )
         if not conservative:
             message = (
                 "partial or uncertain observations; no determinate decision is "
@@ -396,14 +544,24 @@ class ReasoningCoordinator:
                 status=ReasoningStatus.INCONCLUSIVE,
                 errors=[message],
             )
+            result_errors = [message]
+            if argumentation_failed and self.argumentation_mode in (
+                ArgumentationMode.DELIBERATIVE,
+                ArgumentationMode.RESTRICTIVE,
+            ):
+                result_errors.append(
+                    "argumentation stage failed; no argumentative integration "
+                    "was available"
+                )
             return FastReasoningResult(
                 status=ReasoningStatus.INCONCLUSIVE,
                 decision=None,
                 stages=stages,
                 observation_quality=quality,
                 possible_worlds=possible.to_dict(),
+                argumentation=argumentation_record,
                 budget=self.budget.snapshot(),
-                errors=[message],
+                errors=result_errors,
             )
 
         # A conservative decision is only taken under an explicit policy.
@@ -416,6 +574,8 @@ class ReasoningCoordinator:
             possible,
             chosen_policy,
             outcome_orientation,
+            argumentative_status=argumentative_status,
+            rejected_ids=rejected_ids,
         )
         stages["decision"] = StageResult(
             name="decision",
@@ -428,12 +588,24 @@ class ReasoningCoordinator:
         if include_explanation and decision is not None:
             explanation_started = time.perf_counter()
             explanation = build_decision_explanation(decision).to_dict()
+            if argumentation_record is not None:
+                explanation["argumentation"] = argumentation_record
             stages["explanation"] = StageResult(
                 name="explanation",
                 status=ReasoningStatus.COMPLETE,
                 value=explanation,
                 elapsed_seconds=time.perf_counter() - explanation_started,
             )
+        if argumentation_failed and self.argumentation_mode in (
+            ArgumentationMode.DELIBERATIVE,
+            ArgumentationMode.RESTRICTIVE,
+        ):
+            errors = list(errors) + [
+                "argumentation stage failed; the decision was taken without "
+                "the configured argumentative integration"
+            ]
+            if status is ReasoningStatus.COMPLETE:
+                status = ReasoningStatus.PARTIAL
         return FastReasoningResult(
             status=status,
             decision=decision,
@@ -441,6 +613,7 @@ class ReasoningCoordinator:
             observation_quality=quality,
             possible_worlds=possible.to_dict(),
             explanation=explanation,
+            argumentation=argumentation_record,
             budget=self.budget.snapshot(),
             errors=errors,
         )
@@ -451,10 +624,14 @@ class ReasoningCoordinator:
         baseline: PossibleWorldResult,
         policy: str,
         outcome_orientation: str,
+        *,
+        argumentative_status: Optional[Mapping[str, str]] = None,
+        rejected_ids: Optional[Iterable[str]] = None,
     ) -> Tuple[Optional[Decision], ReasoningStatus, List[str]]:
         errors: List[str] = []
         max_worlds = self.budget.max_causal_worlds or 200_000
         baseline_worst = conservative_outcome(baseline, outcome_orientation)
+        rejected = frozenset(rejected_ids or ())
         evaluations = []
         engine = DecisionEngine(
             self._jim,
@@ -531,11 +708,19 @@ class ReasoningCoordinator:
                     risk=float(self.risk.get(candidate.action_id, 0.0)),
                 )
                 representative = results[0]
+                candidate_rejected = candidate.action_id in rejected
+                if candidate_rejected:
+                    errors.append(
+                        f"candidate {candidate.action_id!r} is argumentatively "
+                        "rejected and excluded (restrictive mode)"
+                    )
                 evaluations.append(
                     build_candidate_evaluation(
                         candidate,
                         representative,
                         criteria,
+                        feasible=not candidate_rejected,
+                        argumentative_status=argumentative_status,
                         predicted_outcome=predicted_worst,
                         baseline_outcome=baseline_worst,
                         outcome_orientation=outcome_orientation,
@@ -543,6 +728,11 @@ class ReasoningCoordinator:
                             candidate.action_id: "KNOWN_OR_PARTIAL"
                         },
                         reasoning_completeness="COMPLETE",
+                        rejection_reason=(
+                            "argumentatively rejected"
+                            if candidate_rejected
+                            else None
+                        ),
                     )
                 )
             decision = engine.decide_from_evaluations(

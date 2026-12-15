@@ -1,0 +1,238 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_disclose",
+      "target": "conclusion:d_disclose"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_quiet",
+      "target": "conclusion:d_quiet"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:i_risk",
+      "target": "conclusion:i_risk"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:p_monitor",
+      "target": "conclusion:p_monitor"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_risk",
+      "target": "arg:d_disclose"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_risk",
+      "target": "arg:d_quiet"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_risk",
+      "target": "arg:p_monitor"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w1",
+      "target": "arg:d_disclose"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w1",
+      "target": "arg:d_quiet"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w2",
+      "target": "arg:i_risk"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_disclose",
+      "target": "arg:d_quiet"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_quiet",
+      "target": "arg:d_disclose"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:c1",
+      "target": "arg:i_risk"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r1",
+      "target": "arg:d_disclose"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r2",
+      "target": "arg:d_quiet"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r3",
+      "target": "arg:p_monitor"
+    }
+  ],
+  "graph_id": "normative_reasoning",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "i_risk",
+      "node_id": "conclusion:i_risk",
+      "node_type": "fact",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_risk",
+      "node_id": "fact:i_risk",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "w1",
+      "node_id": "fact:w1",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "w2",
+      "node_id": "fact:w2",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Law",
+        "tau": "c"
+      },
+      "label": "c1",
+      "node_id": "norm:c1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Law",
+        "tau": "r"
+      },
+      "label": "r1",
+      "node_id": "norm:r1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Household",
+        "tau": "r"
+      },
+      "label": "r2",
+      "node_id": "norm:r2",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Manuf",
+        "tau": "p"
+      },
+      "label": "r3",
+      "node_id": "norm:r3",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "d_disclose",
+      "node_id": "conclusion:d_disclose",
+      "node_type": "obligation",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_quiet",
+      "node_id": "conclusion:d_quiet",
+      "node_type": "obligation",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "p_monitor",
+      "node_id": "conclusion:p_monitor",
+      "node_type": "permission",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_disclose",
+      "node_id": "arg:d_disclose",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_quiet",
+      "node_id": "arg:d_quiet",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_risk",
+      "node_id": "arg:i_risk",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "p_monitor",
+      "node_id": "arg:p_monitor",
+      "node_type": "argument",
+      "status": "accepted"
+    }
+  ],
+  "view": "normative_reasoning"
+}

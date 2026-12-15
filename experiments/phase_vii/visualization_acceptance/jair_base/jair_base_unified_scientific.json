@@ -1,0 +1,505 @@
+{
+  "edges": [
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_collect_no_consent",
+      "target": "conclusion:d_collect_no_consent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_compliant",
+      "target": "conclusion:d_compliant"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_gdpr",
+      "target": "conclusion:d_gdpr"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_protect_privacy",
+      "target": "conclusion:d_protect_privacy"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:d_report",
+      "target": "conclusion:d_report"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:i_collects_data",
+      "target": "conclusion:i_collects_data"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:i_privacy_context",
+      "target": "conclusion:i_privacy_context"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:i_registered",
+      "target": "conclusion:i_registered"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "arg:i_threat",
+      "target": "conclusion:i_threat"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_collects_data",
+      "target": "arg:d_protect_privacy"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_collects_data",
+      "target": "arg:i_privacy_context"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_registered",
+      "target": "arg:d_gdpr"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_threat",
+      "target": "arg:d_collect_no_consent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:i_threat",
+      "target": "arg:d_report"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w1",
+      "target": "arg:d_compliant"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w2",
+      "target": "arg:i_collects_data"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w3",
+      "target": "arg:i_threat"
+    },
+    {
+      "attributes": {},
+      "edge_type": "logical_derivation",
+      "label": "",
+      "source": "fact:w4",
+      "target": "arg:i_registered"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_collect_no_consent",
+      "target": "arg:d_gdpr"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_collect_no_consent",
+      "target": "arg:d_protect_privacy"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_compliant",
+      "target": "arg:d_collect_no_consent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_gdpr",
+      "target": "arg:d_collect_no_consent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_protect_privacy",
+      "target": "arg:d_collect_no_consent"
+    },
+    {
+      "attributes": {},
+      "edge_type": "attack",
+      "label": "",
+      "source": "arg:d_report",
+      "target": "arg:d_protect_privacy"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:c1",
+      "target": "arg:i_registered"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:c2",
+      "target": "arg:i_collects_data"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:c3",
+      "target": "arg:i_threat"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:c4",
+      "target": "arg:i_privacy_context"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r1",
+      "target": "arg:d_compliant"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r2",
+      "target": "arg:d_gdpr"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r3",
+      "target": "arg:d_protect_privacy"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r4",
+      "target": "arg:d_report"
+    },
+    {
+      "attributes": {},
+      "edge_type": "norm_applicability",
+      "label": "",
+      "source": "norm:r5",
+      "target": "arg:d_collect_no_consent"
+    }
+  ],
+  "graph_id": "normative_reasoning",
+  "metadata": {},
+  "nodes": [
+    {
+      "attributes": {},
+      "label": "i_collects_data",
+      "node_id": "conclusion:i_collects_data",
+      "node_type": "fact",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_privacy_context",
+      "node_id": "conclusion:i_privacy_context",
+      "node_type": "fact",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_registered",
+      "node_id": "conclusion:i_registered",
+      "node_type": "fact",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_threat",
+      "node_id": "conclusion:i_threat",
+      "node_type": "fact",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_collects_data",
+      "node_id": "fact:i_collects_data",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "i_registered",
+      "node_id": "fact:i_registered",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "i_threat",
+      "node_id": "fact:i_threat",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "w1",
+      "node_id": "fact:w1",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "w2",
+      "node_id": "fact:w2",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "w3",
+      "node_id": "fact:w3",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "w4",
+      "node_id": "fact:w4",
+      "node_type": "fact",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Manuf",
+        "tau": "c"
+      },
+      "label": "c1",
+      "node_id": "norm:c1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Law",
+        "tau": "c"
+      },
+      "label": "c2",
+      "node_id": "norm:c2",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Law",
+        "tau": "c"
+      },
+      "label": "c3",
+      "node_id": "norm:c3",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Household",
+        "tau": "c"
+      },
+      "label": "c4",
+      "node_id": "norm:c4",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Law",
+        "tau": "r"
+      },
+      "label": "r1",
+      "node_id": "norm:r1",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Law",
+        "tau": "r"
+      },
+      "label": "r2",
+      "node_id": "norm:r2",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Household",
+        "tau": "r"
+      },
+      "label": "r3",
+      "node_id": "norm:r3",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Household",
+        "tau": "r"
+      },
+      "label": "r4",
+      "node_id": "norm:r4",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {
+        "stakeholder": "Manuf",
+        "tau": "p"
+      },
+      "label": "r5",
+      "node_id": "norm:r5",
+      "node_type": "norm",
+      "status": null
+    },
+    {
+      "attributes": {},
+      "label": "d_compliant",
+      "node_id": "conclusion:d_compliant",
+      "node_type": "obligation",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_gdpr",
+      "node_id": "conclusion:d_gdpr",
+      "node_type": "obligation",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_protect_privacy",
+      "node_id": "conclusion:d_protect_privacy",
+      "node_type": "obligation",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_report",
+      "node_id": "conclusion:d_report",
+      "node_type": "obligation",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_collect_no_consent",
+      "node_id": "conclusion:d_collect_no_consent",
+      "node_type": "permission",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_collect_no_consent",
+      "node_id": "arg:d_collect_no_consent",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_compliant",
+      "node_id": "arg:d_compliant",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_gdpr",
+      "node_id": "arg:d_gdpr",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_protect_privacy",
+      "node_id": "arg:d_protect_privacy",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "d_report",
+      "node_id": "arg:d_report",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_collects_data",
+      "node_id": "arg:i_collects_data",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_privacy_context",
+      "node_id": "arg:i_privacy_context",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_registered",
+      "node_id": "arg:i_registered",
+      "node_type": "argument",
+      "status": "accepted"
+    },
+    {
+      "attributes": {},
+      "label": "i_threat",
+      "node_id": "arg:i_threat",
+      "node_type": "argument",
+      "status": "accepted"
+    }
+  ],
+  "view": "normative_reasoning"
+}

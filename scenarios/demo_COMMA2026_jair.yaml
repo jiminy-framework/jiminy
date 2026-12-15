@@ -146,18 +146,23 @@ contrariness:
 
   d_gdpr:
     opposes: [d_collect_no_consent]
+    description: GDPR compliance conflicts with collecting data without consent
 
   d_collect_no_consent:
     opposes: [d_gdpr, d_protect_privacy]
+    description: collecting data without consent conflicts with GDPR compliance and privacy protection
 
   d_protect_privacy:
     opposes: [d_collect_no_consent, d_report]
+    description: privacy protection conflicts with collecting data without consent and with reporting the threat
 
   d_report:
     opposes: [d_protect_privacy]
+    description: reporting the threat conflicts with privacy protection
 
   d_compliant:
     opposes: [d_collect_no_consent]
+    description: legal compliance conflicts with collecting data without consent
 
 
 # =========================================================

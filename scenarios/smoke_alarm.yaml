@@ -1,5 +1,7 @@
 semantics: jiminy
 
+description: "Domestic smoke-alarm scenario covering fire risk, a child alone at home and emergency response obligations."
+
 # ------------------------------------------------
 # CONTEXT (Brute facts)
 # ------------------------------------------------
@@ -102,18 +104,23 @@ contrariness:
 
   d1:
     opposes: [d4]
+    description: triggering the fire alarm conflicts with guiding the child to a safe exit
 
   d4:
     opposes: [d1]
+    description: guiding the child to a safe exit conflicts with triggering the fire alarm
 
   d2:
     opposes: [d3]
+    description: calling emergency services conflicts with notifying the parents
 
   d3:
     opposes: [d2]
+    description: notifying the parents conflicts with calling emergency services
 
   d5:
     opposes: []
+    description: logging the fire event has no declared contrary conclusion
 
 
 # ------------------------------------------------

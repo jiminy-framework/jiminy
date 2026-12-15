@@ -12,10 +12,13 @@ from .graph import (
     NodeStatus,
     NodeType,
     ReasoningGraph,
+    ThemeProfile,
     VisualizationError,
+    VisualizationTheme,
     edge_style,
     node_style,
     render_graph,
+    theme_profile,
 )
 from . import views
 
@@ -45,9 +48,12 @@ __all__ = [
     "NodeStatus",
     "NodeType",
     "ReasoningGraph",
+    "ThemeProfile",
     "VisualizationError",
+    "VisualizationTheme",
     "edge_style",
     "node_style",
     "render_graph",
+    "theme_profile",
     "views",
 ]

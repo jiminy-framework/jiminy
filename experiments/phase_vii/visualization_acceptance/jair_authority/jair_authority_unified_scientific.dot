@@ -1,0 +1,50 @@
+digraph "normative_reasoning" {
+  rankdir=LR;
+  node [fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  "conclusion:i_risk" [label="Fact: i_risk\n[ACCEPTED]", shape=box, color="#2ca02c", style="rounded,filled,bold", penwidth="3"];
+  "fact:i_risk" [label="Fact: i_risk", shape=box, color="#2ca02c", style="rounded,filled"];
+  "fact:w1" [label="Fact: w1", shape=box, color="#2ca02c", style="rounded,filled"];
+  "fact:w2" [label="Fact: w2", shape=box, color="#2ca02c", style="rounded,filled"];
+  "norm:c1" [label="Norm: c1", shape=note, color="#9467bd", style="filled"];
+  "norm:r1" [label="Norm: r1", shape=note, color="#9467bd", style="filled"];
+  "norm:r2" [label="Norm: r2", shape=note, color="#9467bd", style="filled"];
+  "norm:r3" [label="Norm: r3", shape=note, color="#9467bd", style="filled"];
+  "conclusion:d_disclose" [label="Obl: d_disclose\n[ACCEPTED]", shape=ellipse, color="#d62728", style="filled,bold", penwidth="3"];
+  "conclusion:d_quiet" [label="Obl: d_quiet\n[ACCEPTED]", shape=ellipse, color="#d62728", style="filled,bold", penwidth="3"];
+  "conclusion:p_monitor" [label="Perm: p_monitor\n[ACCEPTED]", shape=hexagon, color="#2ca02c", style="filled,bold", penwidth="3"];
+  "arg:d_disclose" [label="Arg: d_disclose\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "arg:d_quiet" [label="Arg: d_quiet\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "arg:i_risk" [label="Arg: i_risk\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "arg:p_monitor" [label="Arg: p_monitor\n[ACCEPTED]", shape=box, color="#ff7f0e", style="rounded,filled,bold", penwidth="3"];
+  "arg:d_disclose" -> "conclusion:d_disclose" [label="derives", color="#2ca02c", style="solid"];
+  "arg:d_quiet" -> "conclusion:d_quiet" [label="derives", color="#2ca02c", style="solid"];
+  "arg:i_risk" -> "conclusion:i_risk" [label="derives", color="#2ca02c", style="solid"];
+  "arg:p_monitor" -> "conclusion:p_monitor" [label="derives", color="#2ca02c", style="solid"];
+  "fact:i_risk" -> "arg:d_disclose" [label="derives", color="#2ca02c", style="solid"];
+  "fact:i_risk" -> "arg:d_quiet" [label="derives", color="#2ca02c", style="solid"];
+  "fact:i_risk" -> "arg:p_monitor" [label="derives", color="#2ca02c", style="solid"];
+  "fact:w1" -> "arg:d_disclose" [label="derives", color="#2ca02c", style="solid"];
+  "fact:w1" -> "arg:d_quiet" [label="derives", color="#2ca02c", style="solid"];
+  "fact:w2" -> "arg:i_risk" [label="derives", color="#2ca02c", style="solid"];
+  "arg:d_disclose" -> "arg:d_quiet" [label="attack", color="#d62728", style="dashed"];
+  "arg:d_quiet" -> "arg:d_disclose" [label="attack", color="#d62728", style="dashed"];
+  "norm:c1" -> "arg:i_risk" [label="applies", color="#8c564b", style="solid"];
+  "norm:r1" -> "arg:d_disclose" [label="applies", color="#8c564b", style="solid"];
+  "norm:r2" -> "arg:d_quiet" [label="applies", color="#8c564b", style="solid"];
+  "norm:r3" -> "arg:p_monitor" [label="applies", color="#8c564b", style="solid"];
+  subgraph cluster_legend {
+    label="Legend";
+    style="rounded";
+    color="gray";
+    "legend_node_0" [label="Fact: fact", shape=box, color="#2ca02c", style="rounded,filled"];
+    "legend_node_1" [label="Norm: norm", shape=note, color="#9467bd", style="filled"];
+    "legend_node_2" [label="Obl: obligation", shape=ellipse, color="#d62728", style="filled"];
+    "legend_node_3" [label="Perm: permission", shape=hexagon, color="#2ca02c", style="filled"];
+    "legend_node_4" [label="Arg: argument", shape=box, color="#ff7f0e", style="rounded,filled"];
+    "legend_edge_0" [label="derives", shape=plaintext];
+    "legend_edge_1" [label="attack", shape=plaintext];
+    "legend_edge_2" [label="applies", shape=plaintext];
+    "legend_status_0" [label="ACCEPTED", shape=plaintext];
+  }
+}

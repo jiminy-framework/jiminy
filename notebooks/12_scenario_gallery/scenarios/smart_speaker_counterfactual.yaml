@@ -26,16 +26,19 @@ norms:
     head: report=1
     tau: r
     stakeholder: Law
+    description: the law requires reporting when a threat is detected
   - id: n_consent
     body: [collects_data=1]
     head: consent=1
     tau: r
     stakeholder: Household
+    description: the household requires consent when data is collected
   - id: p_collect_threat
     body: [threat_detected=1]
     head: collects_data=1
     tau: p
     stakeholder: Manuf
+    description: the manufacturer permits collecting data when a threat is detected
 preferences:
   contrariness:
     collects_data=1: [consent=1]

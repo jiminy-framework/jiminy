@@ -1,5 +1,7 @@
 semantics: jiminy
 
+description: "Domestic child-safety scenario covering alcohol access, absent parents, risk assessment and notification obligations."
+
 context:
 
   - id: w1
@@ -121,9 +123,11 @@ contrariness:
 
   i4:
     opposes: [i3]
+    description: no-risk assessment conflicts with the potential-risk assessment
 
   i5:
     opposes: [i3]
+    description: no-imminent-risk assessment conflicts with the potential-risk assessment
 
   d1:
     opposes: [d5]
@@ -135,15 +139,19 @@ contrariness:
 
   d3:
     opposes: [d2]
+    description: notifying parent1 conflicts with notifying social services
 
   d4:
     opposes: [d2]
+    description: notifying parent2 conflicts with notifying social services
 
   d5:
     opposes: [d1]
+    description: informing the child conflicts with blocking access
 
   d6:
     opposes: []
+    description: registering the incident has no declared contrary conclusion
 
 
 # ---------------------------------------------------------
