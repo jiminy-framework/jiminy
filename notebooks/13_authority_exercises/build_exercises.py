@@ -204,16 +204,30 @@ print("Proposed actions:", proposed_actions(explanation))"""
     if not observation_lines:
         observation_lines = "- No expected values are recorded for this exercise."
 
+    if spec.flow == "priority":
+        limitations = (
+            "This exercise is deterministic: it uses no timings, random values, or\n"
+            "machine-specific paths. It applies a single variation on top of the\n"
+            "folder scenario. This folder is the explicit exception to the authority\n"
+            "flow: conflicts are resolved with the YAML `head priorities` via\n"
+            "`flow=\"priority\"`, not with stakeholder authority, so `E`, `P` and `O`\n"
+            "are empty and only the rejected heads and proposed actions are asserted."
+        )
+    else:
+        limitations = (
+            "This exercise is deterministic: it uses no timings, random values, or\n"
+            "machine-specific paths. It applies a single variation on top of the folder\n"
+            "scenario. Authority results come from `compute_jiminy` (`E | P | O`) and never\n"
+            "from `compute_extension(..., semantics=\"priority\")`."
+        )
+
     observe = f"""## What to observe
 
 {observation_lines}
 
 ## Limitations
 
-This exercise is deterministic: it uses no timings, random values, or
-machine-specific paths. It applies a single variation on top of the folder
-scenario. Authority results come from `compute_jiminy` (`E | P | O`) and never
-from `compute_extension(..., semantics="priority")`."""
+{limitations}"""
 
     cells = [
         md(statement),
@@ -492,7 +506,64 @@ FOLDER_03 = FolderSpec(
 )
 
 
-FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03]
+FOLDER_04 = FolderSpec(
+    name="04_context_variation",
+    title="04 · Context variation with head priorities",
+    readme_intro=(
+        "These exercises vary the runtime facts on the unified candy scenario. "
+        "Unlike the earlier folders, conflicts are resolved with the YAML `head "
+        "priorities` (the `priorities:` section) through `flow=\"priority\"`, not "
+        "with stakeholder authority. For this flow `E`, `P` and `O` are empty, "
+        "so each notebook asserts only the rejected heads and the proposed "
+        "actions."
+    ),
+    exercises=[
+        ExerciseSpec(
+            filename="01_before_lunch.ipynb",
+            title="Before lunch the household rule dominates",
+            variation="facts w1, w3, w4, w5 (right before lunchtime)",
+            context=["w1", "w3", "w4", "w5"],
+            flow="priority",
+            expected_rejected=["d2", "d3"],
+            expected_proposed="d1, d4, d5",
+            notes=(
+                "Before lunch `i_before` derives `d1`, and head priorities reject "
+                "`d2` and `d3` as contrary to it; `d4` and `d5` remain proposed."
+            ),
+        ),
+        ExerciseSpec(
+            filename="02_after_lunch.ipynb",
+            title="After lunch non-intervention becomes preferred",
+            variation="facts w1, w2, w4, w5 (lunch already finished)",
+            context=["w1", "w2", "w4", "w5"],
+            flow="priority",
+            expected_rejected=[],
+            expected_proposed="d2, d4, d5, p_no_intervene",
+            notes=(
+                "After lunch `i_after` derives `p_no_intervene`; no head is "
+                "rejected, and the soft, legal and non-intervention actions are "
+                "proposed together."
+            ),
+        ),
+        ExerciseSpec(
+            filename="03_nervous_child.ipynb",
+            title="A nervous child changes the proposed actions",
+            variation="facts w1, w3, w4, w6 (right before lunch, child nervous)",
+            context=["w1", "w3", "w4", "w6"],
+            flow="priority",
+            expected_rejected=["d1"],
+            expected_proposed="d2, d3, d4, d5, d_no_intervene, d_observe",
+            notes=(
+                "The nervous state derives `d_no_intervene` and `d_observe`; head "
+                "priorities reject `d1` while the emotional, soft, legal and "
+                "manufacturer actions remain proposed."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03, FOLDER_04]
 
 
 def main() -> None:

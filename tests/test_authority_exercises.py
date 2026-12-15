@@ -113,6 +113,27 @@ def test_folder_03_encoded_priorities():
     assert len(FOLDER_03.exercises) == 3
 
 
+def test_folder_04_context_variation():
+    from build_exercises import FOLDER_04
+
+    source = load_source_file(
+        ROOT / "notebooks" / "13_authority_exercises" / "04_context_variation" / "scenario.yaml"
+    )
+    before = jiminy_outcome(build_jiminy(source), ["w1", "w3", "w4", "w5"], flow="priority")
+    assert_outcome(before, expected_rejected=["d2", "d3"], expected_proposed="d1, d4, d5")
+
+    after = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w4", "w5"], flow="priority")
+    assert_outcome(after, expected_rejected=[], expected_proposed="d2, d4, d5, p_no_intervene")
+
+    nervous = jiminy_outcome(build_jiminy(source), ["w1", "w3", "w4", "w6"], flow="priority")
+    assert_outcome(
+        nervous,
+        expected_rejected=["d1"],
+        expected_proposed="d2, d3, d4, d5, d_no_intervene, d_observe",
+    )
+    assert len(FOLDER_04.exercises) == 3
+
+
 def test_build_folder_01(tmp_path):
     from build_exercises import FOLDER_01, build_folder
 
