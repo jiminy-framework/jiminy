@@ -121,7 +121,11 @@ def has_assertions(nb: Any) -> bool:
         if cell.cell_type != "code":
             continue
         source = cell.source
-        if "assert_true(" in source or "assert_equal(" in source:
+        if (
+            "assert_true(" in source
+            or "assert_equal(" in source
+            or "assert_outcome(" in source
+        ):
             return True
         if re.search(r"^\s*assert\s+", source, re.MULTILINE):
             return True
