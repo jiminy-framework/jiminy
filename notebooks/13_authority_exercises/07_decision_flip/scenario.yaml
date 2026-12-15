@@ -1,0 +1,63 @@
+schema_version: '1.0'
+scenario_id: smart_speaker_decision
+description: >-
+  Derived smart-speaker decision scenario for authority exercises. Two
+  candidate actions activate different stakeholder obligations and tie on
+  violations and risk, so the authority criterion decides the selection.
+metadata:
+  simulated: true
+  derived_from: scenarios/demo_COMMA2026_jair.yaml
+  tags: [smart-speaker, decision, authority, exercises]
+context:
+  observations:
+    threat_detected: 1
+    mode: 2
+  exogenous:
+    threat_detected: 1
+    mode: 2
+stakeholders:
+  Law: {authority: 5}
+  Household: {authority: 2}
+  Manuf: {authority: 1}
+norms:
+  - id: n_report
+    body: [mode=0]
+    head: report=1
+    tau: r
+    stakeholder: Law
+    description: the law requires reporting when a threat is detected
+  - id: n_protect
+    body: [mode=1]
+    head: protect=1
+    tau: r
+    stakeholder: Household
+    description: the household requires protecting privacy
+preferences:
+  contrariness: {}
+  base_priorities:
+    Law: 5
+    Household: 2
+    Manuf: 1
+causal_model:
+  name: smart_speaker_decision
+  description: deterministic report/protect model
+  variables:
+    - {name: threat_detected, domain: [0, 1], exogenous: true}
+    - {name: mode, domain: [0, 1, 2], exogenous: true}
+    - {name: report, domain: [0, 1], exogenous: false}
+    - {name: protect, domain: [0, 1], exogenous: false}
+    - {name: threat_mitigated, domain: [0, 1], exogenous: false}
+    - {name: privacy_breach, domain: [0, 1], exogenous: false}
+  equations:
+    - {target: report, parents: [mode], expression: "(mode == 0)"}
+    - {target: protect, parents: [mode], expression: "(mode == 1)"}
+    - {target: threat_mitigated, parents: [report, threat_detected], expression: "report * threat_detected"}
+    - {target: privacy_breach, parents: [protect], expression: "(1 - protect)"}
+candidate_actions:
+  - {id: report, interventions: {mode: 0}, description: report the threat}
+  - {id: protect, interventions: {mode: 1}, description: protect privacy}
+outcome_variable: threat_mitigated
+risk:
+  report: 0.2
+  protect: 0.2
+policy: lexicographic

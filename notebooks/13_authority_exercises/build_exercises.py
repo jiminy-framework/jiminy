@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Mapping, Optional, Sequence
+from typing import Any, Mapping, Optional, Sequence, Union
 
 import nbformat as nbf
 
@@ -39,13 +39,27 @@ class ExerciseSpec:
 
 
 @dataclass(frozen=True)
+class DecisionExerciseSpec:
+    """One decision exercise inside a folder (derived schema-v1 scenario)."""
+
+    filename: str
+    title: str
+    variation: str
+    authority: Mapping[str, float]
+    expected_selected: str
+    notes: str = ""
+
+
+@dataclass(frozen=True)
 class FolderSpec:
     """A folder of exercises sharing one local scenario file."""
 
     name: str
     title: str
     readme_intro: str
-    exercises: Sequence[ExerciseSpec] = field(default_factory=tuple)
+    exercises: Sequence[Union[ExerciseSpec, DecisionExerciseSpec]] = field(
+        default_factory=tuple
+    )
 
 
 def md(text: str):
@@ -96,7 +110,9 @@ def _expected_items(spec: ExerciseSpec) -> list[str]:
     return items
 
 
-def _expected_text(spec: ExerciseSpec) -> str:
+def _expected_text(spec: Union[ExerciseSpec, DecisionExerciseSpec]) -> str:
+    if isinstance(spec, DecisionExerciseSpec):
+        return f"selected = {spec.expected_selected}"
     parts: list[str] = []
     if spec.expected_o is not None:
         parts.append(f"O = {', '.join(spec.expected_o)}")
@@ -244,6 +260,134 @@ print("Proposed actions:", proposed_actions(explanation))"""
     return path
 
 
+DECISION_IMPORTS = r'''
+import sys
+from pathlib import Path
+
+ROOT = Path.cwd()
+while not (ROOT / "pyproject.toml").is_file():
+    if ROOT.parent == ROOT:
+        raise RuntimeError("could not locate the repository root")
+    ROOT = ROOT.parent
+sys.path.insert(0, str(ROOT))
+
+from jiminy.decision import DecisionEngine
+from jiminy.engine import Jiminy
+from jiminy.scenario.schema import load_scenario_file
+
+
+def load_derived(path):
+    return load_scenario_file(path)
+'''
+
+
+def _decision_notebook_metadata(
+    folder: FolderSpec, spec: DecisionExerciseSpec
+) -> dict:
+    return {
+        "kernelspec": {
+            "display_name": "Python 3.10",
+            "language": "python",
+            "name": "python3",
+        },
+        "language_info": {"name": "python", "version": "3.10"},
+        "jiminy": {
+            "phase": "VI-C.1",
+            "category": "authority_exercises",
+            "folder": folder.name,
+            "exercise": spec.filename,
+            "flow": "decision",
+            "source": "notebooks/13_authority_exercises/build_exercises.py",
+        },
+    }
+
+
+def build_decision_notebook(
+    spec: DecisionExerciseSpec, folder: FolderSpec, folder_dir: Path
+) -> Path:
+    """Write one decision exercise notebook and return its path."""
+    folder_dir = Path(folder_dir)
+    folder_dir.mkdir(parents=True, exist_ok=True)
+
+    authority = dict(spec.authority)
+
+    statement = f"""# {spec.title}
+
+One exercise from **{folder.title}**. {spec.notes}
+
+The notebook loads the folder-local derived `scenario.yaml` with the public
+schema loader, runs the decision flow through `DecisionEngine`, prints the
+final moral recommendation, and asserts the expected selected action."""
+
+    variation = f"""## Variation
+
+{spec.variation}
+
+Both candidate actions tie on `violations` and `risk`; only
+`DecisionEngine.stakeholder_authority` changes between exercises, so the
+`lexicographic` policy resolves the tie by authority."""
+
+    compute = f"""{DECISION_IMPORTS}
+scenario = load_derived(Path.cwd() / "scenario.yaml")
+jim = Jiminy(
+    list(scenario.norms),
+    dict(scenario.contrariness),
+    {{}},
+    base_priorities=dict(scenario.base_priorities),
+)
+engine = DecisionEngine(
+    jim,
+    scenario.model,
+    dict(scenario.exogenous),
+    stakeholder_authority={authority!r},
+    risk=dict(scenario.risk),
+)
+baseline = scenario.model.evaluate(
+    exogenous=dict(scenario.exogenous)
+)[scenario.outcome_variable]
+decision = engine.decide(
+    list(scenario.candidate_actions),
+    policy="lexicographic",
+    baseline_outcome=baseline,
+    outcome_variable=scenario.outcome_variable,
+)
+print("Stakeholder authority:", {authority!r})
+print()
+print("FINAL MORAL RECOMMENDATION")
+print("-" * 60)
+print("Selected action:", decision.selected.action_id if decision.selected else None)
+print("Reason:", decision.reason)"""
+
+    assertion = f"""assert decision.selected is not None
+assert decision.selected.action_id == {spec.expected_selected!r}
+print("Assertion passed: selected action is", {spec.expected_selected!r})"""
+
+    observe = f"""## What to observe
+
+Selected action: `{spec.expected_selected}`
+
+## Limitations
+
+This exercise is deterministic: it uses no timings, random values, or
+machine-specific paths. It varies only `DecisionEngine.stakeholder_authority`
+on top of the folder scenario. The selection is an explicit engineering
+resolution under the `lexicographic` policy, not a normative theory."""
+
+    cells = [
+        md(statement),
+        md(variation),
+        code(compute),
+        code(assertion),
+        md(observe),
+    ]
+
+    notebook = nbf.v4.new_notebook(cells=cells)
+    notebook.metadata = _decision_notebook_metadata(folder, spec)
+    path = folder_dir / spec.filename
+    nbf.write(notebook, str(path))
+    return path
+
+
 def _write_folder_readme(folder: FolderSpec, folder_dir: Path) -> Path:
     lines = [f"# {folder.title}", "", folder.readme_intro, ""]
     lines.append("| Exercise | Variation | Expected |")
@@ -264,9 +408,12 @@ def build_folder(folder: FolderSpec, root: Path = ROOT) -> Path:
     folder_dir = Path(root) / "notebooks" / CATEGORY_DIR / folder.name
     folder_dir.mkdir(parents=True, exist_ok=True)
     for spec in folder.exercises:
-        if not isinstance(spec, ExerciseSpec):
+        if isinstance(spec, ExerciseSpec):
+            build_normative_notebook(spec, folder, folder_dir)
+        elif isinstance(spec, DecisionExerciseSpec):
+            build_decision_notebook(spec, folder, folder_dir)
+        else:
             raise TypeError(f"unsupported exercise spec: {type(spec)!r}")
-        build_normative_notebook(spec, folder, folder_dir)
     _write_folder_readme(folder, folder_dir)
     return folder_dir
 
@@ -690,7 +837,55 @@ FOLDER_06 = FolderSpec(
 )
 
 
-FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03, FOLDER_04, FOLDER_05, FOLDER_06]
+FOLDER_07 = FolderSpec(
+    name="07_decision_flip",
+    title="07 · Decision flip",
+    readme_intro=(
+        "These exercises use a derived schema-v1 decision scenario. Both "
+        "candidate actions tie on `violations` and `risk`, so the "
+        "`lexicographic` policy resolves the tie by `authority`. The "
+        "notebooks vary only `DecisionEngine.stakeholder_authority`: raising "
+        "the Household authority above Law flips the selection from `report` "
+        "to `protect`."
+    ),
+    exercises=[
+        DecisionExerciseSpec(
+            filename="01_law_authority.ipynb",
+            title="Law authority selects reporting",
+            variation="authority Law=5, Household=2, Manuf=1",
+            authority={"Law": 5, "Household": 2, "Manuf": 1},
+            expected_selected="report",
+            notes=(
+                "With Law at 5, the `report` action activates the Law "
+                "obligation and carries more authority than `protect`, which "
+                "activates the Household obligation."
+            ),
+        ),
+        DecisionExerciseSpec(
+            filename="02_household_authority.ipynb",
+            title="Household authority selects protection",
+            variation="authority Law=5, Household=9, Manuf=1",
+            authority={"Law": 5, "Household": 9, "Manuf": 1},
+            expected_selected="protect",
+            notes=(
+                "Raising Household to 9 makes `protect` carry more authority "
+                "than `report`, so the `lexicographic` policy selects "
+                "`protect`."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [
+    FOLDER_01,
+    FOLDER_02,
+    FOLDER_03,
+    FOLDER_04,
+    FOLDER_05,
+    FOLDER_06,
+    FOLDER_07,
+]
 
 
 def main() -> None:

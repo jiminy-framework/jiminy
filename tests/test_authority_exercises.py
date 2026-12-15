@@ -192,6 +192,40 @@ def test_folder_06_permission_conflict():
     assert len(FOLDER_06.exercises) == 2
 
 
+def test_folder_07_decision_flip():
+    from pathlib import Path
+    from jiminy.decision import DecisionEngine
+    from jiminy.engine import Jiminy
+    from jiminy.scenario.schema import load_scenario_file
+    from build_exercises import FOLDER_07
+
+    scenario = load_scenario_file(
+        ROOT / "notebooks" / "13_authority_exercises" / "07_decision_flip" / "scenario.yaml"
+    )
+
+    def selected(authority):
+        jim = Jiminy(list(scenario.norms), dict(scenario.contrariness), {}, base_priorities=dict(scenario.base_priorities))
+        engine = DecisionEngine(
+            jim,
+            scenario.model,
+            dict(scenario.exogenous),
+            stakeholder_authority=dict(authority),
+            risk=dict(scenario.risk),
+        )
+        baseline = scenario.model.evaluate(exogenous=dict(scenario.exogenous))[scenario.outcome_variable]
+        decision = engine.decide(
+            list(scenario.candidate_actions),
+            policy="lexicographic",
+            baseline_outcome=baseline,
+            outcome_variable=scenario.outcome_variable,
+        )
+        return decision.selected.action_id
+
+    assert selected({"Law": 5, "Household": 2, "Manuf": 1}) == "report"
+    assert selected({"Law": 5, "Household": 9, "Manuf": 1}) == "protect"
+    assert len(FOLDER_07.exercises) == 2
+
+
 def test_build_folder_01(tmp_path):
     from build_exercises import FOLDER_01, build_folder
 
