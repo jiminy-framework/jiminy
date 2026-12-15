@@ -134,6 +134,33 @@ def test_folder_04_context_variation():
     assert len(FOLDER_04.exercises) == 3
 
 
+def test_folder_05_multistakeholder():
+    from build_exercises import FOLDER_05
+
+    source = load_source_file(
+        ROOT / "notebooks" / "13_authority_exercises" / "05_multistakeholder" / "scenario.yaml"
+    )
+    ctx = ["w1", "w2", "w3", "w4"]
+
+    default = jiminy_outcome(build_jiminy(source, meta=[]), ctx)
+    assert_outcome(
+        default,
+        expected_rejected=["d1", "d14", "d16", "d18", "d3", "d4", "d5", "d7", "d8", "d9"],
+    )
+    assert "d2" in default.O
+
+    family = jiminy_outcome(build_jiminy(source, base_overrides={"Family": 5}, meta=[]), ctx)
+    assert_outcome(
+        family,
+        expected_rejected=["d1", "d14", "d16", "d18", "d2", "d5", "d7", "d8", "d9"],
+    )
+    assert "d3" in family.O and "d4" in family.O and "d2" not in family.O
+
+    control = jiminy_outcome(build_jiminy(source, base_overrides={"SocialServices": 9}, meta=[]), ctx)
+    assert "d2" in control.O and "d3" not in control.O
+    assert len(FOLDER_05.exercises) == 3
+
+
 def test_build_folder_01(tmp_path):
     from build_exercises import FOLDER_01, build_folder
 

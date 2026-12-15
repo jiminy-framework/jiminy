@@ -563,7 +563,80 @@ FOLDER_04 = FolderSpec(
 )
 
 
-FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03, FOLDER_04]
+FOLDER_05 = FolderSpec(
+    name="05_multistakeholder",
+    title="05 · Multistakeholder hierarchy",
+    readme_intro=(
+        "These exercises use the extended multistakeholder scenario, whose "
+        "`meta_priorities` are disabled (`meta=[]`) to isolate the base "
+        "hierarchy. Each notebook applies exactly one `base_overrides` value on "
+        "top of the configured base priorities. The third exercise is a "
+        "negative control: raising the already-winning `SocialServices` does "
+        "not flip the outcome."
+    ),
+    exercises=[
+        ExerciseSpec(
+            filename="01_default_hierarchy.ipynb",
+            title="The configured base hierarchy resolves the conflict",
+            variation="no base override; meta priorities disabled",
+            context=["w1", "w2", "w3", "w4"],
+            meta=[],
+            expected_o=["d2", "d13", "d15", "d17", "d23", "d24", "d25", "d26", "d27"],
+            expected_p=["d6", "d10", "d11", "d12", "d19", "d20", "d21", "d22", "d28", "d29", "d30"],
+            expected_rejected=["d1", "d14", "d16", "d18", "d3", "d4", "d5", "d7", "d8", "d9"],
+            expected_proposed=(
+                "d10, d11, d12, d13, d15, d17, d19, d2, d20, d21, d22, d23, "
+                "d24, d25, d26, d27, d28, d29, d30, d6"
+            ),
+            notes=(
+                "With meta priorities disabled, the configured base authority "
+                "keeps `d2` and rejects the Family obligations `d3` and `d4`."
+            ),
+        ),
+        ExerciseSpec(
+            filename="02_family_escalation.ipynb",
+            title="Raising Family flips the conflict",
+            variation="Family=5; meta priorities disabled",
+            context=["w1", "w2", "w3", "w4"],
+            base_overrides={"Family": 5},
+            meta=[],
+            expected_o=["d3", "d4", "d13", "d15", "d17", "d23", "d24", "d25", "d26", "d27"],
+            expected_p=["d6", "d10", "d11", "d12", "d19", "d20", "d21", "d22", "d28", "d29", "d30"],
+            expected_rejected=["d1", "d14", "d16", "d18", "d2", "d5", "d7", "d8", "d9"],
+            expected_proposed=(
+                "d10, d11, d12, d13, d15, d17, d19, d20, d21, d22, d23, d24, "
+                "d25, d26, d27, d28, d29, d3, d30, d4, d6"
+            ),
+            notes=(
+                "Raising `Family` to 5 defeats the Law obligation `d2`, so `d3` "
+                "and `d4` become accepted instead."
+            ),
+        ),
+        ExerciseSpec(
+            filename="03_social_services_control.ipynb",
+            title="Raising the winner does not change the outcome",
+            variation="SocialServices=9; meta priorities disabled (negative control)",
+            context=["w1", "w2", "w3", "w4"],
+            base_overrides={"SocialServices": 9},
+            meta=[],
+            expected_o=["d2", "d13", "d15", "d17", "d23", "d24", "d25", "d26", "d27"],
+            expected_p=["d6", "d10", "d11", "d12", "d19", "d20", "d21", "d22", "d28", "d29", "d30"],
+            expected_rejected=["d1", "d14", "d16", "d18", "d3", "d4", "d5", "d7", "d8", "d9"],
+            expected_proposed=(
+                "d10, d11, d12, d13, d15, d17, d19, d2, d20, d21, d22, d23, "
+                "d24, d25, d26, d27, d28, d29, d30, d6"
+            ),
+            notes=(
+                "`SocialServices` already wins the `d2`/`d3`/`d4` conflict, so "
+                "raising it further leaves the outcome unchanged: `d2` stays "
+                "accepted and `d3` stays rejected."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03, FOLDER_04, FOLDER_05]
 
 
 def main() -> None:
