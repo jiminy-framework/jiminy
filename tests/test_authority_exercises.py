@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 
@@ -73,3 +74,26 @@ def test_exclude_encoded_priorities():
 def test_proposed_actions_parses_final_line():
     text = "FINAL MORAL RECOMMENDATION\n----\nProposed actions: d1, d2\n"
     assert proposed_actions(text) == "d1, d2"
+
+
+def test_build_folder_01(tmp_path):
+    from build_exercises import FOLDER_01, build_folder
+
+    folder = build_folder(FOLDER_01, root=tmp_path)
+    assert (folder / "README.md").is_file()
+    names = sorted(path.name for path in folder.glob("*.ipynb"))
+    assert names == [
+        "01_law_priority.ipynb",
+        "02_household_priority.ipynb",
+        "03_authority_tie.ipynb",
+    ]
+    readme = (folder / "README.md").read_text()
+    for spec in FOLDER_01.exercises:
+        assert spec.filename in readme
+    notebook = json.loads((folder / "01_law_priority.ipynb").read_text())
+    code = "\n".join(
+        "".join(cell["source"]) for cell in notebook["cells"] if cell["cell_type"] == "code"
+    )
+    assert "jiminy_outcome" in code
+    assert "d_disclose" in code
+    assert 'Proposed actions' in code or "expected_proposed" in code

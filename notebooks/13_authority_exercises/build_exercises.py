@@ -1,0 +1,369 @@
+"""Generate the authority exercise notebooks and READMEs.
+
+This module is an authoring utility only: it writes notebooks whose code cells
+call the public JIMINY APIs through :mod:`exercise_common`.  It does not
+implement any reasoning.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Mapping, Optional, Sequence
+
+import nbformat as nbf
+
+
+ROOT = Path(__file__).resolve().parents[2]
+CATEGORY_DIR = "13_authority_exercises"
+
+
+@dataclass(frozen=True)
+class ExerciseSpec:
+    """One notebook exercise inside a folder."""
+
+    filename: str
+    title: str
+    variation: str
+    context: Sequence[str]
+    flow: str = "jiminy"
+    base_overrides: Optional[Mapping[str, float]] = None
+    meta: Optional[Sequence[Mapping[str, Any]]] = None
+    exclude_encoded: bool = False
+    expected_o: Optional[Sequence[str]] = None
+    expected_p: Optional[Sequence[str]] = None
+    expected_rejected: Optional[Sequence[str]] = None
+    expected_proposed: Optional[str] = None
+    expected_proposed_contains: Optional[Sequence[str]] = None
+    notes: str = ""
+
+
+@dataclass(frozen=True)
+class FolderSpec:
+    """A folder of exercises sharing one local scenario file."""
+
+    name: str
+    title: str
+    readme_intro: str
+    exercises: Sequence[ExerciseSpec] = field(default_factory=tuple)
+
+
+def md(text: str):
+    return nbf.v4.new_markdown_cell(text.strip())
+
+
+def code(text: str):
+    return nbf.v4.new_code_cell(text.strip())
+
+
+COMMON_IMPORTS = r'''
+import sys
+from pathlib import Path
+
+ROOT = Path.cwd()
+while not (ROOT / "pyproject.toml").is_file():
+    if ROOT.parent == ROOT:
+        raise RuntimeError("could not locate the repository root")
+    ROOT = ROOT.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "notebooks" / "common"))
+sys.path.insert(0, str(ROOT / "notebooks" / "13_authority_exercises"))
+
+from exercise_common import (
+    assert_outcome,
+    build_jiminy,
+    jiminy_outcome,
+    load_source_file,
+    proposed_actions,
+)
+'''
+
+
+def _expected_items(spec: ExerciseSpec) -> list[str]:
+    items: list[str] = []
+    if spec.expected_o is not None:
+        items.append(f"Accepted obligations (`O`): {', '.join(spec.expected_o)}")
+    if spec.expected_p is not None:
+        items.append(f"Accepted permissions (`P`): {', '.join(spec.expected_p)}")
+    if spec.expected_rejected is not None:
+        items.append(f"Rejected heads: {', '.join(spec.expected_rejected)}")
+    if spec.expected_proposed is not None:
+        items.append(f"Proposed actions: {spec.expected_proposed}")
+    elif spec.expected_proposed_contains is not None:
+        items.append(
+            f"Proposed actions contain: {', '.join(spec.expected_proposed_contains)}"
+        )
+    return items
+
+
+def _expected_text(spec: ExerciseSpec) -> str:
+    parts: list[str] = []
+    if spec.expected_o is not None:
+        parts.append(f"O = {', '.join(spec.expected_o)}")
+    if spec.expected_p is not None:
+        parts.append(f"P = {', '.join(spec.expected_p)}")
+    if spec.expected_rejected is not None:
+        parts.append(f"rejected = {', '.join(spec.expected_rejected)}")
+    if spec.expected_proposed is not None:
+        parts.append(f"proposed = {spec.expected_proposed}")
+    elif spec.expected_proposed_contains is not None:
+        parts.append(
+            f"proposed contains {', '.join(spec.expected_proposed_contains)}"
+        )
+    return "; ".join(parts) if parts else "-"
+
+
+def _assert_source(spec: ExerciseSpec) -> str:
+    lines = ["assert_outcome(", "    outcome,"]
+    if spec.expected_o is not None:
+        lines.append(f"    expected_o={list(spec.expected_o)!r},")
+    if spec.expected_p is not None:
+        lines.append(f"    expected_p={list(spec.expected_p)!r},")
+    if spec.expected_rejected is not None:
+        lines.append(f"    expected_rejected={list(spec.expected_rejected)!r},")
+    if spec.expected_proposed is not None:
+        lines.append(f"    expected_proposed={spec.expected_proposed!r},")
+    if spec.expected_proposed_contains is not None:
+        lines.append(
+            f"    expected_proposed_contains={list(spec.expected_proposed_contains)!r},"
+        )
+    lines.append(")")
+    return "\n".join(lines)
+
+
+def _notebook_metadata(folder: FolderSpec, spec: ExerciseSpec) -> dict:
+    return {
+        "kernelspec": {
+            "display_name": "Python 3.10",
+            "language": "python",
+            "name": "python3",
+        },
+        "language_info": {"name": "python", "version": "3.10"},
+        "jiminy": {
+            "phase": "VI-C.1",
+            "category": "authority_exercises",
+            "folder": folder.name,
+            "exercise": spec.filename,
+            "flow": spec.flow,
+            "source": "notebooks/13_authority_exercises/build_exercises.py",
+        },
+    }
+
+
+def build_normative_notebook(
+    spec: ExerciseSpec, folder: FolderSpec, folder_dir: Path
+) -> Path:
+    """Write one normative exercise notebook and return its path."""
+    folder_dir = Path(folder_dir)
+    folder_dir.mkdir(parents=True, exist_ok=True)
+
+    semantics = "jiminy" if spec.flow == "jiminy" else "priority"
+    base_overrides = None if spec.base_overrides is None else dict(spec.base_overrides)
+    meta = None if spec.meta is None else [dict(rule) for rule in spec.meta]
+    facts = list(spec.context)
+
+    statement = f"""# {spec.title}
+
+One exercise from **{folder.title}**. {spec.notes}
+
+The notebook loads the folder-local `scenario.yaml`, runs the authority flow
+through the public JIMINY APIs, and asserts the expected result."""
+
+    variation = f"""## Variation
+
+{spec.variation}
+
+This is the only runtime variation applied on top of the folder scenario."""
+
+    compute = f"""{COMMON_IMPORTS}
+source = load_source_file(Path.cwd() / "scenario.yaml")
+facts = {facts!r}
+jim = build_jiminy(
+    source,
+    base_overrides={base_overrides!r},
+    meta={meta!r},
+)
+outcome = jiminy_outcome(
+    jim,
+    facts,
+    flow={spec.flow!r},
+    exclude_encoded={spec.exclude_encoded!r},
+)
+explanation = jim.explain(
+    outcome.accepted,
+    outcome.rejected,
+    facts,
+    generated_arguments=outcome.args_all,
+    semantics={semantics!r},
+)
+print(explanation)
+print()
+print("Proposed actions:", proposed_actions(explanation))"""
+
+    observation_lines = "\n".join(f"- {item}" for item in _expected_items(spec))
+    if not observation_lines:
+        observation_lines = "- No expected values are recorded for this exercise."
+
+    observe = f"""## What to observe
+
+{observation_lines}
+
+## Limitations
+
+This exercise is deterministic: it uses no timings, random values, or
+machine-specific paths. It applies a single variation on top of the folder
+scenario. Authority results come from `compute_jiminy` (`E | P | O`) and never
+from `compute_extension(..., semantics="priority")`."""
+
+    cells = [
+        md(statement),
+        md(variation),
+        code(compute),
+        code(_assert_source(spec)),
+        md(observe),
+    ]
+
+    notebook = nbf.v4.new_notebook(cells=cells)
+    notebook.metadata = _notebook_metadata(folder, spec)
+    path = folder_dir / spec.filename
+    nbf.write(notebook, str(path))
+    return path
+
+
+def _write_folder_readme(folder: FolderSpec, folder_dir: Path) -> Path:
+    lines = [f"# {folder.title}", "", folder.readme_intro, ""]
+    lines.append("| Exercise | Variation | Expected |")
+    lines.append("| --- | --- | --- |")
+    for spec in folder.exercises:
+        lines.append(
+            f"| [{spec.filename}]({spec.filename}) | {spec.variation} | "
+            f"{_expected_text(spec)} |"
+        )
+    lines.append("")
+    path = folder_dir / "README.md"
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return path
+
+
+def build_folder(folder: FolderSpec, root: Path = ROOT) -> Path:
+    """Write every notebook in ``folder`` plus its README and return the dir."""
+    folder_dir = Path(root) / "notebooks" / CATEGORY_DIR / folder.name
+    folder_dir.mkdir(parents=True, exist_ok=True)
+    for spec in folder.exercises:
+        if not isinstance(spec, ExerciseSpec):
+            raise TypeError(f"unsupported exercise spec: {type(spec)!r}")
+        build_normative_notebook(spec, folder, folder_dir)
+    _write_folder_readme(folder, folder_dir)
+    return folder_dir
+
+
+def write_category_readme(
+    folders: Sequence[FolderSpec], root: Path = ROOT
+) -> Path:
+    """Write the category README with one section per folder."""
+    lines = [
+        "# Authority exercises",
+        "",
+        "Each folder keeps a self-contained `scenario.yaml` and a set of "
+        "deterministic notebooks. Every notebook applies exactly one runtime "
+        "variation and asserts its expected outcome.",
+        "",
+    ]
+    for folder in folders:
+        lines.append(f"## {folder.title}")
+        lines.append("")
+        lines.append(folder.readme_intro)
+        lines.append("")
+        for spec in folder.exercises:
+            lines.append(
+                f"- [{spec.filename}]({folder.name}/{spec.filename}) — {spec.title}"
+            )
+        lines.append("")
+    path = Path(root) / "notebooks" / CATEGORY_DIR / "README.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+    return path
+
+
+def build_all(root: Path = ROOT) -> list[Path]:
+    """Build every folder in ``FOLDERS`` and the category README."""
+    paths: list[Path] = []
+    for folder in FOLDERS:
+        folder_dir = build_folder(folder, root=root)
+        paths.extend(folder_dir / spec.filename for spec in folder.exercises)
+    write_category_readme(FOLDERS, root=root)
+    return paths
+
+
+FOLDER_01 = FolderSpec(
+    name="01_base_authority",
+    title="01 · Base authority",
+    readme_intro=(
+        "These exercises isolate base stakeholder authority. The two contrary "
+        "obligations are resolved by `base_priorities`, with meta priorities "
+        "disabled (`meta=[]`) so the result depends only on the configured "
+        "authority values."
+    ),
+    exercises=[
+        ExerciseSpec(
+            filename="01_law_priority.ipynb",
+            title="Law authority discloses the risk",
+            variation="Law=5, Household=2, Manuf=1; meta priorities disabled",
+            context=["w1", "w2"],
+            base_overrides={"Law": 5, "Household": 2, "Manuf": 1},
+            meta=[],
+            expected_o=["d_disclose"],
+            expected_p=["p_monitor"],
+            expected_rejected=["d_quiet"],
+            expected_proposed="d_disclose, p_monitor",
+            notes=(
+                "Law outranks Household, so the obligation to disclose defeats "
+                "the obligation to stay quiet."
+            ),
+        ),
+        ExerciseSpec(
+            filename="02_household_priority.ipynb",
+            title="Household authority protects privacy",
+            variation="Law=2, Household=5, Manuf=1; meta priorities disabled",
+            context=["w1", "w2"],
+            base_overrides={"Law": 2, "Household": 5, "Manuf": 1},
+            meta=[],
+            expected_o=["d_quiet"],
+            expected_p=["p_monitor"],
+            expected_rejected=["d_disclose"],
+            expected_proposed="d_quiet, p_monitor",
+            notes=(
+                "Household outranks Law, so the obligation to stay quiet "
+                "defeats the obligation to disclose."
+            ),
+        ),
+        ExerciseSpec(
+            filename="03_authority_tie.ipynb",
+            title="Equal authority falls back to the tie-break",
+            variation="Law=3, Household=3, Manuf=1 (tie); meta priorities disabled",
+            context=["w1", "w2"],
+            base_overrides={"Law": 3, "Household": 3, "Manuf": 1},
+            meta=[],
+            expected_o=["d_quiet"],
+            expected_p=["p_monitor"],
+            expected_rejected=["d_disclose"],
+            expected_proposed="d_quiet, p_monitor",
+            notes=(
+                "With equal authority the deterministic tie-break keeps "
+                "`d_quiet` and rejects `d_disclose`."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [FOLDER_01]
+
+
+def main() -> None:
+    for path in build_all():
+        print(path.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()
