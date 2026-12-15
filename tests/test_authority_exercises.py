@@ -247,3 +247,29 @@ def test_build_folder_01(tmp_path):
     assert "jiminy_outcome" in code
     assert "d_disclose" in code
     assert 'Proposed actions' in code or "expected_proposed" in code
+
+
+def test_validate_discover_authority_exercises():
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "validate_notebooks", ROOT / "scripts" / "validate_notebooks.py"
+    )
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    paths = module.discover("authority_exercises")
+    assert len(paths) == 19
+    assert all(".ipynb_checkpoints" not in path.parts for path in paths)
+    assert module.notebook_category(paths[0]) == "authority_exercises"
+
+
+def test_category_readme_lists_all_folders(tmp_path):
+    from build_exercises import FOLDERS, write_category_readme
+
+    path = write_category_readme(FOLDERS, root=tmp_path)
+    text = path.read_text()
+    for folder in FOLDERS:
+        assert folder.name in text
+        for spec in folder.exercises:
+            assert spec.filename in text

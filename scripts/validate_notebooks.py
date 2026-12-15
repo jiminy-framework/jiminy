@@ -48,7 +48,10 @@ CATEGORY_DIRS = {
     ],
     "long": ["11_scientific_evaluation"],
     "scenario_gallery": ["12_scenario_gallery"],
+    "authority_exercises": ["13_authority_exercises"],
 }
+
+RECURSIVE_DIRS = {"12_scenario_gallery", "13_authority_exercises"}
 
 
 def discover(category: str) -> List[Path]:
@@ -62,7 +65,7 @@ def discover(category: str) -> List[Path]:
     paths: List[Path] = []
     for directory in directories:
         if directory.exists():
-            if directory.name == "12_scenario_gallery":
+            if directory.name in RECURSIVE_DIRS:
                 paths.extend(
                     sorted(
                         path
@@ -78,6 +81,8 @@ def discover(category: str) -> List[Path]:
 def notebook_category(path: Path) -> str:
     if "12_scenario_gallery" in path.parts:
         return "scenario_gallery"
+    if "13_authority_exercises" in path.parts:
+        return "authority_exercises"
     try:
         nb = nbformat.read(path, as_version=4)
         metadata = nb.get("metadata", {}).get("jiminy", {})
@@ -106,6 +111,8 @@ def notebook_tiers(path: Path) -> List[str]:
         tiers.append("long")
     if "12_scenario_gallery" in path.parts:
         tiers.append("scenario_gallery")
+    if "13_authority_exercises" in path.parts:
+        tiers.append("authority_exercises")
     return tiers or ["standard"]
 
 
@@ -231,7 +238,7 @@ def environment() -> Dict[str, Any]:
 
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--category", choices=["smoke", "standard", "long", "scenario_gallery", "all"], default="smoke")
+    parser.add_argument("--category", choices=["smoke", "standard", "long", "scenario_gallery", "authority_exercises", "all"], default="smoke")
     parser.add_argument("--timeout", type=int, default=300)
     parser.add_argument("--json-out", type=Path)
     parser.add_argument("--markdown-out", type=Path)

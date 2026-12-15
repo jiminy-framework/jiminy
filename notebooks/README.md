@@ -31,6 +31,7 @@ VI-C.1 scenario gallery is documented in
 | `10_case_studies` | Mobile robot, multi-robot security, handover, sensor failure, flagship | 5 |
 | `11_scientific_evaluation` | Ablation/policy comparison and runtime measurements | 2 |
 | `12_scenario_gallery` | Original-source scenario demonstrations, extensions and comparison | 16 |
+| `13_authority_exercises` | Authority, meta-priority, context and decision variations | 19 |
 | `common` | Shared presentation and reproducibility helpers | — |
 | `scenarios` | Reusable notebook scenarios | — |
 | `assets` | Generated and selected visualization assets | — |
@@ -73,13 +74,15 @@ python scripts/validate_notebooks.py --category smoke
 python scripts/validate_notebooks.py --category standard
 python scripts/validate_notebooks.py --category long
 python scripts/validate_notebooks.py --category scenario_gallery
+python scripts/validate_notebooks.py --category authority_exercises
 python scripts/validate_notebooks.py --category all
 ```
 
 The categories are execution tiers, not difficulty levels.  The smoke tier is
 a fast subset; the standard tier covers the main learning path; the long tier
 contains the scientific-evaluation notebooks; the scenario-gallery tier covers
-the sixteen Phase VI-C.1 notebooks.
+the sixteen Phase VI-C.1 notebooks; the authority-exercises tier covers the
+nineteen Phase VI-C.1 authority exercise notebooks.
 
 ## Learning paths
 
