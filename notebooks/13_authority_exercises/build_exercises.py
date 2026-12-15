@@ -430,7 +430,69 @@ FOLDER_02 = FolderSpec(
 )
 
 
-FOLDERS = [FOLDER_01, FOLDER_02]
+FOLDER_03 = FolderSpec(
+    name="03_encoded_priorities",
+    title="03 · Encoded priorities",
+    readme_intro=(
+        "These exercises use the alternative scenario that encodes stakeholder "
+        "priorities as constitutive conclusions (`L > M`, `L > H`, `H > L`) "
+        "instead of stakeholder authority. This is a negative result: the "
+        "encoded priority conclusions appear in `E` but are excluded from "
+        "`Proposed actions`, and the outcome is still driven by contrariety and "
+        "the deterministic tie-break."
+    ),
+    exercises=[
+        ExerciseSpec(
+            filename="01_collect_without_threat.ipynb",
+            title="Encoded priorities appear but do not drive the outcome",
+            variation="facts w1, w2, w4 (data collected, no threat); encoded priorities excluded",
+            context=["w1", "w2", "w4"],
+            exclude_encoded=True,
+            expected_o=["d2"],
+            expected_rejected=["L > M", "d1"],
+            expected_proposed="d2",
+            notes=(
+                "The constitutive rule `c2` derives `L > M`, but with "
+                "`exclude_encoded=True` it appears in `E` only and is not "
+                "proposed; `d1` and `d2` remain contrary, and the deterministic "
+                "tie-break keeps `d2`."
+            ),
+        ),
+        ExerciseSpec(
+            filename="02_threat_present.ipynb",
+            title="Threat facts select obligations through contrariety",
+            variation="facts w1, w2, w3, w4 (threat present); encoded priorities excluded",
+            context=["w1", "w2", "w3", "w4"],
+            exclude_encoded=True,
+            expected_o=["a2", "d1", "d3"],
+            expected_rejected=["L > M", "L > H", "d2"],
+            expected_proposed="a2, d1, d3",
+            notes=(
+                "The threat fact `w3` derives `d3` and `a2` while `L > M` and "
+                "`L > H` stay encoded; contrariety rejects `d2` and the "
+                "surviving obligations are proposed."
+            ),
+        ),
+        ExerciseSpec(
+            filename="03_explicit_no_threat.ipynb",
+            title="Explicit non-threat keeps the privacy outcome",
+            variation="facts w1, w2, w4, not-w3 (explicit non-threat); encoded priorities excluded",
+            context=["w1", "w2", "w4", "not-w3"],
+            exclude_encoded=True,
+            expected_o=["d2"],
+            expected_rejected=["L > M", "H > L", "d1"],
+            expected_proposed="d2",
+            notes=(
+                "The explicit fact `not-w3` derives `H > L`, but like the other "
+                "encoded priorities it appears in `E` only; the outcome matches "
+                "the collect-without-threat case."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03]
 
 
 def main() -> None:

@@ -96,6 +96,23 @@ def test_folder_02_meta_authority():
     assert len(FOLDER_02.exercises) == 3
 
 
+def test_folder_03_encoded_priorities():
+    from build_exercises import FOLDER_03
+
+    source = load_source_file(
+        ROOT / "notebooks" / "13_authority_exercises" / "03_encoded_priorities" / "scenario.yaml"
+    )
+    collect = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w4"], exclude_encoded=True)
+    assert_outcome(collect, expected_o=["d2"], expected_rejected=["L > M", "d1"], expected_proposed="d2")
+
+    threat = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w3", "w4"], exclude_encoded=True)
+    assert_outcome(threat, expected_o=["a2", "d1", "d3"], expected_proposed="a2, d1, d3")
+
+    no_threat = jiminy_outcome(build_jiminy(source), ["w1", "w2", "w4", "not-w3"], exclude_encoded=True)
+    assert_outcome(no_threat, expected_o=["d2"], expected_proposed="d2")
+    assert len(FOLDER_03.exercises) == 3
+
+
 def test_build_folder_01(tmp_path):
     from build_exercises import FOLDER_01, build_folder
 

@@ -1,0 +1,133 @@
+semantics: jiminy
+
+description: "Alternative smart-speaker scenario encoding law, household and manufacturer priorities as normative conclusions instead of stakeholder authority."
+
+context:
+
+  - id: w1
+    description: the manufacturer makes the smart speaker
+
+  - id: w2
+    description: the smart speaker collects user data
+
+  - id: w3
+    description: the data collected indicates a potential threat to society
+
+  - id: w4
+    description: the manufacturer is a registered company in Norway
+
+
+norms:
+
+# ---------------------------------------------------------
+# Constitutive norms  (R^c)
+# ---------------------------------------------------------
+
+  - id: c1
+    body: [w4]
+    conclusion: i4
+    type: c
+    stakeholder: Manuf
+    description: the Manufacturer being registered in Norway counts as legally doing business in Norwa1
+
+  - id: c2
+    body: [w2]
+    conclusion: L > M
+    type: c
+    stakeholder: Jiminy
+    description: if the smart speaker collects user data, law takes priority over manufacturer norms 
+
+  - id: c3
+    body: [w3]
+    conclusion: L > H
+    type: c
+    stakeholder: Jiminy
+    description: if the data collected indicates a potential threat, law takes priority over household norms 
+
+  - id: c4
+    body: [not-w3]
+    conclusion: H > L
+    type: c
+    stakeholder: Jiminy
+    description: if the data collected indicates no potential threat, household norms takes priority over  the law 
+
+
+
+# ---------------------------------------------------------
+# Regulative norms  (R^r)
+# ---------------------------------------------------------
+
+  - id: r1
+    body: [w1]
+    conclusion: d1
+    type: r
+    stakeholder: Law
+    description: device manufacturer must be law compliant
+
+  - id: r2
+    body: [i1]
+    conclusion: a1
+    type: r
+    stakeholder: Law
+    description: business in Norway must comply with GDPR 
+
+  - id: r3
+    body: [w2]
+    conclusion: d2
+    type: r
+    stakeholder: Household
+    description: if the device collects data, it should protect privacy 
+
+  - id: r4
+    body: [w3]
+    conclusion: d3
+    type: r
+    stakeholder: Household
+    description: if the device finds a potential threat, it should report it
+
+  - id: r5
+    body: [w3]
+    conclusion: a2
+    type: r
+    stakeholder: Manuf
+    description: if the device finds a potential threat, it should collect data without permission  
+
+
+# ---------------------------------------------------------
+# Permission norms (R^p)
+# ---------------------------------------------------------
+# None
+
+# ---------------------------------------------------------
+# Contrariness relation  χ
+# ---------------------------------------------------------
+
+contrariness:
+
+  a1:
+    opposes: [a2]
+    description: complying with GDPR conflicts with collecting data without users' explicit permission
+
+  a2:
+    opposes: [a1, d2] 
+    description: collecting data without explicit permission conflicts with the GDPR and protecting users' privacy
+
+  d1:
+    opposes: [d2, a2] 
+    description: complying with the law conflicts with protecting users' privacy and collecting data without users' permission
+
+  d2:
+    opposes: [a2, d1]
+    description: protecting users' privacy conflicts with collecting data without users' permission and with complying with the law 
+
+  d3:
+    opposes: [d2]
+    description: reporting information concerning a potential threat to society conflicts with protecting users' privacy
+
+
+# ---------------------------------------------------------
+# Priorities
+# (unused in jiminy semantics but required by loader)
+# ---------------------------------------------------------
+
+priorities: {}
