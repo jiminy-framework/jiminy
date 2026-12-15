@@ -1209,7 +1209,7 @@ class Jiminy:
         # ------------------------------------------------
         final_actions = ", ".join(
             sorted(A.hd for A in accepted if not A.hd.startswith("i"))
-        )
+        ) or "none"
 
         lines.append(f"FINAL MORAL RECOMMENDATION\n{sep}")
         lines.append(f"Proposed actions: {final_actions}")

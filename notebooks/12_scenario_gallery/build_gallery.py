@@ -370,7 +370,7 @@ explanation = jim.explain(
     generated_arguments=arguments,
     semantics="priority",
 )
-print("\\n".join(explanation.splitlines()[:40]))
+print("\\n".join(explanation.splitlines()))
 """
             )
         )
