@@ -161,6 +161,37 @@ def test_folder_05_multistakeholder():
     assert len(FOLDER_05.exercises) == 3
 
 
+def test_folder_06_permission_conflict():
+    from build_exercises import FOLDER_06
+
+    source = load_source_file(
+        ROOT / "notebooks" / "13_authority_exercises" / "06_permission_conflict" / "scenario.yaml"
+    )
+    ctx = ["w1", "w2", "w3", "w4"]
+
+    baseline = jiminy_outcome(
+        build_jiminy(source, base_overrides={"Law": 5}, meta=[]), ctx
+    )
+    assert_outcome(
+        baseline,
+        expected_o=["d_compliant", "d_report"],
+        expected_p=["d_collect_no_consent"],
+        expected_rejected=["d_gdpr", "d_protect_privacy"],
+        expected_proposed="d_collect_no_consent, d_compliant, d_report",
+    )
+
+    raised = jiminy_outcome(
+        build_jiminy(source, base_overrides={"Law": 9}, meta=[]), ctx
+    )
+    assert_outcome(
+        raised,
+        expected_o=["d_compliant", "d_report"],
+        expected_p=["d_collect_no_consent"],
+        expected_rejected=["d_gdpr", "d_protect_privacy"],
+    )
+    assert len(FOLDER_06.exercises) == 2
+
+
 def test_build_folder_01(tmp_path):
     from build_exercises import FOLDER_01, build_folder
 

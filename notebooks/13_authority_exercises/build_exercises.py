@@ -639,7 +639,58 @@ FOLDER_05 = FolderSpec(
 )
 
 
-FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03, FOLDER_04, FOLDER_05]
+FOLDER_06 = FolderSpec(
+    name="06_permission_conflict",
+    title="06 · Permission versus obligation",
+    readme_intro=(
+        "These exercises show that an active permission absorbs conflicting "
+        "obligations regardless of authority. With meta priorities disabled "
+        "(`meta=[]`), raising the base `Law` authority from 5 to 9 leaves the "
+        "outcome unchanged: `d_collect_no_consent` remains an accepted "
+        "permission while the conflicting obligations `d_gdpr` and "
+        "`d_protect_privacy` stay rejected."
+    ),
+    exercises=[
+        ExerciseSpec(
+            filename="01_law_baseline.ipynb",
+            title="An active permission absorbs conflicting obligations",
+            variation="Law=5; meta priorities disabled; facts w1, w2, w3, w4",
+            context=["w1", "w2", "w3", "w4"],
+            base_overrides={"Law": 5},
+            meta=[],
+            expected_o=["d_compliant", "d_report"],
+            expected_p=["d_collect_no_consent"],
+            expected_rejected=["d_gdpr", "d_protect_privacy"],
+            expected_proposed="d_collect_no_consent, d_compliant, d_report",
+            notes=(
+                "The active permission `d_collect_no_consent` conflicts with the "
+                "obligations `d_gdpr` and `d_protect_privacy`; the permission "
+                "absorbs both, so they are rejected while `d_compliant` and "
+                "`d_report` remain accepted."
+            ),
+        ),
+        ExerciseSpec(
+            filename="02_law_raised.ipynb",
+            title="Raising Law authority does not revive the rejected obligations",
+            variation="Law=9; meta priorities disabled; facts w1, w2, w3, w4",
+            context=["w1", "w2", "w3", "w4"],
+            base_overrides={"Law": 9},
+            meta=[],
+            expected_o=["d_compliant", "d_report"],
+            expected_p=["d_collect_no_consent"],
+            expected_rejected=["d_gdpr", "d_protect_privacy"],
+            expected_proposed="d_collect_no_consent, d_compliant, d_report",
+            notes=(
+                "Even with `Law` raised to 9, the active permission "
+                "`d_collect_no_consent` still absorbs the conflicting "
+                "obligations, so the outcome is identical to the baseline."
+            ),
+        ),
+    ],
+)
+
+
+FOLDERS = [FOLDER_01, FOLDER_02, FOLDER_03, FOLDER_04, FOLDER_05, FOLDER_06]
 
 
 def main() -> None:
