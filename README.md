@@ -5,7 +5,7 @@ Jiminy Engine is a Python implementation of a **normative reasoning and argument
 
 ![Tests](https://github.com/jiminy-framework/jiminy/actions/workflows/tests.yml/badge.svg)
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jiminy-framework/jiminy/HEAD)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jiminy-framework/jiminy/refactor/repo-consolidation)
 
 
 The engine operationalizes the model proposed in:
@@ -1003,19 +1003,35 @@ This scenario activates a different reasoning path and produces a different reco
 
 ## Running the TUI Option
 
-To run the Textual User Interface (TUI) for Jiminy, use the following command:
+Install the optional Textual dependency and launch the interactive terminal UI:
 
 ```bash
-python3 -m tui.run_tui <scenario_file>
+pip install -e ".[tui]"
+jiminy tui
 ```
 
-Replace `<scenario_file>` with the path to your desired scenario file. For example:
+With no arguments, `jiminy tui` opens a scenario picker. Choose a legacy
+JAIR scenario to get the togglable-facts flow (with an optional external
+causal model), or choose a versioned `scenarios/phase_v/` case to get the
+read-only schema 1.0 decision flow. For example:
+
+```bash
+jiminy tui --scenario scenarios/candy_unified.yaml
+jiminy tui --scenario scenarios/phase_v/emergency_stop.yaml
+jiminy tui --scenario scenarios/candy_unified.yaml \
+    --causal-model scenarios/causal/hri_handover.json
+```
+
+The convenience script `jiminy-tui` accepts the same flags. The historical
+form still works:
 
 ```bash
 python3 -m tui.run_tui scenarios/candy_unified.yaml
 ```
 
-You will be able to activate or deactive the w_1 using the keyboard.
+Use the facts checkboxes (legacy), the semantics selector, `Space`/`e` to
+evaluate, `a` for the ASPIC+ framework, `c` for the causal model, and `x`
+for explanations. The flow does not require Graphviz or Pillow.
 
 ---
 

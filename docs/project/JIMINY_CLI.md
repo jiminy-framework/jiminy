@@ -23,6 +23,8 @@ jiminy scenario run <scenario>
 jiminy scenario report <scenario> [--output-dir DIR]
 jiminy benchmark [--config C0|C1|C2|C3|C4|C5] [--scenario-dir DIR]
                  [--output-dir DIR] [--seed N] [--repeat N] [--experiment-id ID]
+jiminy tui [--scenario PATH] [--causal-model PATH]
+           [--scenarios-dir DIR] [--causal-dir DIR]
 ```
 
 Global option: `--json` emits machine-readable JSON.
@@ -44,7 +46,7 @@ Global option: `--json` emits machine-readable JSON.
 | 0 | success |
 | 1 | runtime error (e.g. verification failed) |
 | 2 | usage / validation error |
-| 3 | rendering backend unavailable (e.g. Graphviz missing for SVG/PNG) |
+| 3 | rendering backend unavailable (e.g. Graphviz missing for SVG/PNG) or the optional Textual dependency is missing for `jiminy tui` |
 
 ## 4. Machine-readable output
 
@@ -63,18 +65,41 @@ jiminy --json benchmark --config C2 --scenario-dir scenarios/phase_v \
     --output-dir experiments/results --seed 1
 ```
 
-## 5. Compatibility entry points
+## 5. Interactive terminal UI
+
+`jiminy tui` launches the Textual user interface (the `jiminy-tui` console
+script is equivalent). It requires the optional `tui` extra:
+
+```bash
+pip install -e ".[tui]"
+jiminy tui
+```
+
+With no `--scenario`, a picker lists scenarios discovered under
+`--scenarios-dir` (default `scenarios`), grouped by directory and labelled
+`legacy`, `v1.0` or `invalid`. Selecting a legacy scenario opens the optional
+causal-model picker (`--causal-dir`, default `scenarios/causal`); selecting a
+versioned schema 1.0 scenario shows the schema notice and opens the read-only
+decision flow directly. `--scenario PATH` skips the pickers, and
+`--causal-model PATH` applies only to legacy scenarios (it is ignored with a
+notice for versioned ones). Invalid files produce a visible notice and leave
+the application usable. The flow ends at explanations; no graph rendering is
+required.
+
+## 6. Compatibility entry points
 
 The following entry points are preserved:
 
 - `jiminy-aspic` → `cli.aspic_cli:main`
 - `jiminy-causal` → `cli.causal_cli:main`
+- `jiminy-tui` → `jiminy.interfaces.tui.run_tui:main`
 
-The legacy `cli/jiminy_cli.py` now exposes `main(argv=None)` and no longer
-executes at import time. It is not registered as a console script; the
-authoritative CLI is `cli/main.py`.
+The real terminal-interface code lives in `jiminy/interfaces/`; root `cli/`
+and `tui/` are compatibility shims. The legacy `cli/jiminy_cli.py` exposes
+`main(argv=None)` and no longer executes at import time. It is not registered
+as a console script; the authoritative CLI is `cli/main.py`.
 
-## 6. Behaviour
+## 7. Behaviour
 
 - `validate` loads and validates scenario files against the versioned schema.
 - `run` executes the full end-to-end pipeline and labels outcomes `simulated`.
@@ -91,7 +116,7 @@ authoritative CLI is `cli/main.py`.
 - `scenario report` generates the full artifact set under `--output-dir`.
 - `benchmark` runs the C0–C5 evaluation harness and writes JSON/CSV.
 
-## 7. Tests
+## 8. Tests
 
 `tests/test_cli_main.py` covers: import safety, validation, run, decide, reason,
 explain, verify, visualize (DOT and missing Graphviz), counterfactual,

@@ -6,28 +6,42 @@ from textual.widgets import Checkbox, Static
 from textual.containers import Vertical, VerticalScroll
 from .messages import UpdateFacts, ShowEvaluation
 import os
-from PIL import Image as PILImage
 
 # ------------------------------------------------------------------------------
 # FACTS PANEL
 # ------------------------------------------------------------------------------
 class FactsPanel(Static):
 
-    def __init__(self, facts_dict, **kwargs):
+    def __init__(self, facts_dict=None, readonly=False, **kwargs):
         super().__init__(**kwargs)
-        self.facts_dict = facts_dict
+        self.facts_dict = dict(facts_dict or {})
+        self.readonly = readonly
         self.checkboxes = {}
 
     def compose(self):
         with Vertical():
             for fid, desc in self.facts_dict.items():
-                cb = Checkbox(f"{fid} – {desc}")
-                self.checkboxes[fid] = cb
-                yield cb
+                label = f"{fid} – {desc}" if desc else fid
+                if self.readonly:
+                    yield Static(label, classes="readonly-fact")
+                else:
+                    cb = Checkbox(label)
+                    self.checkboxes[fid] = cb
+                    yield cb
+
+    async def set_facts(self, facts_dict, readonly=False):
+        """Replace the displayed facts (legacy checkboxes or read-only)."""
+        self.facts_dict = dict(facts_dict or {})
+        self.readonly = readonly
+        self.checkboxes = {}
+        await self.recompose()
+
+    def active_facts(self):
+        """Return the checked fact ids (empty for read-only facts)."""
+        return [fid for fid, cb in self.checkboxes.items() if cb.value]
 
     def on_checkbox_changed(self, event: Checkbox.Changed):
-        active = [fid for fid, cb in self.checkboxes.items() if cb.value]
-        self.post_message(UpdateFacts(active))
+        self.post_message(UpdateFacts(self.active_facts()))
 
 
 # ------------------------------------------------------------------------------
@@ -40,8 +54,11 @@ class ArgumentationPanel(Static):
         args_desc = getattr(msg, "args_description", {}) or {}
 
         def fmt(a):
-            d = args_desc.get(a.hd, "(no description)")
-            return f"- [b]{a.hd}[/b] — {d}"
+            if hasattr(a, "hd"):
+                d = args_desc.get(a.hd, "(no description)")
+                return f"- [b]{a.hd}[/b] — {d}"
+            label = str(getattr(a, "conclusion", a))
+            return f"- [b]{label}[/b]"
 
         accepted = "\n".join(fmt(a) for a in msg.accepted) or "(none)"
         rejected = "\n".join(fmt(a) for a in msg.rejected) or "(none)"
@@ -66,6 +83,51 @@ class ActionsPanel(Static):
 
 
 # ------------------------------------------------------------------------------
+# DECISION PANEL (versioned scenarios only)
+# ------------------------------------------------------------------------------
+class DecisionPanel(VerticalScroll):
+    """Scrollable panel showing the decision record."""
+
+    def on_mount(self):
+        self.content = Static("(no decision)")
+        self.mount(self.content)
+
+    def show(self, decision):
+        selected = (
+            decision.selected.action_id
+            if decision.selected is not None
+            else "(abstain)"
+        )
+        lines = [
+            "[b]DECISION[/b]",
+            f"Policy: {decision.policy}",
+            f"Selected: {selected}",
+            f"Abstained: {decision.abstained}",
+            f"Reason: {decision.reason}",
+            "",
+            "[b]RANKED CANDIDATES[/b]",
+        ]
+        for candidate, result, criteria in decision.ranked:
+            lines.append(
+                f"- {candidate.action_id}: violations={criteria.violations}, "
+                f"risk={criteria.risk}, authority={criteria.authority}, "
+                f"activated={criteria.activated}"
+            )
+        lines.append("")
+        lines.append(
+            "Pareto frontier: "
+            + (", ".join(decision.pareto_frontier) or "(none)")
+        )
+        lines.append(
+            "Unresolved: " + (", ".join(decision.unresolved) or "(none)")
+        )
+        self.content.update("\n".join(lines))
+
+    def clear(self):
+        self.content.update("[b]DECISION[/b]\n\n(cleared)")
+
+
+# ------------------------------------------------------------------------------
 # NARRATIVE PANEL
 # ------------------------------------------------------------------------------
 class NarrativePanel(VerticalScroll):
@@ -83,7 +145,7 @@ class NarrativePanel(VerticalScroll):
             f"[i]Semantics: {self.app.current_semantics.upper()}[/i]\n\n"
             + (msg.narrative or "(none)")
         )
-    
+
     def clear(self):
         self.content.update("[b]Narrative[/b]\n\n(cleared)")
 
@@ -105,6 +167,8 @@ class GraphPanel(Static):
 
     def _png_to_ascii(self, path, width=80):
         try:
+            from PIL import Image as PILImage
+
             img = PILImage.open(path).convert("L")
             wpercent = width / img.size[0]
             hsize = int(img.size[1] * wpercent)
@@ -118,6 +182,8 @@ class GraphPanel(Static):
                     out += chars[idx]
                 out += "\n"
             return out
+        except ImportError:
+            return "[Pillow not installed: graph ASCII unavailable]"
         except Exception as e:
             return f"[Error rendering ASCII graph: {e}]"
 
@@ -150,7 +216,6 @@ class DungGraphPanel(VerticalScroll):
         self.content.update("[b]DUNG[/b]\n\n(cleared)")
 
 
-
 # ------------------------------------------------------------------------------
 # HELP PANEL
 # ------------------------------------------------------------------------------
@@ -164,6 +229,8 @@ class HelpPanel(Static):
             "[b][A][/b] ASPIC+   "
             "[b][C][/b] Causal model   "
             "[b][X][/b] Explanations   "
+            "[b][N][/b] Naive   "
+            "[b][P][/b] Priority   "
             "[b][R][/b] Reset   "
             "[b][Q][/b] Quit"
         )

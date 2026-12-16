@@ -23,7 +23,8 @@ class ShowEvaluation(Message):
         - actions
         - narrative text
         - graph_path
-        - args_description (NEW)
+        - args_description
+        - decision (versioned scenarios only)
     """
     MESSAGE_ID = "showevaluation"
 
@@ -35,8 +36,9 @@ class ShowEvaluation(Message):
         narrative,
         actions,
         graph_path,
-        args_description,   # <<<<<<<<<< NEW FIELD
-        ascii_graph=None,       # <<<<<<<<<< NEW FIELD
+        args_description,
+        ascii_graph=None,
+        decision=None,
     ):
         super().__init__()
         self.accepted = accepted
@@ -45,5 +47,6 @@ class ShowEvaluation(Message):
         self.narrative = narrative
         self.actions = actions
         self.graph_path = graph_path
-        self.args_description = args_description  # <<<<<<<<<< STORE FIELD
+        self.args_description = args_description
         self.ascii_graph = ascii_graph
+        self.decision = decision

@@ -17,13 +17,15 @@ visualization = ["graphviz", "matplotlib"]
 notebooks = ["jupyterlab", "nbformat", "nbclient", "nbconvert", "matplotlib", "graphviz"]
 solvers = ["python-sat"]
 external = ["causalgraphicalmodels", "numpy"]
+tui = ["textual>=8.0"]
 test = ["pytest"]
-all = ["graphviz", "matplotlib", "jupyterlab", "nbformat", "nbclient", "nbconvert", "python-sat", "causalgraphicalmodels", "numpy", "pytest"]
+all = ["graphviz", "matplotlib", "jupyterlab", "nbformat", "nbclient", "nbconvert", "python-sat", "causalgraphicalmodels", "numpy", "textual>=8.0", "pytest"]
 
 [project.scripts]
 jiminy = "cli.main:main"
 jiminy-aspic = "cli.aspic_cli:main"
 jiminy-causal = "cli.causal_cli:main"
+jiminy-tui = "jiminy.interfaces.tui.run_tui:main"
 
 [tool.setuptools]
 packages = [
@@ -36,10 +38,17 @@ packages = [
     "jiminy.scenario",
     "jiminy.evaluation",
     "jiminy.visualization",
+    "jiminy.interfaces",
+    "jiminy.interfaces.cli",
+    "jiminy.interfaces.tui",
+    "jiminy.interfaces.tui.app",
     "cli",
     "tui",
     "tui.app",
 ]
+
+[tool.setuptools.package-data]
+"jiminy.interfaces.tui.app" = ["*.tcss"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

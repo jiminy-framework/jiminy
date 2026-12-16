@@ -13,3 +13,4 @@ notebook
 nbformat
 nbclient
 nbconvert
+textual>=8.0

@@ -39,6 +39,9 @@ ros2_ws/       # ROS 2 integration
 - Subpackages preserved: `jiminy.aspic`, `jiminy.causal`, `jiminy.decision`,
   `jiminy.evaluation`, `jiminy.explanation`, `jiminy.reasoning`,
   `jiminy.scenario`, `jiminy.visualization`.
+- Terminal-facing code lives in `jiminy/interfaces/cli/` and
+  `jiminy/interfaces/tui/`. Root `cli/` and `tui/` are compatibility shims
+  that re-export the public names; do not move the real code back.
 - Public APIs and entry points must remain compatible:
   - `jiminy = cli.main:main`
   - `jiminy-aspic = cli.aspic_cli:main`
