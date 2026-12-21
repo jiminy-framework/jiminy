@@ -6,6 +6,7 @@
 |---|---|---|---|
 | `01_ablation_and_policy_comparison.ipynb` | advanced | 35 min | Preserved ablation artifacts, a new reproducibility run, and policy comparison on identical inputs. |
 | `02_runtime_performance.ipynb` | advanced | 35 min | Preserved runtime results, new fast/deep measurements and honest non-guarantees. |
+| `03_engineering_integration_evaluation.ipynb` | advanced | 30 min | Integrated prospective/retrospective checks, explanation and certificate verification, tamper rejection, budget governance, determinism and argumentation modes. |
 
 ## Learning objective
 
@@ -36,8 +37,11 @@ persisted.
 
 ## Validation
 
-Both notebooks are in the long tier.  Assertions check artifact preservation,
-run completeness, absence of errors and policy differences.
+All three notebooks are in the long tier.  Assertions check artifact
+preservation, run completeness, absence of errors, policy differences,
+explanation and certificate verification, explicit budget statuses, determinism
+and argumentation modes.  The engineering-integration notebook deliberately
+does not reproduce the companion IWINAC head-collapse timing benchmark.
 
 ## Limitations
 

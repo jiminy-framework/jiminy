@@ -29,7 +29,7 @@ VI-C.1 scenario gallery is documented in
 | `08_explainability` | Why/why-not explanations and independent verification | 2 |
 | `09_visualization` | Unified visualization gallery | 1 |
 | `10_case_studies` | Mobile robot, multi-robot security, handover, sensor failure, flagship | 5 |
-| `11_scientific_evaluation` | Ablation/policy comparison and runtime measurements | 2 |
+| `11_scientific_evaluation` | Ablation/policy comparison, runtime measurements and integrated engineering evaluation | 3 |
 | `12_scenario_gallery` | Original-source scenario demonstrations, extensions and comparison | 16 |
 | `13_authority_exercises` | Authority, meta-priority, context and decision variations | 19 |
 | `common` | Shared presentation and reproducibility helpers | — |
