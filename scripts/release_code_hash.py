@@ -202,7 +202,7 @@ def render_markdown(manifest: Dict[str, object]) -> str:
     lines.append("")
     lines.append(
         "Per-file SHA-256 digests are recorded in "
-        "`docs/JIMINY_RELEASE_MANIFEST.json`."
+        "`docs/releases/JIMINY_RELEASE_MANIFEST.json`."
     )
     lines.append("")
     return "\n".join(lines)
@@ -220,10 +220,10 @@ def main(argv=None) -> int:
         default="recorded in the annotated release tag",
     )
     parser.add_argument(
-        "--json-output", default="docs/JIMINY_RELEASE_MANIFEST.json"
+        "--json-output", default="docs/releases/JIMINY_RELEASE_MANIFEST.json"
     )
     parser.add_argument(
-        "--md-output", default="docs/JIMINY_RELEASE_MANIFEST.md"
+        "--md-output", default="docs/releases/JIMINY_RELEASE_MANIFEST.md"
     )
     args = parser.parse_args(argv)
 
