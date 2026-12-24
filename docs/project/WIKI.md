@@ -10,15 +10,15 @@ page-per-topic documentation lives at:
 | Field | Value |
 |---|---|
 | Release | `v0.4.0` |
-| Release commit | `6f86340b272c0d735f5c5f46592cbd5ba1b0376e` |
-| Base commit | `6f86340b272c0d735f5c5f46592cbd5ba1b0376e` |
-| Executed-code SHA-256 | `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` |
-| Source-tree SHA-256 | `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` |
-| Verification | **673 passed, 0 skipped** |
+| Release commit | `f20296b1b68968150d3ddd443ddc4a404aaa99ba` |
+| Base commit | `f20296b1b68968150d3ddd443ddc4a404aaa99ba` |
+| Executed-code SHA-256 | `3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6` |
+| Source-tree SHA-256 | `b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489` |
+| Verification | **673 passed, 0 skipped** (clean checkout; CI matrix 3.9–3.11 green) |
 
 - GitHub Release: https://github.com/jiminy-framework/jiminy/releases/tag/v0.4.0
 - Release manifest: `docs/releases/JIMINY_RELEASE_MANIFEST.json`
-- Reproduce the hash: `python scripts/release_code_hash.py --release v0.4.0 --release-commit 6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
+- Reproduce the hash: `python scripts/release_code_hash.py --release v0.4.0 --release-commit f20296b1b68968150d3ddd443ddc4a404aaa99ba`
 
 ## Wiki pages
 

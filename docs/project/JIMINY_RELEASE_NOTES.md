@@ -29,10 +29,12 @@ release-manifest output path.
   comparison, visualization consolidation, process-isolation primitive, ROS 2
   workspace/docs, containers and persistent deliverables.
 - **GitHub Actions:** repaired Python 3.9 runner support (`ubuntu-24.04`),
-  installed `.[all]` extras for full-suite jobs, restored optional TUI test
-  skipping for minimal installs, corrected Doxygen paths, and upgraded actions
-  (`checkout@v7`, `setup-python@v7`, `upload-pages-artifact@v5`,
-  `deploy-pages@v5`).
+  installed `.[all]` extras and Graphviz for full-suite jobs, restored optional
+  TUI and Graphviz skipping for minimal installs, decoupled the
+  authority-exercise regression from the ignored `scenarios/jair_alt.yaml`
+  (using the tracked byte-identical scenario copy), corrected Doxygen paths,
+  and upgraded actions (`checkout@v7`, `setup-python@v7`,
+  `upload-pages-artifact@v5`, `deploy-pages@v5`).
 - **Release tooling:** `scripts/release_code_hash.py` now writes the release
   manifest under `docs/releases/`.
 
@@ -40,15 +42,16 @@ release-manifest output path.
 
 | Check | Result |
 |---|---|
-| Full regression suite | **673 passed, 0 skipped** (`.venv/bin/python -m pytest -q`) |
-| Python matrix (`.[all]`) | **673 passed** each on Python 3.9, 3.10 and 3.11 |
-| Minimal install | **639 passed, 24 skipped** (optional TUI tests skip explicitly) |
+| Full regression suite | **673 passed, 0 skipped** on a clean checkout (`.venv/bin/python -m pytest -q`) |
+| Python matrix (`.[all]`) | **673 passed** each on Python 3.9, 3.10 and 3.11 (local and CI) |
+| Minimal install | **639 passed, 24 skipped** locally with Graphviz; **637 passed, 26 skipped** in CI without Graphviz `dot` (optional TUI/Graphviz tests skip explicitly) |
+| Remote GitHub Actions | **All four workflows green** on `f20296b`: Jiminy Tests, ASPIC+ Formal Validation, JIMINY Phase V (7/7 jobs), Doxygen Pages (build + deploy) |
 | Wheel build | `jiminy_engine-0.4.0-py3-none-any.whl` built |
 | Clean install | isolated venv with `pyyaml`; import and CLI smoke passed |
 | Package/module version | `0.4.0` / `0.4.0` |
 | Release label | `v0.4.0` |
-| Executed-code SHA-256 | `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` (216 files) |
-| Source-tree SHA-256 | `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` (224 files) |
+| Executed-code SHA-256 | `3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6` (216 files) |
+| Source-tree SHA-256 | `b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489` (224 files) |
 
 ## Artifacts
 

@@ -42,6 +42,12 @@ the structural repository consolidation and consolidated terminal interfaces on
   - Full-suite jobs install all optional extras (`.[all]`).
   - TUI tests skip explicitly when `textual` is not installed, restoring the
     `minimal-install` job.
+  - The authority-exercise regression reads the tracked byte-identical
+    `notebooks/13_authority_exercises/03_encoded_priorities/scenario.yaml`
+    instead of the user-owned, version-ignored `scenarios/jair_alt.yaml`.
+  - Full-suite CI jobs install Graphviz; the visualization acceptance test
+    skips explicitly when the optional `dot` binary is unavailable, restoring
+    clean-checkout and `minimal-install` runs.
   - Doxygen Pages uses `docs/development/Doxyfile` and
     `docs/development/mainpage.dox`, and preserves `.nojekyll`.
   - Actions upgraded to `actions/checkout@v7`, `actions/setup-python@v7`,
@@ -51,9 +57,15 @@ the structural repository consolidation and consolidated terminal interfaces on
 
 ### Verification
 
-- Full regression suite: **673 passed, 0 skipped** (Python 3.10).
+- Full regression suite on a clean checkout (without locally preserved user
+  files): **673 passed, 0 skipped** (Python 3.10).
 - Matrix runs with `.[all]`: **673 passed** each on Python 3.9, 3.10 and 3.11.
-- Minimal install: **639 passed, 24 skipped** (optional TUI tests skip explicitly).
+- Minimal install: **639 passed, 24 skipped** locally with Graphviz present;
+  **637 passed, 26 skipped** in CI without the optional Graphviz `dot` binary
+  (optional TUI and Graphviz tests skip explicitly).
+- Remote GitHub Actions on `f20296b`: **all four workflows green** — Jiminy
+  Tests (3.9/3.10/3.11), ASPIC+ Formal Validation (3.9/3.10/3.11), JIMINY
+  Phase V (7/7 jobs), and Doxygen Pages (build + deploy).
 - Wheel `jiminy_engine-0.4.0-py3-none-any.whl` built and clean-installed with
   `pyyaml`; CLI smoke tests passed.
 

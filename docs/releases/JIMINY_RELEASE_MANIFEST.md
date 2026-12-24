@@ -1,19 +1,19 @@
 # JIMINY Release Manifest
 
 - Release: `v0.4.0`
-- Base commit: `6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
-- Release commit: `6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
+- Base commit: `f20296b1b68968150d3ddd443ddc4a404aaa99ba`
+- Release commit: `f20296b1b68968150d3ddd443ddc4a404aaa99ba`
 - Hash algorithm: sha256-tree (sorted relative path + NUL + file sha256 digest)
 
 ## Executed code hash
 
-`a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c`
+`3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6`
 
 This hash covers the package, CLI, TUI, tests, scenario inputs and packaging files that were exercised by the test suite. It is the hash of the code actually executed, not merely the base commit.
 
 ## Source tree hash
 
-`acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f`
+`b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489`
 
 This hash additionally covers the repository scripts.
 
@@ -52,7 +52,7 @@ This hash additionally covers the repository scripts.
 - python: `3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]`
 - platform: `Linux-6.8.0-149-generic-x86_64-with-glibc2.35`
 - machine: `x86_64`
-- git_revision: `6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
+- git_revision: `f20296b1b68968150d3ddd443ddc4a404aaa99ba`
 - packages:
   - causalgraphicalmodels: `0.0.4`
   - graphviz: `0.21`

@@ -20,12 +20,12 @@
 | Field | Value |
 |---|---|
 | Git revision (HEAD) | `see annotated tag v0.4.0` |
-| Executed-code SHA-256 | `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` (216 files) |
-| Source-tree SHA-256 | `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` (224 files) |
+| Executed-code SHA-256 | `3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6` (216 files) |
+| Source-tree SHA-256 | `b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489` (224 files) |
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
 | Release | `v0.4.0` **stable released**; supersedes the `v0.3.1-rc.1` release candidate |
 | Branch | `main` |
-| Test suite | 673 passed, 0 skipped (current); matrix verified on Python 3.9, 3.10 and 3.11 |
+| Test suite | 673 passed, 0 skipped (current, clean checkout); matrix verified on Python 3.9, 3.10 and 3.11; remote CI green |
 | Package | `jiminy-engine` 0.4.0 (PEP 440) |
 | Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels` (Python 3.10 shim), `numpy`, `graphviz`, `matplotlib`, Graphviz `dot` 2.43.0 |
 | Notebook validation | 40/40 verified; 1289 cells (409 code); 136.91 s (v0.3.1-rc.1 snapshot) |
@@ -397,12 +397,13 @@ Next actions (priority order):
 |---|---|---|
 | Package version `0.4.0` | VERIFIED | `pyproject.toml`, `jiminy.version`, `jiminy.__version__` |
 | Release label/tag `v0.4.0` | RELEASED | annotated tag, branch push and GitHub release |
-| Full regression suite | VERIFIED | 673 passed, 0 skipped |
-| Python matrix (`.[all]`) | VERIFIED | 673 passed each on Python 3.9, 3.10 and 3.11 |
-| Minimal install | VERIFIED | 639 passed, 24 skipped (optional TUI tests skip explicitly) |
+| Full regression suite | VERIFIED | 673 passed, 0 skipped on a clean checkout |
+| Python matrix (`.[all]`) | VERIFIED | 673 passed each on Python 3.9, 3.10 and 3.11 (local and remote CI) |
+| Minimal install | VERIFIED | 639 passed, 24 skipped locally with Graphviz; 637 passed, 26 skipped in CI without Graphviz `dot` (optional TUI/Graphviz tests skip explicitly) |
+| Remote CI | VERIFIED | All four workflows green on `f20296b`: Jiminy Tests, ASPIC+ Formal Validation, JIMINY Phase V (7/7 jobs), Doxygen Pages (build + deploy) |
 | Wheel build | VERIFIED | `jiminy_engine-0.4.0-py3-none-any.whl` |
 | Clean install | VERIFIED | isolated venv, only `pyyaml`; CLI import and validate smoke |
 | Release manifest | REGENERATED | `docs/releases/JIMINY_RELEASE_MANIFEST.{json,md}` |
-| GitHub Actions | REPAIRED | Ubuntu 24.04 runner for Python 3.9, `.[all]` extras, TUI test guards, Doxygen paths, action upgrades |
+| GitHub Actions | REPAIRED | Ubuntu 24.04 runner for Python 3.9, `.[all]` extras, TUI/Graphviz test guards, tracked authority scenario, Doxygen paths, action upgrades; remote CI green |
 | Release tooling | FIXED | `scripts/release_code_hash.py` writes under `docs/releases/` |
 | Superseded candidate | RETAINED | `v0.3.1-rc.1` remains available as a prerelease |

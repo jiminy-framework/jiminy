@@ -817,16 +817,22 @@ made.
 
 - Stable release `v0.4.0`, package version `0.4.0` (`pyproject.toml`,
   `jiminy/version.py`, `jiminy/__init__.py`), branch `main`.
-- Full regression suite: **673 passed, 0 skipped**; matrix `.[all]` runs:
-  **673 passed** on Python 3.9, 3.10 and 3.11; minimal install: **639 passed,
-  24 skipped**.
+- Full regression suite: **673 passed, 0 skipped** on a clean checkout (without
+  the locally preserved user files); matrix `.[all]` runs: **673 passed** on
+  Python 3.9, 3.10 and 3.11; minimal install: **639 passed, 24 skipped** locally
+  with Graphviz present, **637 passed, 26 skipped** in CI without Graphviz `dot`.
 - Wheel `jiminy_engine-0.4.0-py3-none-any.whl` built and clean-installed with
   `pyyaml`; CLI smoke tests passed.
 - GitHub Actions workflows repaired: Ubuntu 24.04 for Python 3.9, `.[all]`
-  extras for full-suite jobs, optional TUI test guards, Doxygen config paths,
-  and upgraded action versions.
+  extras and Graphviz for full-suite jobs, optional TUI/Graphviz test guards,
+  tracked authority scenario for clean checkouts, Doxygen config paths, and
+  upgraded action versions.
+- Remote CI observed green for `f20296b`: Jiminy Tests (`51591381207`), ASPIC+
+  Formal Validation (`51591381015`), JIMINY Phase V (`51591381104`, 7/7 jobs)
+  and Doxygen Pages (`51591381072`, build + deploy).
 - Release manifest regenerated at `docs/releases/JIMINY_RELEASE_MANIFEST.*`
-  (executed-code `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c`,
-  source-tree `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f`).
+  (`release_commit f20296b1b68968150d3ddd443ddc4a404aaa99ba`; executed-code
+  `3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6`,
+  source-tree `b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489`).
 - Phase VI-C/VI-C.1, Phase VII and structural-consolidation evidence preserved
   as historical records in the sections above.

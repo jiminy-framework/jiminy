@@ -1,8 +1,8 @@
 {
-  "base_commit": "6f86340b272c0d735f5c5f46592cbd5ba1b0376e",
+  "base_commit": "f20296b1b68968150d3ddd443ddc4a404aaa99ba",
   "environment": {
-    "captured_at_utc": "2026-12-24T12:49:09.210869+00:00",
-    "git_revision": "6f86340b272c0d735f5c5f46592cbd5ba1b0376e",
+    "captured_at_utc": "2026-12-24T13:08:23.163612+00:00",
+    "git_revision": "f20296b1b68968150d3ddd443ddc4a404aaa99ba",
     "machine": "x86_64",
     "packages": {
       "causalgraphicalmodels": "0.0.4",
@@ -18,7 +18,7 @@
     "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
     "python_executable": "/home/odiseo/Projects/jiminyFramework/src/jiminy/.venv/bin/python"
   },
-  "executed_code_hash": "a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c",
+  "executed_code_hash": "3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6",
   "executed_file_count": 216,
   "files": {
     "cli/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -169,7 +169,7 @@
     "tests/test_aspic_semantics.py": "840ec4f164fc05b8cd77a170b1e027f6db8886e9a9dbd3f84556bf581f8728c8",
     "tests/test_aspic_semantics_reference.py": "2f733ccc60d65fb31f9983bfb364c713b30f7d1acc4f672cb4dedf45e5a51f15",
     "tests/test_aspic_transposition.py": "7b0f8a9baccf2435f9331e75efdb091e7a443609c628495c2784b2fa0f155363",
-    "tests/test_authority_exercises.py": "b2cdb42fff6a64fb6673bff9c51a193769f82ffc6d972bc1fca991af60e8cd60",
+    "tests/test_authority_exercises.py": "ae0daf2ff49c7fcbc1754a69994f1798a4634e42cb426851685d58fbc174f353",
     "tests/test_causal_causes.py": "4acdd9a8cc9fe243865b2dc0842794b7d47dbd23d3abe23c620782e6dfbe927e",
     "tests/test_causal_certificates.py": "601c16d72e334251e54e330affd3f69ed09ec4458e5f3cd5775d97debaad7f04",
     "tests/test_causal_cli.py": "58f1dfde6b220f40e9c369cd249eee27d13be70319a78adeb53cd0acb08bba16",
@@ -217,7 +217,7 @@
     "tests/test_phase_vii_normative_taxonomy.py": "0fe45d7c18d641bf9e01819a5c3c4e6fcfbe4e29d2935c86b152b814e46d4255",
     "tests/test_phase_vii_policy_comparison.py": "193b8c21c1fe604ea5c75e20de00de490db86ce8dd9120410aa1fbb90319ffe8",
     "tests/test_phase_vii_vib18_vib19.py": "5b281788738f42ff4f8499f21580af2a12147addf9cdd736c885b49b66dfa92a",
-    "tests/test_phase_vii_visualization.py": "b28914f2c8fb61a6b5d53924a97f5d33045fbc23cbaa4544f081b20ede4a623d",
+    "tests/test_phase_vii_visualization.py": "46a41d2a7c72dcac2871e2d2611dc938867a2282b0616c0c5aaf6aa831e18c61",
     "tests/test_priority_semantics.py": "b89c4c3e431b7552993ab4c72d3733476cbfca50a2064ebd791ad2ed2e9be485",
     "tests/test_ros2_adapter.py": "11bd05447d07a043c469783ee497690295b304fd928540d8be546836cd35565c",
     "tests/test_scenario_discovery.py": "8b12cd3f5e6016d2d32058f44de3f48e41497aee286a741012d3ba8b7c30a332",
@@ -238,11 +238,11 @@
     "tui/app/aspic_causal_render.py": "0d9bfad92f35bcc4a933103d45012f877ad33a328011b96b36390fcf4fa54bb0",
     "tui/run_tui.py": "affab841f317b46d6f08b6b71ec16dedeee9a00f53860d73f5f90bfdf7e21384"
   },
-  "generated_at_utc": "2026-12-24T12:49:09.210886+00:00",
+  "generated_at_utc": "2026-12-24T13:08:23.163634+00:00",
   "hash_algorithm": "sha256-tree (sorted relative path + NUL + file sha256 digest)",
   "manifest_version": "1.0",
   "release": "v0.4.0",
-  "release_commit": "6f86340b272c0d735f5c5f46592cbd5ba1b0376e",
+  "release_commit": "f20296b1b68968150d3ddd443ddc4a404aaa99ba",
   "scope": {
     "excluded": [
       "Example.md",
@@ -274,7 +274,7 @@
     ]
   },
   "source_file_count": 224,
-  "source_tree_hash": "acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f",
+  "source_tree_hash": "b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489",
   "test_command": ".venv/bin/python -m pytest -q",
   "test_result": "673 passed, 0 skipped"
 }

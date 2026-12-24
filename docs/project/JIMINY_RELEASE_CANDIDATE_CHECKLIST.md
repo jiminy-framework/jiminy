@@ -330,8 +330,10 @@ found non-conforming. This section records the remediation.
 - [x] Full suite: **673 passed, 0 skipped** (`Python 3.10.12`).
 - [x] Python matrix with `.[all]`: **673 passed** each on Python 3.9, 3.10 and
   3.11.
-- [x] Minimal install (`pip install -e .`): **639 passed, 24 skipped**;
-  optional TUI tests skip explicitly via `pytest.importorskip("textual")`.
+- [x] Minimal install (`pip install -e .`): **639 passed, 24 skipped** locally
+  with Graphviz; **637 passed, 26 skipped** in CI without the optional Graphviz
+  `dot` binary. Optional TUI tests skip via `pytest.importorskip("textual")`
+  and the visualization acceptance test skips when `dot` is unavailable.
 
 ### 11.3 GitHub Actions repairs
 
@@ -341,6 +343,11 @@ found non-conforming. This section records the remediation.
   and `phase_v.yml`.
 - [x] `JiminyTUI` exported lazily so optional TUI submodules import without
   `textual`.
+- [x] Authority-exercise regression uses the tracked byte-identical
+  `notebooks/13_authority_exercises/03_encoded_priorities/scenario.yaml` rather
+  than the ignored user file `scenarios/jair_alt.yaml`.
+- [x] Full-suite CI jobs install Graphviz; the visualization acceptance test
+  skips explicitly when `dot` is unavailable so `minimal-install` stays clean.
 - [x] Doxygen workflow uses `docs/development/Doxyfile` and
   `docs/development/mainpage.dox`; local generation succeeds and produces
   `doxygen/html/index.html`.
@@ -348,15 +355,21 @@ found non-conforming. This section records the remediation.
 - [x] Actions upgraded to `checkout@v7`, `setup-python@v7`,
   `upload-pages-artifact@v5` and `deploy-pages@v5`.
 - [x] All workflow YAML files parse.
+- [x] Remote CI green for `f20296b`: Jiminy Tests (3.9/3.10/3.11, **673 passed**
+  each; run `51591381207`), ASPIC+ Formal Validation (3.9/3.10/3.11: 148 ASPIC
+  + 136 causal + **673** full-suite tests each; run `51591381015`), JIMINY Phase
+  V (7/7 jobs; full-install **673 passed**; minimal-install **637 passed, 26
+  skipped**; run `51591381104`) and Doxygen Pages (build + deploy; run
+  `51591381072`).
 
 ### 11.4 Release metadata
 
 - [x] `scripts/release_code_hash.py` defaults to
   `docs/releases/JIMINY_RELEASE_MANIFEST.{json,md}`.
 - [x] Manifest regenerated: executed-code
-  `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` (216
+  `3876a5ec4e20704e6bb6f754f434b6a23094e57dd486bb73bd251761a13203b6` (216
   files), source-tree
-  `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` (224
+  `b0e682a1feeea5f1e3808fedd29afe31b6df38a9a2f3ab624e0d42013cd90489` (224
   files), 673 passed.
 - [x] `CHANGELOG.md`, `JIMINY_RELEASE_NOTES.md`, `JIMINY_PROJECT_STATUS.md`,
   `JIMINY_MASTER_ROADMAP.md`, `JIMINY_DEMONSTRATION_GUIDE.md`, `README.md`,
