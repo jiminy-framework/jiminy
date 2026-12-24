@@ -7,20 +7,19 @@ Policy:
 
 - ``PACKAGE_VERSION`` is the PEP 440 package version (``pyproject.toml`` and
   ``jiminy.__version__`` must agree).
-- ``RELEASE_LABEL`` is the human-readable release-candidate label used in
-  reports and manifests.  It is not a PEP 440 version and must not be used as
-  package metadata.
+- ``RELEASE_LABEL`` is the human-readable release label used in reports and
+  manifests.  It is not a PEP 440 version and must not be used as package
+  metadata.
 - Phase suffixes (``-phase-vi``, ``-phase-vib``) and release-candidate suffixes
   (``-rc.1``) belong to the release label, never to the package version.
 
-This resolves the Phase VI discrepancy between the release candidate
-``v0.3.0-phase-vi`` and the package version ``0.1.0``, and aligns the Phase VI-B
-remediation release candidate with the tag ``v0.3.1-rc.1``.
+This policy was introduced for the Phase VI releases and is retained for the
+stable v0.4.0 release, which supersedes the v0.3.1-rc.1 release candidate.
 """
 
-PACKAGE_VERSION = "0.3.1"
-RELEASE_LABEL = "v0.3.1-rc.1"
-RELEASE_STAGE = "release-candidate"
+PACKAGE_VERSION = "0.4.0"
+RELEASE_LABEL = "v0.4.0"
+RELEASE_STAGE = "stable"
 
 VERSION_POLICY = {
     "package_version": PACKAGE_VERSION,

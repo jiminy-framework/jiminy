@@ -1,4 +1,4 @@
-"""Phase VI-B version-consistency regressions."""
+"""Version-consistency regressions."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ def test_package_version_is_authoritative_and_consistent():
     assert _pyproject_version() == PACKAGE_VERSION
 
 
-def test_release_label_carries_rc_suffix_not_package_version():
-    assert RELEASE_LABEL == "v0.3.1-rc.1"
+def test_release_label_is_stable_and_not_package_version():
+    assert RELEASE_LABEL == "v0.4.0"
     assert "-" not in PACKAGE_VERSION
     assert version_info()["phase_suffix_location"] == "release_label only"

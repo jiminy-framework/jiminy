@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jiminy-engine"
-version = "0.3.1"
+version = "0.4.0"
 description = "Jiminy normative reasoning engine with an opt-in ASPIC+ subsystem"
 readme = "README.md"
 requires-python = ">=3.9"
