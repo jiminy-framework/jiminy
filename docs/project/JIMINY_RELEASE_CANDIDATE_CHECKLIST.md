@@ -1,6 +1,9 @@
 # JIMINY Release Candidate Checklist — Phase VI / VI-B / VI-C
 
-> Release candidate: `v0.3.1-rc.1` (tagged and pushed).
+> **Current stable release:** `v0.4.0` (2026-12-24). The verified checklist for
+> the stable release is in §11 at the end of this document.
+>
+> Historical release candidate: `v0.3.1-rc.1` (tagged and pushed).
 > Package version: `0.3.1` (PEP 440). This checklist records what was verified
 > and what remains open. It supersedes the withdrawn `v0.3.0-rc.1`; the
 > remediation is recorded in §10.
@@ -307,3 +310,59 @@ found non-conforming. This section records the remediation.
 - [ ] Manual visual inspection of rendered acceptance images.
 - [x] Documentation and persistent deliverables written.
 - [x] No commit, push, tag or release performed in Phase VII (not authorized).
+
+## 11. Stable release v0.4.0 checklist (2026-12-24)
+
+### 11.1 Version and packaging
+
+- [x] `pyproject.toml`: `0.4.0`.
+- [x] `jiminy.version.PACKAGE_VERSION`: `0.4.0`.
+- [x] `jiminy.__version__`: `0.4.0`.
+- [x] Release label: `v0.4.0`; release stage `stable`.
+- [x] Wheel built: `jiminy_engine-0.4.0-py3-none-any.whl`.
+- [x] Clean install in isolated venv with only `pyyaml`; import and CLI
+  `--help`/`validate` smoke passed.
+- [x] `tests/test_phase_vib_version.py` asserts version consistency and the
+  stable release label.
+
+### 11.2 Test evidence
+
+- [x] Full suite: **673 passed, 0 skipped** (`Python 3.10.12`).
+- [x] Python matrix with `.[all]`: **673 passed** each on Python 3.9, 3.10 and
+  3.11.
+- [x] Minimal install (`pip install -e .`): **639 passed, 24 skipped**;
+  optional TUI tests skip explicitly via `pytest.importorskip("textual")`.
+
+### 11.3 GitHub Actions repairs
+
+- [x] Python 3.9 matrix jobs moved to `runs-on: ubuntu-24.04` in `tests.yml`
+  and `aspic.yml` (setup-python has no Python 3.9 for `ubuntu-latest`/26.04).
+- [x] Full-suite jobs install all extras (`.[all]`) in `tests.yml`, `aspic.yml`
+  and `phase_v.yml`.
+- [x] `JiminyTUI` exported lazily so optional TUI submodules import without
+  `textual`.
+- [x] Doxygen workflow uses `docs/development/Doxyfile` and
+  `docs/development/mainpage.dox`; local generation succeeds and produces
+  `doxygen/html/index.html`.
+- [x] Pages artifact preserves `.nojekyll` (`include-hidden-files: true`).
+- [x] Actions upgraded to `checkout@v7`, `setup-python@v7`,
+  `upload-pages-artifact@v5` and `deploy-pages@v5`.
+- [x] All workflow YAML files parse.
+
+### 11.4 Release metadata
+
+- [x] `scripts/release_code_hash.py` defaults to
+  `docs/releases/JIMINY_RELEASE_MANIFEST.{json,md}`.
+- [x] Manifest regenerated: executed-code
+  `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` (216
+  files), source-tree
+  `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` (224
+  files), 673 passed.
+- [x] `CHANGELOG.md`, `JIMINY_RELEASE_NOTES.md`, `JIMINY_PROJECT_STATUS.md`,
+  `JIMINY_MASTER_ROADMAP.md`, `JIMINY_DEMONSTRATION_GUIDE.md`, `README.md`,
+  `WIKI.md` and `JIMINY_REQUIREMENTS_MATRIX.csv` updated for `v0.4.0`.
+- [x] Historical Phase VI/VI-B/VI-C/VI-C.1 and `v0.3.1-rc.1` records
+  preserved as historical snapshots.
+- [x] Annotated tag `v0.4.0`, branch push and GitHub release creation performed.
+- [x] Superseded release candidate `v0.3.1-rc.1` remains available as a
+  prerelease.

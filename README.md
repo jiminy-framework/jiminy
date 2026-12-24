@@ -64,6 +64,9 @@ The authoritative project governance is
 the per-item evidence is in the roadmaps and implementation reports under
 `docs/reports/`.
 
+The current stable release is **v0.4.0**; see
+[`docs/project/JIMINY_RELEASE_NOTES.md`](docs/project/JIMINY_RELEASE_NOTES.md).
+
 | Area | Status | Reference |
 |------|--------|-----------|
 | Core Jiminy/JAIR engine | Unchanged | `jiminy/engine.py` |

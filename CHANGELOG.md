@@ -4,6 +4,59 @@ All notable changes to JIMINY are recorded here. This project follows a
 release-candidate label for pre-release tags and a PEP 440 package version for
 the Python distribution.
 
+## [0.4.0] — 2026-12-24
+
+Stable release consolidating the Phase VI-C, Phase VI-C.1 and Phase VII work,
+the structural repository consolidation and consolidated terminal interfaces on
+`main`, together with repaired GitHub Actions workflows.
+
+### Added
+
+- Phase VI-C executable notebooks (including the engineering integration
+  evaluation), Phase VI-C.1 scenario gallery, authority exercises
+  (`notebooks/13_authority_exercises/`) and notebook validation reports.
+- Consolidated terminal interfaces under `jiminy/interfaces/` with the dual-mode
+  Textual UI (`jiminy tui` / `jiminy-tui`); root `cli/` and `tui/` remain
+  compatibility shims.
+- Phase VII capabilities and evidence: ASPIC+ integration modes, normative
+  taxonomy, nine-policy comparison, visualization consolidation,
+  process-isolation primitive, ROS 2 workspace/docs, containers and persistent
+  deliverables.
+- Structured repository layout documented in
+  `docs/development/REPOSITORY_STRUCTURE.md` and `AGENTS.md`.
+
+### Changed
+
+- Package version `0.4.0` (PEP 440); release label `v0.4.0` (stable), superseding
+  the `v0.3.1-rc.1` release candidate.
+- `JiminyTUI` is loaded lazily so submodules such as `scenario_loader` can be
+  imported without the optional `textual` extra.
+- Paper-specific IWINAC 2026 / ICAE experimental material lives in the private
+  companion repository `jiminy-framework/jiminy-paper-experiments`.
+
+### Fixed
+
+- GitHub Actions workflows:
+  - Python 3.9 matrix jobs run on `ubuntu-24.04`, where setup-python provides
+    Python 3.9 (not available for `ubuntu-latest`/Ubuntu 26.04).
+  - Full-suite jobs install all optional extras (`.[all]`).
+  - TUI tests skip explicitly when `textual` is not installed, restoring the
+    `minimal-install` job.
+  - Doxygen Pages uses `docs/development/Doxyfile` and
+    `docs/development/mainpage.dox`, and preserves `.nojekyll`.
+  - Actions upgraded to `actions/checkout@v7`, `actions/setup-python@v7`,
+    `actions/upload-pages-artifact@v5` and `actions/deploy-pages@v5`.
+- Release manifest generator writes to `docs/releases/` after the repository
+  consolidation.
+
+### Verification
+
+- Full regression suite: **673 passed, 0 skipped** (Python 3.10).
+- Matrix runs with `.[all]`: **673 passed** each on Python 3.9, 3.10 and 3.11.
+- Minimal install: **639 passed, 24 skipped** (optional TUI tests skip explicitly).
+- Wheel `jiminy_engine-0.4.0-py3-none-any.whl` built and clean-installed with
+  `pyyaml`; CLI smoke tests passed.
+
 ## [0.3.1-rc.1] — 2026-12-14
 
 Remediation release candidate superseding the withdrawn `v0.3.0-rc.1`. There is

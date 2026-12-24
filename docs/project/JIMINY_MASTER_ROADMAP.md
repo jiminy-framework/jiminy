@@ -1,5 +1,10 @@
 # JIMINY Master Roadmap and Requirements Matrix
 
+> **Current stable release:** `v0.4.0` (2026-12-24), package version `0.4.0`,
+> on `main`. It consolidates Phase VI-C/VI-C.1, Phase VII, repository
+> consolidation, consolidated terminal interfaces and repaired GitHub Actions
+> workflows. See §12.
+
 > Phase VI-C and Phase VI-C.1 consolidated roadmap. This is the single ordered
 > plan for the repository. It supersedes the per-phase roadmaps for *status*;
 > the historical roadmaps (`ASPIC_PLUS_ROADMAP.md`,
@@ -14,18 +19,18 @@
 
 | Field | Value |
 |---|---|
-| Git revision (HEAD) | `see annotated tag v0.3.1-rc.1` |
-| Executed-code SHA-256 | `5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c` |
-| Source-tree SHA-256 | `99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82` |
+| Git revision (HEAD) | `see annotated tag v0.4.0` |
+| Executed-code SHA-256 | `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` (216 files) |
+| Source-tree SHA-256 | `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` (224 files) |
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
-| Release | `v0.3.1-rc.1` tagged; supersedes withdrawn `v0.3.0-rc.1` |
-| Branch | `feature/causal-reasoning-phase-iii` |
-| Test suite | 553 passed, 0 skipped (Phase VI-C.1) |
-| Package | `jiminy-engine` 0.3.1 (PEP 440) |
+| Release | `v0.4.0` **stable released**; supersedes the `v0.3.1-rc.1` release candidate |
+| Branch | `main` |
+| Test suite | 673 passed, 0 skipped (current); matrix verified on Python 3.9, 3.10 and 3.11 |
+| Package | `jiminy-engine` 0.4.0 (PEP 440) |
 | Environment | Python 3.10.12, pytest 9.0.2, `python-sat`, `causalgraphicalmodels` (Python 3.10 shim), `numpy`, `graphviz`, `matplotlib`, Graphviz `dot` 2.43.0 |
-| Notebook validation | 40/40 verified; 1289 cells (409 code); 136.91 s |
-| Scenario gallery | 16/16 verified; 565 cells (213 code); 29.65 s |
-| Working tree | Phase VI-C.1 notebook/documentation changes uncommitted; Phase VI-C committed as `1bef008`; no commit/tag/push in Phase VI-C.1 |
+| Notebook validation | 40/40 verified; 1289 cells (409 code); 136.91 s (v0.3.1-rc.1 snapshot) |
+| Scenario gallery | 16/16 verified; 565 cells (213 code); 29.65 s (v0.3.1-rc.1 snapshot) |
+| Working tree | Clean on `main` at release `v0.4.0`. Pre-existing user files remain local, untracked and ignored as recorded in the checklist. |
 
 ## 2. Inherited subsystems (summary)
 
@@ -343,8 +348,8 @@ Frozen protocol: `experiments/protocols/phase_vib_protocol.md`.
 | Large artifact distribution | DECIDED | track figures/reports as-is; stale wheel ignored |
 | Absolute-path review | DECIDED | historical docs/manifests preserved as historical records |
 | sdist build | NOT PERFORMED | `build` module unavailable |
-| Additional Python versions | NOT TESTED | only 3.10.12 available |
-| Remote CI | NOT OBSERVED | not claimed |
+| Additional Python versions | NOT TESTED | only 3.10.12 available (historical; v0.4.0 verified 3.9/3.10/3.11) |
+| Remote CI | NOT OBSERVED | not claimed (historical; workflows repaired for v0.4.0) |
 
 ## 11. Phase VII roadmap (VII-01–VII-26)
 
@@ -384,4 +389,20 @@ Next actions (priority order):
 3. Wire process isolation into expensive ROS 2 stages.
 4. Implement non-invasive Nav2/PlanSys2/BehaviorTree advisory adapters.
 5. Add Gazebo Harmonic demonstrations.
-6. Run the full core suite on Python 3.9/3.11/3.12.
+6. Run the full core suite on Python 3.12 (3.9 and 3.11 verified for v0.4.0).
+
+## 12. Release v0.4.0 (2026-12-24)
+
+| Item | Status | Evidence |
+|---|---|---|
+| Package version `0.4.0` | VERIFIED | `pyproject.toml`, `jiminy.version`, `jiminy.__version__` |
+| Release label/tag `v0.4.0` | RELEASED | annotated tag, branch push and GitHub release |
+| Full regression suite | VERIFIED | 673 passed, 0 skipped |
+| Python matrix (`.[all]`) | VERIFIED | 673 passed each on Python 3.9, 3.10 and 3.11 |
+| Minimal install | VERIFIED | 639 passed, 24 skipped (optional TUI tests skip explicitly) |
+| Wheel build | VERIFIED | `jiminy_engine-0.4.0-py3-none-any.whl` |
+| Clean install | VERIFIED | isolated venv, only `pyyaml`; CLI import and validate smoke |
+| Release manifest | REGENERATED | `docs/releases/JIMINY_RELEASE_MANIFEST.{json,md}` |
+| GitHub Actions | REPAIRED | Ubuntu 24.04 runner for Python 3.9, `.[all]` extras, TUI test guards, Doxygen paths, action upgrades |
+| Release tooling | FIXED | `scripts/release_code_hash.py` writes under `docs/releases/` |
+| Superseded candidate | RETAINED | `v0.3.1-rc.1` remains available as a prerelease |

@@ -1,5 +1,10 @@
 # JIMINY Project Status — Consolidated Source of Truth
 
+> **Current stable release:** `v0.4.0` (2026-12-24). This release consolidates
+> the Phase VI-C/VI-C.1 notebooks, Phase VII work, repository consolidation,
+> consolidated terminal interfaces and repaired GitHub Actions workflows on
+> `main`.
+
 > Phase VI-C (executable documentation, demonstration and validation) and
 > Phase VI-C.1 (scenario-based executable demonstrations).
 > Phase VI-B (scientific hardening, decision architecture and runtime readiness)
@@ -24,23 +29,26 @@
 | Field | Value |
 |---|---|
 | Repository | `<repository root>` (local path intentionally not recorded) |
-| Git revision (HEAD) | `see annotated tag v0.3.1-rc.1` |
-| Executed-code SHA-256 | `5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c` (185 files) |
-| Source-tree SHA-256 | `99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82` (191 files) |
+| Git revision (HEAD) | `see annotated tag v0.4.0` |
+| Executed-code SHA-256 | `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c` (216 files) |
+| Source-tree SHA-256 | `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f` (224 files) |
 | Artifact-tree SHA-256 (Phase VI-B) | `55583ec42e46e0322131cb144b32b370de32aee4c9a3b90c76523c213767ca16` (raw/processed); gallery `ba2a801b0f18ef699427f731a877d20426b916945d7694a7a76bd6051bc19b20` |
-| Release | `v0.3.1-rc.1` **tagged**; supersedes the withdrawn `v0.3.0-rc.1` |
-| Branch | `feature/causal-reasoning-phase-iii` |
-| Working tree | Phase VI-C.1 notebook/documentation changes are uncommitted. Phase VI-C was committed as `1bef008`; no commit, tag, push or release was performed in Phase VI-C.1. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) remain local, untracked and ignored. |
-| Python | 3.10.12 |
+| Release | `v0.4.0` **stable released**; supersedes the `v0.3.1-rc.1` release candidate |
+| Branch | `main` |
+| Working tree | Clean on `main` at release `v0.4.0`. Pre-existing user files (`Example.md`, `notebooks/Example.py`, `scenarios/jair_alt.yaml`) remain local, untracked and ignored. |
+| Python | 3.10.12 (CI matrix also verified on 3.9 and 3.11) |
 | pytest | 9.0.2 |
 | Notebook stack | nbformat 5.10.4, nbclient 0.10.4, nbconvert 7.17.0 |
 | Platform | Linux `odiseoBot` 6.8.0-149-generic, x86_64 (Ubuntu 22.04 base), 12 cores, 31 GiB RAM |
-| Package | `jiminy-engine` **0.3.1** (`pyproject.toml` and `jiminy.version.PACKAGE_VERSION`, authoritative) |
+| Package | `jiminy-engine` **0.4.0** (`pyproject.toml` and `jiminy.version.PACKAGE_VERSION`, authoritative) |
 | Install | editable for development; wheel built and clean-install verified |
 | Optional deps installed for verification | `python-sat` 1.9.dev27, `causalgraphicalmodels` 0.0.4 (Python 3.10 shim), `numpy` 2.2.6, `graphviz` 0.21, `matplotlib` 3.10.8, Graphviz `dot` 2.43.0 |
-| Assessment date | 2026-12-14 |
+| Assessment date | 2026-12-24 |
 
 ## 2. Exact test results
+
+> Current release suite: **673 passed, 0 skipped** (2026-12-24). The
+> Phase VI-C.1 snapshot below is preserved as historical evidence.
 
 Command: `.venv/bin/python -m pytest -q`
 
@@ -150,7 +158,7 @@ roadmap evidence columns are stale and must not be quoted as current counts.
 | `jiminy/norms.py` | `Norm(body, head, tau, stakeholder, id)`, `tau ∈ {c,r,p}` | Stable |
 | `jiminy/arguments.py` | `Argument(premises, conclusion, origin_norm)` | Stable |
 | `jiminy/yaml_loader.py` | Scenario loading | Stable |
-| `jiminy/__init__.py` | Public exports; `__version__ = "0.3.1"` | Stable |
+| `jiminy/__init__.py` | Public exports; `__version__ = "0.4.0"` | Stable |
 
 ### 3.2 ASPIC+ subsystem (`jiminy/aspic/`)
 
@@ -605,8 +613,8 @@ See `JIMINY_PHASE_VIB_EXPERIMENTAL_RESULTS.md` and
 
 ### 11.6 Versioning
 
-Package version `0.3.1` (PEP 440) in `pyproject.toml` and
-`jiminy.version.PACKAGE_VERSION`; release label `v0.3.1-rc.1`. Phase suffixes
+Package version `0.4.0` (PEP 440) in `pyproject.toml` and
+`jiminy.version.PACKAGE_VERSION`; release label `v0.4.0` (stable). Phase suffixes
 belong to the release label only. No self-referential fingerprint problem.
 
 ### 11.7 Phase VI-B remaining gaps
@@ -753,6 +761,8 @@ architecture and did not commit, tag, push or release.
 
 ## 13. Release candidate (v0.3.1-rc.1)
 
+> Historical record superseded by §14 (`v0.4.0`).
+
 - Package version `0.3.1`; release candidate label/tag `v0.3.1-rc.1`.
 - The withdrawn `v0.3.0-rc.1` commit was found non-conforming against
   `JIMINY_PRE_RELEASE_AUDIT.md`: it included the pre-existing user files and the
@@ -802,3 +812,21 @@ Full report: `JIMINY_PHASE_VII_REPORT.md`.
 
 No safety certification, hard real-time guarantee or scientific-novelty claim is
 made.
+
+## 14. Release v0.4.0 (2026-12-24)
+
+- Stable release `v0.4.0`, package version `0.4.0` (`pyproject.toml`,
+  `jiminy/version.py`, `jiminy/__init__.py`), branch `main`.
+- Full regression suite: **673 passed, 0 skipped**; matrix `.[all]` runs:
+  **673 passed** on Python 3.9, 3.10 and 3.11; minimal install: **639 passed,
+  24 skipped**.
+- Wheel `jiminy_engine-0.4.0-py3-none-any.whl` built and clean-installed with
+  `pyyaml`; CLI smoke tests passed.
+- GitHub Actions workflows repaired: Ubuntu 24.04 for Python 3.9, `.[all]`
+  extras for full-suite jobs, optional TUI test guards, Doxygen config paths,
+  and upgraded action versions.
+- Release manifest regenerated at `docs/releases/JIMINY_RELEASE_MANIFEST.*`
+  (executed-code `a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c`,
+  source-tree `acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f`).
+- Phase VI-C/VI-C.1, Phase VII and structural-consolidation evidence preserved
+  as historical records in the sections above.

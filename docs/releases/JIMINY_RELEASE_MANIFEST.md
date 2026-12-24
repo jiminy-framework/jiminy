@@ -1,28 +1,28 @@
 # JIMINY Release Manifest
 
-- Release: `v0.3.1-rc.1`
-- Base commit: `3608d992921d4575cbe049c514afafdecba63237`
-- Release commit: `3608d992921d4575cbe049c514afafdecba63237`
+- Release: `v0.4.0`
+- Base commit: `6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
+- Release commit: `6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
 - Hash algorithm: sha256-tree (sorted relative path + NUL + file sha256 digest)
 
 ## Executed code hash
 
-`5cfe2c44602755a82dba7acd12fec8153f6897ed4a7f452a1ea0aa32b32a3d4c`
+`a88b5973d8fb86bf74cc7fe03b8d1eff9e10e41ab1ba1a4d8bac457fb866d11c`
 
 This hash covers the package, CLI, TUI, tests, scenario inputs and packaging files that were exercised by the test suite. It is the hash of the code actually executed, not merely the base commit.
 
 ## Source tree hash
 
-`99edf6946547bdff007184d36111416de53c544ad5eddc227f2214a8b40bca82`
+`acef34ae89843d1ca909d27deb1e9c7b092e88550d96bf83e06cc73c6d64139f`
 
 This hash additionally covers the repository scripts.
 
 ## Verification
 
 - Command: `.venv/bin/python -m pytest -q`
-- Result: 551 passed, 0 skipped
-- Executed files: 185
-- Source files: 191
+- Result: 673 passed, 0 skipped
+- Executed files: 216
+- Source files: 224
 
 ## Scope
 
@@ -52,15 +52,15 @@ This hash additionally covers the repository scripts.
 - python: `3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]`
 - platform: `Linux-6.8.0-149-generic-x86_64-with-glibc2.35`
 - machine: `x86_64`
-- git_revision: `3608d992921d4575cbe049c514afafdecba63237`
+- git_revision: `6f86340b272c0d735f5c5f46592cbd5ba1b0376e`
 - packages:
   - causalgraphicalmodels: `0.0.4`
   - graphviz: `0.21`
-  - jiminy-engine: `0.3.0`
+  - jiminy-engine: `0.4.0`
   - matplotlib: `3.10.8`
   - numpy: `2.2.6`
   - pytest: `9.0.2`
   - python-sat: `1.9.dev27`
   - pyyaml: `6.0.3`
 
-Per-file SHA-256 digests are recorded in `docs/JIMINY_RELEASE_MANIFEST.json`.
+Per-file SHA-256 digests are recorded in `docs/releases/JIMINY_RELEASE_MANIFEST.json`.

@@ -25,7 +25,7 @@ Verify the environment:
 python -c "import jiminy, nbformat, nbclient, matplotlib; print(jiminy.PACKAGE_VERSION, jiminy.RELEASE_LABEL)"
 ```
 
-Expected package version: `0.3.1`; release label: `v0.3.1-rc.1`.
+Expected package version: `0.4.0`; release label: `v0.4.0`.
 
 ## 2. Launch the notebooks
 
