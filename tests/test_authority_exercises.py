@@ -92,7 +92,15 @@ def test_priority_flow_before_lunch():
 
 
 def test_exclude_encoded_priorities():
-    source = load_source_file(ROOT / "scenarios" / "jair_alt.yaml")
+    # Use the tracked byte-identical copy: scenarios/jair_alt.yaml is a
+    # user-owned file deliberately excluded from version control.
+    source = load_source_file(
+        ROOT
+        / "notebooks"
+        / "13_authority_exercises"
+        / "03_encoded_priorities"
+        / "scenario.yaml"
+    )
     jim = build_jiminy(source)
     outcome = jiminy_outcome(jim, ["w1", "w2", "w4"], exclude_encoded=True)
     assert_outcome(

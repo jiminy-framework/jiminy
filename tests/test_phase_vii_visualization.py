@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import shutil
 from pathlib import Path
 
 import pytest
@@ -160,6 +161,10 @@ def test_stakeholder_priority_provenance_reports_actual_values():
     assert ordering[0]["higher_priority"] > ordering[0]["lower_priority"]
 
 
+@pytest.mark.skipif(
+    shutil.which("dot") is None,
+    reason="Graphviz dot is not available",
+)
 def test_acceptance_regeneration_validates_against_reasoning_records(tmp_path):
     result = regenerate_acceptance(tmp_path, repo_root=REPO_ROOT)
     assert set(result["examples"]) == {"jair_base", "jair_authority"}
