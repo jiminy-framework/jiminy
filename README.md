@@ -5,7 +5,7 @@ Jiminy Engine is a Python implementation of a **normative reasoning and argument
 
 ![Tests](https://github.com/jiminy-framework/jiminy/actions/workflows/tests.yml/badge.svg)
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jiminy-framework/jiminy/refactor/repo-consolidation)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jiminy-framework/jiminy/main)
 
 
 The engine operationalizes the model proposed in:
@@ -55,25 +55,32 @@ Jiminy Engine provides:
 
 # Current Status
 
-This branch consolidates the ASPIC+ and causal-reasoning research phases. The
-authoritative per-item evidence is in the roadmaps and implementation reports.
+The repository is consolidated on `main` after the structural reorganization
+documented in
+[`docs/development/REPOSITORY_REORGANIZATION_REPORT.md`](docs/development/REPOSITORY_REORGANIZATION_REPORT.md)
+and [`docs/development/REPOSITORY_STRUCTURE.md`](docs/development/REPOSITORY_STRUCTURE.md).
+The authoritative project governance is
+[`docs/project/JIMINY_PROJECT_STATUS.md`](docs/project/JIMINY_PROJECT_STATUS.md);
+the per-item evidence is in the roadmaps and implementation reports under
+`docs/reports/`.
 
 | Area | Status | Reference |
 |------|--------|-----------|
 | Core Jiminy/JAIR engine | Unchanged | `jiminy/engine.py` |
-| ASPIC+ | A01–A21 and A24–A25 verified; A22–A23 experimental | `ASPIC_PLUS_ROADMAP.md`, `ASPIC_PLUS_IMPLEMENTATION_REPORT.md` |
-| Causal reasoning | C01–C29, C30 and C31 verified; C32 documented only; C33 blocked (needs human-subject data) | `CAUSAL_REASONING_ROADMAP.md`, `CAUSAL_REASONING_IMPLEMENTATION_REPORT.md` |
-| TUI | ASPIC+/causal text panels and headless smoke tests | `tui/app/aspic_causal_*.py` |
-| Phase VI-C notebooks | 24 executable notebooks; 24/24 verified with fresh kernels | `notebooks/README.md`, `JIMINY_NOTEBOOK_VALIDATION_REPORT.md` |
-| Phase VI-C.1 scenario gallery | 16 scenario notebooks; 16/16 verified; full suite 40/40 | `notebooks/12_scenario_gallery/README.md`, `JIMINY_SCENARIO_VALIDATION_REPORT.md` |
+| ASPIC+ | A01–A21 and A24–A25 verified; A22–A23 experimental | [`ASPIC_PLUS_ROADMAP.md`](docs/reports/ASPIC_PLUS_ROADMAP.md), [`ASPIC_PLUS_IMPLEMENTATION_REPORT.md`](docs/reports/ASPIC_PLUS_IMPLEMENTATION_REPORT.md) |
+| Causal reasoning | C01–C29, C30 and C31 verified; C32 documented only; C33 blocked (needs human-subject data) | [`CAUSAL_REASONING_ROADMAP.md`](docs/reports/CAUSAL_REASONING_ROADMAP.md), [`CAUSAL_REASONING_IMPLEMENTATION_REPORT.md`](docs/reports/CAUSAL_REASONING_IMPLEMENTATION_REPORT.md) |
+| Terminal interfaces | Dual-mode TUI with ASPIC+/causal text panels and headless smoke tests | `jiminy/interfaces/` |
+| Phase VI-C notebooks | 25 executable notebooks (24 baseline + engineering integration evaluation) | [`notebooks/README.md`](notebooks/README.md), [`JIMINY_NOTEBOOK_VALIDATION_REPORT.md`](docs/reports/JIMINY_NOTEBOOK_VALIDATION_REPORT.md) |
+| Phase VI-C.1 scenario gallery | 16 scenario notebooks; 16/16 verified; recorded notebook suite 40/40 | [`notebooks/12_scenario_gallery/README.md`](notebooks/12_scenario_gallery/README.md), [`JIMINY_SCENARIO_VALIDATION_REPORT.md`](docs/reports/JIMINY_SCENARIO_VALIDATION_REPORT.md) |
+| Authority exercises | 19 exercise notebooks across seven folders | [`notebooks/13_authority_exercises/README.md`](notebooks/13_authority_exercises/README.md) |
 
 Test suite (Python 3.10, `.venv`):
 
-- full suite: **553 passed, 0 skipped**
-- notebook suite: **40/40 verified**, 1289 cells (409 code), 136.91 s total
+- regression suite: **673 passed, 0 skipped**
+- notebook validation report (v0.3.1-rc.1 snapshot): **40/40 verified**, 1289 cells (409 code), 136.91 s total
 - scenario gallery: **16/16 verified**, 565 cells (213 code), 29.65 s total
-- ASPIC+ subset (`tests/test_aspic_*.py`): 139 passed
-- causal subset (`tests/test_causal_*.py`): 121 passed
+- ASPIC+ subset (`tests/test_aspic_*.py`): 148 passed
+- causal subset (`tests/test_causal_*.py`): 136 passed
 
 Highlights added in this phase:
 
@@ -86,17 +93,18 @@ Highlights added in this phase:
 - packaging (`pyproject.toml`), CLI entry points and CI workflow.
 
 The implementation plan used for this phase is
-[`docs/superpowers/plans/2026-12-12-causal-reasoning-phase-iii.md`](docs/superpowers/plans/2026-12-12-causal-reasoning-phase-iii.md).
+[`docs/development/superpowers/2026-12-12-causal-reasoning-phase-iii.md`](docs/development/superpowers/2026-12-12-causal-reasoning-phase-iii.md).
 
 ---
 
 # Executable Notebooks
 
 Phase VI-C provides an executable demonstration and validation layer under
-[`notebooks/`](notebooks/README.md).  The suite covers normative reasoning,
-ASPIC+ argumentation, causal reasoning, integration, decision-making, runtime
-reasoning, accountability, explainability, verification, visualization, five
-case studies and two scientific-evaluation notebooks.
+[`notebooks/`](notebooks/README.md) with 25 principal notebooks.  The suite
+covers normative reasoning, ASPIC+ argumentation, causal reasoning,
+integration, decision-making, runtime reasoning, accountability,
+explainability, verification, visualization, five case studies and three
+scientific-evaluation notebooks.
 
 Phase VI-C.1 extends that layer with a scenario gallery under
 [`notebooks/12_scenario_gallery/`](notebooks/12_scenario_gallery/README.md).
@@ -104,6 +112,12 @@ It contains eleven primary notebooks built from the original YAML sources, four
 extension notebooks and a cross-scenario comparison.  The original YAML files
 are preserved; derived scenarios and semantic defects are documented in
 [`docs/reports/phase_vi/SCENARIO_SOURCE_AUDIT.md`](docs/reports/phase_vi/SCENARIO_SOURCE_AUDIT.md).
+
+The authority exercises under
+[`notebooks/13_authority_exercises/`](notebooks/13_authority_exercises/README.md)
+add 19 notebooks across seven folders covering base and meta authority,
+priorities, context variation, multistakeholder hierarchies, permission
+conflicts and decision flips.
 
 Start here:
 
@@ -116,12 +130,14 @@ Start here:
 - [`docs/reports/JIMINY_SCENARIO_VALIDATION_REPORT.md`](docs/reports/JIMINY_SCENARIO_VALIDATION_REPORT.md) — scenario-gallery execution evidence.
 - [`docs/reports/JIMINY_SCENARIO_COVERAGE_MATRIX.md`](docs/reports/JIMINY_SCENARIO_COVERAGE_MATRIX.md) — capability-to-scenario coverage.
 - [`docs/reports/phase_vic1/JIMINY_PHASE_VIC1_REPORT.md`](docs/reports/phase_vic1/JIMINY_PHASE_VIC1_REPORT.md) — Phase VI-C.1 report.
+- [`notebooks/13_authority_exercises/README.md`](notebooks/13_authority_exercises/README.md) — authority exercise index.
 
 Run a notebook validation tier:
 
 ```bash
 python scripts/validate_notebooks.py --category smoke
 python scripts/validate_notebooks.py --category scenario_gallery
+python scripts/validate_notebooks.py --category authority_exercises
 python scripts/validate_notebooks.py --category all
 ```
 
@@ -268,32 +284,37 @@ python -m cli.causal_cli sensitivity model.json --exogenous L=1 M=1 --outcome F
 
 # Repository Structure
 
+The root is kept minimal. The full layout and rationale are documented in
+[`docs/development/REPOSITORY_STRUCTURE.md`](docs/development/REPOSITORY_STRUCTURE.md):
+
 ```
 .
-├── jiminy                # Core engine
-│   ├── engine.py
-│   ├── arguments.py
-│   ├── norms.py
-│   ├── yaml_loader.py
-│   ├── aspic/            ASPIC+ structured argumentation
-│   ├── causal/           optional causal reasoning subsystem
-│   └── visualization
+├── jiminy/                # Production Python package
+│   ├── aspic/             # ASPIC+ structured argumentation
+│   ├── causal/            # Causal reasoning subsystem
+│   ├── decision/          # Decision policies and verification
+│   ├── evaluation/        # Evaluation harness
+│   ├── explanation/       # Explanation schema, builders and verification
+│   ├── reasoning/         # Reasoning coordinator and budgets
+│   ├── scenario/          # Scenario schema, runner and reports
+│   ├── visualization/     # Graph and view rendering
+│   └── interfaces/        # Terminal interfaces (CLI and TUI implementations)
 │
-├── cli                   # Command-line interface
-│   └── jiminy_cli.py
-│
-├── scenarios             # Example normative scenarios
-│
-├── tests                 # Unit tests
-│
-├── notebooks             # Executable Phase VI-C and VI-C.1 demonstrations, scenarios and legacy notebooks
-│
-├── experiments           # Research experiments
-│
-├── scripts               # Utility scripts
-│
-└── docs                  # Documentation
+├── cli/                   # Command-line entry points and compatibility shims
+├── tui/                   # TUI compatibility shims
+├── scenarios/             # Scenario YAML definitions
+├── notebooks/             # Executable notebooks (00–13), assets and legacy notebooks
+├── experiments/           # Research experiments and evidence
+├── scripts/               # Maintenance, validation and benchmark scripts
+├── docker/                # Container definitions
+├── tests/                 # Automated test suite
+└── docs/                  # Documentation (see docs/README.md)
 ```
+
+Paper-specific experimental artifacts for the IWINAC 2026 (Head-Collapse) and
+ICAE manuscripts are maintained in the private companion repository
+`jiminy-framework/jiminy-paper-experiments`; the production engine and the
+Phase VI experimental pipeline remain here.
 
 ---
 
@@ -320,9 +341,9 @@ Alternatively, install dependencies manually:
 pip install pyyaml graphviz pytest matplotlib
 ```
 
-For development on this branch (recommended), install the package in editable
-mode. This also registers the `jiminy-aspic` and `jiminy-causal` console
-scripts:
+For development on `main` (recommended), install the package in editable
+mode. This also registers the `jiminy`, `jiminy-aspic`, `jiminy-causal` and
+`jiminy-tui` console scripts:
 
 ```bash
 python3 -m venv .venv
@@ -365,6 +386,15 @@ d1 accepted
 
 This indicates that the institutional fact `i_before` and the decision `d1`
 are accepted under the selected semantics.
+
+The consolidated console entry point `jiminy` exposes the full workflow for
+schema-v1 scenarios (`scenarios/phase_v/*.yaml`); see
+[`docs/project/JIMINY_CLI.md`](docs/project/JIMINY_CLI.md). For example:
+
+```bash
+jiminy validate scenarios/phase_v/emergency_stop.yaml
+jiminy run scenarios/phase_v/emergency_stop.yaml
+```
 
 ---
 
@@ -724,19 +754,18 @@ This enables **explainable moral reasoning for autonomous systems**.
 ```
 jiminy/
 │
-├── cli/                 command-line interface
-├── jiminy/
-│   ├── engine.py        reasoning engine
-│   ├── norms.py         normative rule representation
-│   ├── yaml_loader.py   scenario parser
-│   ├── aspic/           ASPIC+ structured argumentation
-│   ├── causal/          optional causal reasoning subsystem
-│   └── visualization/   argumentation graph visualizers
-│
-├── scenarios/           example normative scenarios
+├── jiminy/              production Python package (engine, aspic, causal,
+│                        decision, evaluation, explanation, reasoning,
+│                        scenario, visualization, interfaces)
+├── cli/                 command-line entry points and compatibility shims
+├── tui/                 TUI compatibility shims
+├── scenarios/           scenario YAML definitions (legacy, phase_v, causal)
+├── notebooks/           executable notebooks (00–13), assets and legacy notebooks
+├── experiments/         research experiments and evidence
+├── scripts/             maintenance, validation and benchmark scripts
+├── docker/              container definitions
 ├── tests/               automated test suite
-├── notebooks/           executable Phase VI-C and VI-C.1 notebooks, scenarios, assets and legacy notebooks
-└── docs/                documentation
+└── docs/                documentation (project, theory, reports, development, ...)
 ```
 
 ---
@@ -758,12 +787,13 @@ Jiminy is designed with the following goals:
 
 The project includes a comprehensive test suite validating the behaviour of the argumentation engine, the YAML loader, and the different reasoning semantics.
 
-Run the full test suite (ensure your virtual environment is activated):
+Run the full test suite:
 
 ```bash
-source venv/bin/activate  # if not already active
-python3 -m pytest
+.venv/bin/python -m pytest tests/ -q
 ```
+
+The current suite contains **673 tests, all passing**.
 
 The two research subsystems can be run independently:
 
@@ -1042,16 +1072,20 @@ To continue on another machine:
 ```bash
 git clone https://github.com/jiminy-framework/jiminy.git
 cd jiminy
-git checkout feature/causal-reasoning-phase-iii
+git checkout main
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[test]"
 .venv/bin/python -m pytest -q
 ```
 
-The plan and per-item evidence are in `docs/superpowers/plans/`,
-`ASPIC_PLUS_ROADMAP.md`, `ASPIC_PLUS_IMPLEMENTATION_REPORT.md`,
-`CAUSAL_REASONING_ROADMAP.md` and `CAUSAL_REASONING_IMPLEMENTATION_REPORT.md`.
+The plan and per-item evidence are in
+[`docs/development/superpowers/`](docs/development/superpowers/),
+[`docs/superpowers/`](docs/superpowers/),
+[`docs/reports/ASPIC_PLUS_ROADMAP.md`](docs/reports/ASPIC_PLUS_ROADMAP.md),
+[`docs/reports/ASPIC_PLUS_IMPLEMENTATION_REPORT.md`](docs/reports/ASPIC_PLUS_IMPLEMENTATION_REPORT.md),
+[`docs/reports/CAUSAL_REASONING_ROADMAP.md`](docs/reports/CAUSAL_REASONING_ROADMAP.md) and
+[`docs/reports/CAUSAL_REASONING_IMPLEMENTATION_REPORT.md`](docs/reports/CAUSAL_REASONING_IMPLEMENTATION_REPORT.md).
 
 ---
 
