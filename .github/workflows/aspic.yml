@@ -8,20 +8,22 @@ on:
 
 jobs:
   aspic:
-    runs-on: ubuntu-latest
+    # Python 3.9 is only available in actions/python-versions for Ubuntu
+    # 22.04/24.04, not for ubuntu-latest (Ubuntu 26.04).
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         python-version: [ "3.9", "3.10", "3.11" ]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          # Include optional solvers/external tools so optional tests run (H07).
-          pip install -e ".[test,external,solvers]"
+          # Include all optional extras so optional tests run (H07).
+          pip install -e ".[all]"
       - name: ASPIC+ unit, differential and verifier tests
         run: |
           python -m pytest tests/test_aspic_*.py -q

@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import pytest
+
 
 def test_tui_shims_reexport_real_modules():
+    pytest.importorskip("textual")
+
     import tui.app as root_app
     import jiminy.interfaces.tui.app as real_app
 
@@ -11,6 +15,8 @@ def test_tui_shims_reexport_real_modules():
 
 
 def test_tui_render_and_panel_shims_reexport_real_modules():
+    pytest.importorskip("textual")
+
     from tui.app.aspic_causal_render import render_aspic_framework as root_render
     from jiminy.interfaces.tui.app.aspic_causal_render import (
         render_aspic_framework as real_render,

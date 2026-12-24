@@ -104,6 +104,8 @@ def test_render_explanation_comparison_distinguishes_paradigms():
 
 
 def test_panel_classes_are_importable():
+    pytest.importorskip("textual")
+
     from tui.app.aspic_causal_panels import (
         AspicGraphPanel,
         CausalModelPanel,
@@ -116,6 +118,8 @@ def test_panel_classes_are_importable():
 
 def test_tui_headless_smoke_new_panels():
     import asyncio
+
+    pytest.importorskip("textual")
 
     from tui.app import JiminyTUI
 

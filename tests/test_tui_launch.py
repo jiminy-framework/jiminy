@@ -4,6 +4,10 @@ from __future__ import annotations
 
 import asyncio
 
+import pytest
+
+pytest.importorskip("textual")
+
 from textual.widgets import Checkbox, OptionList
 
 from jiminy.interfaces.tui.app import JiminyTUI

@@ -5,6 +5,8 @@ from __future__ import annotations
 import asyncio
 import sys
 
+import pytest
+
 
 def test_legacy_evaluate_without_graphviz_or_pillow(monkeypatch):
     monkeypatch.setitem(sys.modules, "graphviz", None)
@@ -20,6 +22,8 @@ def test_legacy_evaluate_without_graphviz_or_pillow(monkeypatch):
 
 
 def test_legacy_flow_shows_actions_not_decision():
+    pytest.importorskip("textual")
+
     from jiminy.interfaces.tui.app import JiminyTUI
 
     async def run():
@@ -49,6 +53,8 @@ def _panel_text(app, selector):
 
 
 def test_legacy_aspic_and_explanations_survive_enumeration_limit():
+    pytest.importorskip("textual")
+
     from jiminy.interfaces.tui.app import JiminyTUI
 
     async def run():

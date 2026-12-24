@@ -7,7 +7,7 @@ CREATE_SUBDIRS         = NO
 ALLOW_UNICODE_NAMES    = YES
 
 # Input (Python sources) and language mapping
-INPUT                  = jiminy cli tui docs/mainpage.dox
+INPUT                  = jiminy cli tui docs/development/mainpage.dox
 FILE_PATTERNS          = *.py *.dox
 RECURSIVE              = YES
 EXCLUDE                = __pycache__
